@@ -828,4 +828,44 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://aipbx.bid/demo/de/dashboard/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aipbx.bid/demo/en/dashboard/"/>
   </url>
+  <url>
+    <loc>https://aipbx.bid/tr/faq/why-not-node-react</loc>
+    <lastmod>2026-11-28</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://aipbx.bid/tr/faq/why-not-node-react"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aipbx.bid/faq/why-not-node-react"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aipbx.bid/de/faq/why-not-node-react"/>
+    <xhtml:link rel="alternate" hreflang="az" href="https://aipbx.bid/az/faq/why-not-node-react"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aipbx.bid/faq/why-not-node-react"/>
+  </url>
+  <url>
+    <loc>https://aipbx.bid/faq/why-not-node-react</loc>
+    <lastmod>2026-11-28</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://aipbx.bid/tr/faq/why-not-node-react"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aipbx.bid/faq/why-not-node-react"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aipbx.bid/de/faq/why-not-node-react"/>
+    <xhtml:link rel="alternate" hreflang="az" href="https://aipbx.bid/az/faq/why-not-node-react"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aipbx.bid/faq/why-not-node-react"/>
+  </url>
+  <url>
+    <loc>https://aipbx.bid/de/faq/why-not-node-react</loc>
+    <lastmod>2026-11-28</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://aipbx.bid/tr/faq/why-not-node-react"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aipbx.bid/faq/why-not-node-react"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aipbx.bid/de/faq/why-not-node-react"/>
+    <xhtml:link rel="alternate" hreflang="az" href="https://aipbx.bid/az/faq/why-not-node-react"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aipbx.bid/faq/why-not-node-react"/>
+  </url>
+  <url>
+    <loc>https://aipbx.bid/az/faq/why-not-node-react</loc>
+    <lastmod>2026-11-28</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://aipbx.bid/tr/faq/why-not-node-react"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aipbx.bid/faq/why-not-node-react"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aipbx.bid/de/faq/why-not-node-react"/>
+    <xhtml:link rel="alternate" hreflang="az" href="https://aipbx.bid/az/faq/why-not-node-react"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aipbx.bid/faq/why-not-node-react"/>
+  </url>
 </urlset>
