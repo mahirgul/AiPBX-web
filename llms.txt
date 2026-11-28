@@ -49,6 +49,7 @@
 
 ## Technology Deep-Dives & Architecture Articles
 - Why PHP? (Control Plane Architecture & 4 vCPU / 4 GB Sizing): https://aipbx.bid/why-php — Explains why PHP never sits on media/signaling hot paths and gives concrete human & AI concurrency tables.
+- Why not Node.js and React?: https://aipbx.bid/faq/why-not-node-react — The honest answer: PHP is only the control plane (audio runs in C, Go and Python), one-command install with no build chain, 1,600+ tests, where the critics are right (contributors, live screens) and how to build a TypeScript/React front-end on the `/api/v1` REST API (OpenAPI 3.1).
 - VoIP over QUIC (RFC 9000 / 9221): https://aipbx.bid/faq/quic — Experimental standalone Go gateway (`AiPBX-QUIC`) multiplexing SIP streams and RTP Datagrams over single-port UDP 443 with Connection Migration.
 - Port 443 Nginx L4 ALPN & SNI Multiplexing: https://aipbx.bid/faq/port-443-alpn — Zero-decryption `ssl_preread` routing to Apache (:8443), `coturn` (:5349), and Asterisk SIP-TLS (:5061).
 - Asterisk 22 LTS, Dual-Endpoint PJSIP & ConfBridge SFU: https://aipbx.bid/faq/asterisk-pjsip — Simultaneous deskphone + WebRTC endpoints, zero-transcoding SFU video, and `.prev` atomic config rollback.

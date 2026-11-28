@@ -20,6 +20,7 @@
             </div>
             <div style="max-width:780px;margin:22px auto 0;display:flex;flex-wrap:wrap;gap:8px;justify-content:center;">
                 <a href="/why-php" class="sx-btn sx-btn-ghost" style="padding:8px 14px;font-size:.86rem;"><?= t('Neden PHP?', 'Why PHP?', 'Warum PHP?', az: 'Niyə PHP?') ?></a>
+                <a href="/faq/why-not-node-react" class="sx-btn sx-btn-ghost" style="padding:8px 14px;font-size:.86rem;"><?= t('Neden Node.js / React değil?', 'Why not Node.js / React?', 'Warum nicht Node.js / React?', az: 'Niyə Node.js / React yox?') ?></a>
                 <a href="/faq/quic" class="sx-btn sx-btn-ghost" style="padding:8px 14px;font-size:.86rem;">VoIP over QUIC</a>
                 <a href="/faq/port-443-alpn" class="sx-btn sx-btn-ghost" style="padding:8px 14px;font-size:.86rem;">Port 443 ALPN</a>
                 <a href="/faq/onnx-local-tts" class="sx-btn sx-btn-ghost" style="padding:8px 14px;font-size:.86rem;">ONNX Local TTS</a>
