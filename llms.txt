@@ -4,7 +4,7 @@
 ## Core Platform
 - **Telephony Engine**: Asterisk 22 LTS, PJSIP dual-endpoint extensions (`{ext}-sip` desk/mobile + `{ext}-webrtc` browser/mobile), IVR, ring groups, call queues, call center wallboard & supervisor monitoring (`*90` spy, `*91` whisper, `*92` barge), T.38 Fax-to-Email, ConfBridge SFU / Follow-Talker video meetings, call parking, blacklist, and 6-tier call barring.
 - **Single-Port 443 Ingress**: Nginx L4 `stream` with `ssl_preread` inspects ALPN/SNI without terminating TLS — HTTP/WSS (`/`, `/ws`, `/chat/ws`) routes to Apache (:8443), WebRTC TURNS relays to `coturn` (:5349), and remote desk phone SIP-TLS by phone region routes to Asterisk (:5061).
-- **One-Command Installer & Rollback Upgrades**: Ubuntu 26.04 LTS+, Debian 13+, Raspberry Pi OS (64-bit), and Armbian (`x86_64` & `ARM64`); automated database backups (`aipbx-backup`), `aipbx-update` with automatic rollback, `aipbx-selftest`, `firewalld` + `fail2ban` jails, Passkeys (WebAuthn/FIDO2), and TOTP 2FA.
+- **One-Command Installer & Rollback Upgrades**: Ubuntu Server 26.04 LTS+ (`x86_64` & `ARM64`); automated database backups (`aipbx-backup`), `aipbx-update` with automatic rollback, `aipbx-selftest`, `firewalld` + `fail2ban` jails, Passkeys (WebAuthn/FIDO2), and TOTP 2FA.
 - **Privacy & Telecom Compliance**: 100% opt-in compliance presets for GDPR, KVKK (Turkey Law 6698), US CCPA/FCC, HIPAA, PCI-DSS v4.0, and LGPD; pre-call DTMF consent/opt-out, periodic recording beep, live Luhn PII redaction, nightly retention purge, SAR JSON export, Right to Erasure, and Cloud AI Lock.
 
 ## AI & Voice Automation (`v1.82.5`)
