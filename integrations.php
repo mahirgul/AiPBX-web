@@ -300,10 +300,10 @@ $categories = [
                 'iconColor' => '#0284c7',
                 'title' => t('Android, iOS, IP Telefonlar & UpCloud ($250 Kredi)', 'Android, iOS, IP Phones & UpCloud ($250 Credit)', 'Android, iOS, IP-Telefone & UpCloud (250 $ Guthaben)', az: 'Android, iOS, IP Telefonlar & UpCloud ($250 Kredit)'),
                 'desc' => t(
-                    'Google Play Android, iOS SwiftUI/CallKit (IPA & Simulator), WebRTC ve Yealink (OpenVPN .tar dahil) / Fanvil / Grandstream / Cisco otomatik provizyon. Ubuntu/Debian/Raspberry Pi ve Incus/LXD üzerine tek komutla kurulum; UpCloud\'da $250 kredi.',
-                    'Google Play Android, iOS SwiftUI/CallKit (IPA & Simulator builds), WebRTC, and Yealink (incl. OpenVPN .tar) / Fanvil / Grandstream / Cisco auto-provisioning. One-command deploy on Ubuntu/Debian/Raspberry Pi/Incus, plus $250 free UpCloud credit.',
+                    'Google Play Android, iOS SwiftUI/CallKit (IPA & Simulator), WebRTC ve Yealink (OpenVPN .tar dahil) / Fanvil / Grandstream / Cisco otomatik provizyon. Ubuntu Server ve Ubuntu tabanlı Incus/LXD üzerinde tek komutla kurulum; UpCloud\'da $250 kredi.',
+                    'Google Play Android, iOS SwiftUI/CallKit (IPA & Simulator builds), WebRTC, and Yealink (incl. OpenVPN .tar) / Fanvil / Grandstream / Cisco auto-provisioning. One-command install on Ubuntu Server and Ubuntu-based Incus/LXD, plus $250 free UpCloud credit.',
                     'Google Play Android, iOS SwiftUI/CallKit (IPA & Simulator), WebRTC und Yealink (inkl. OpenVPN-.tar) / Fanvil / Grandstream / Cisco Auto-Provisioning. Ein-Befehl-Installation sowie 250 $ UpCloud-Startguthaben.',
-                    az: 'Google Play Android, iOS SwiftUI/CallKit (IPA & Simulator), WebRTC və Yealink/Fanvil/Grandstream/Cisco avtomatik sazlama. Ubuntu/Debian/Raspberry Pi quraşdırması və UpCloud $250 kredit.'
+                    az: 'Google Play Android, iOS SwiftUI/CallKit (IPA & Simulator), WebRTC və Yealink/Fanvil/Grandstream/Cisco avtomatik sazlama. Ubuntu Server quraşdırması və UpCloud $250 kredit.'
                 ),
                 'links' => [
                     ['/mobile', 'fa-solid fa-mobile-retro', t('Mobil Uygulamalar', 'Mobile Apps', 'Mobile Apps', az: 'Mobil Tətbiqlər'), false, false],
