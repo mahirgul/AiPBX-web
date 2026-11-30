@@ -35,10 +35,7 @@ require_once __DIR__ . '/includes/content.php';
             <div class="sx-hero-meta">
                 <?php if ($version !== ''): ?><b><?= e($version) ?></b> · <?php endif; ?>Asterisk 22 · Ubuntu Server (x86_64 / ARM64) · <?= t('MIT lisansı', 'MIT license', 'MIT-Lizenz', az: 'MIT lisenziyası') ?>
             </div>
-            <div class="sx-frame">
-                <div class="sx-frame-bar"><i></i><i></i><i></i></div>
-                <img src="/img/shots/portal-dashboard.jpg" width="1440" height="900" alt="<?= e($L(['tr' => 'AiPBX portalı: genel bakış', 'en' => 'AiPBX portal: overview', 'de' => 'AiPBX-Portal: Übersicht', 'az' => 'AiPBX portalı: ümumi baxış'])) ?>" fetchpriority="high">
-            </div>
+            <?php include __DIR__ . '/includes/sections/hero-slider.php'; ?>
         </div>
     </section>
 
