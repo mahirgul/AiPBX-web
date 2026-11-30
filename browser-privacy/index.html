@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AiPBX Browser Privacy Policy</title>
+    <meta name="description" content="How the AiPBX Browser extension handles phone numbers, notifications and browser settings.">
+    <link rel="canonical" href="https://aipbx.bid/browser-privacy/">
+    <link rel="icon" href="/favicon.ico">
+    <link rel="stylesheet" href="/css/site.css">
+</head>
+<body class="sx-page">
+    <main>
+        <header class="sx-pagehead">
+            <div class="sx-wrap"><h1>AiPBX Browser Privacy Policy</h1></div>
+        </header>
+        <section class="sx-section">
+            <div class="sx-wrap">
+                <article class="sx-article">
+                    <p>AiPBX Browser helps you prepare a phone number in your own AiPBX portal and open your call history and voicemail.</p>
+
+                    <h2>Information kept in the browser</h2>
+                    <p>The extension stores your configured AiPBX portal address, enabled phone-link sites, notification preferences and right-click menu preference in your browser’s local extension storage. You can change these in the extension settings. Removing the extension deletes its stored settings.</p>
+                    <p>If you choose the right-click action, the extension copies your selected text into browser session storage for its review screen. The review screen removes the stored selection after reading it. The browser clears session storage when the extension or browser restarts. The review screen URL contains only a random reference to the selection.</p>
+
+                    <h2>Phone links on enabled websites</h2>
+                    <p>You can enable handling for simple phone links on individual HTTPS sites by granting access to the site. When you click a phone link on an enabled site, the extension keeps the number in browser session storage until its review screen reads it. Remove a site in the extension settings to stop handling its phone links.</p>
+
+                    <h2>Phone notifications</h2>
+                    <p>If you enable call or voicemail notifications, the extension uses your signed-in portal session to obtain a short-lived, read-only ticket for your extension. It keeps the ticket in memory while connecting to your HTTPS AiPBX server. Firefox keeps missed-call and voicemail event markers in browser session storage to check for new events once a minute. Live call events include a hashed call identifier that lets the extension dismiss the matching alert when ringing ends. Browser alerts contain no caller name, phone number, audio or transcript. You can turn call and voicemail notifications on or off separately in the extension settings.</p>
+
+                    <h2>Interaction with your AiPBX portal</h2>
+                    <p>The extension asks for permission to access the HTTPS host you configure. When you prepare a call, it fills the quick dial field on that exact portal origin using local browser APIs. It uses your existing portal sign-in session. You decide whether to place the call from the portal. Your organization’s portal and phone service handle calls and records under their own policies.</p>
+                    <p>The call history and voicemail shortcuts open the corresponding portal pages. The extension does not read call history, voicemail content, or portal credentials. It does not send selected phone numbers to a developer or analytics service. It contains no telemetry, ads, or remote application code.</p>
+
+                    <h2>Chrome Web Store Limited Use</h2>
+                    <p>AiPBX Browser uses this information to provide the features described in this policy and follows the <a href="https://developer.chrome.com/docs/webstore/program-policies/policies#limited-use">Chrome Web Store Limited Use requirements</a>.</p>
+
+                    <h2>Contact</h2>
+                    <p>For questions, use the <a href="https://github.com/mahirgul/AiPBX-browser/issues">AiPBX Browser issue tracker</a>. Keep phone numbers, account details, and portal credentials out of public reports.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
