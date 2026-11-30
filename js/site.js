@@ -46,6 +46,80 @@
     });
 })();
 
+// The home-page hero leaves its first feature visible without JavaScript.
+(function () {
+    var carousel = document.querySelector('[data-hero-carousel]');
+    if (!carousel) { return; }
+    var slides = Array.from(carousel.querySelectorAll('[data-hero-slide]'));
+    var choices = Array.from(carousel.querySelectorAll('[data-hero-select]'));
+    var controls = carousel.querySelector('[data-hero-controls]');
+    var toggle = carousel.querySelector('[data-hero-toggle]');
+    var motion = window.matchMedia('(prefers-reduced-motion: reduce)');
+    var current = 0;
+    var playing = !motion.matches;
+    var hovering = false;
+    var inView = true;
+    var timer;
+
+    function show(index) {
+        current = (index + slides.length) % slides.length;
+        slides.forEach(function (slide, i) {
+            slide.hidden = i !== current;
+            choices[i].setAttribute('aria-pressed', String(i === current));
+        });
+    }
+
+    function schedule() {
+        window.clearTimeout(timer);
+        if (playing && inView && !hovering && !document.hidden && !carousel.contains(document.activeElement)) {
+            timer = window.setTimeout(function () {
+                show(current + 1);
+                schedule();
+            }, 7000);
+        }
+    }
+
+    function setPlaying(value) {
+        playing = value;
+        toggle.setAttribute('aria-label', playing ? toggle.dataset.pause : toggle.dataset.play);
+        toggle.title = toggle.getAttribute('aria-label');
+        toggle.firstElementChild.textContent = playing ? 'Ⅱ' : '▶';
+        schedule();
+    }
+
+    choices.forEach(function (button, index) {
+        button.addEventListener('click', function () { setPlaying(false); show(index); });
+    });
+    carousel.querySelectorAll('[data-hero-step]').forEach(function (button) {
+        button.addEventListener('click', function () { setPlaying(false); show(current + Number(button.dataset.heroStep)); });
+    });
+    toggle.addEventListener('click', function () { setPlaying(!playing); });
+    controls.addEventListener('keydown', function (event) {
+        if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') { return; }
+        event.preventDefault();
+        setPlaying(false);
+        show(current + (event.key === 'ArrowLeft' ? -1 : 1));
+        choices[current].focus();
+    });
+    carousel.addEventListener('pointerenter', function (event) {
+        if (event.pointerType === 'mouse') { hovering = true; schedule(); }
+    });
+    carousel.addEventListener('pointerleave', function () { hovering = false; schedule(); });
+    carousel.addEventListener('focusin', schedule);
+    carousel.addEventListener('focusout', function () { window.setTimeout(schedule, 0); });
+    document.addEventListener('visibilitychange', schedule);
+    motion.addEventListener('change', function () { if (motion.matches) { setPlaying(false); } });
+    if ('IntersectionObserver' in window) {
+        new IntersectionObserver(function (entries) {
+            inView = entries[0].isIntersecting;
+            schedule();
+        }).observe(carousel);
+    }
+    carousel.setAttribute('data-hero-ready', '');
+    controls.hidden = false;
+    setPlaying(playing);
+})();
+
 // Videos: load the YouTube player only after a click (no third-party request before).
 (function () {
     document.querySelectorAll('.sx-video[data-yt]').forEach(function (btn) {
