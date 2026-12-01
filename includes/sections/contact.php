@@ -28,7 +28,7 @@
                 <div class="sx-creator-links">
                     <a href="https://mhrgl.com" target="_blank" rel="noopener" class="sx-btn sx-btn-ghost"><i class="fa-solid fa-globe"></i> mhrgl.com</a>
                     <a href="https://github.com/mahirgul" target="_blank" rel="noopener" class="sx-btn sx-btn-ghost"><i class="fa-brands fa-github"></i> GitHub (@mahirgul)</a>
-                    <a href="https://www.linkedin.com/in/mhrgl/" target="_blank" rel="noopener" class="sx-btn sx-btn-ghost" style="color:#0a66c2;"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+                    <a href="https://www.linkedin.com/in/mhrgl/" target="_blank" rel="noopener" class="sx-contact-linkedin sx-btn sx-btn-ghost"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
                 </div>
             </div>
         </div>
@@ -103,18 +103,18 @@
         </div>
 
         <!-- GitHub Sponsor Callout -->
-        <div style="margin-top: 48px; background: linear-gradient(135deg, #fff5f7 0%, #ffffff 50%, #fdf2f8 100%); border: 1px solid #fbcfe8; border-radius: var(--sx-radius); padding: 36px 28px; text-align: center;">
-            <div style="width: 48px; height: 48px; margin: 0 auto 14px; background: #fce7f3; color: #db2777; border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 1.4rem;">
+        <div class="sx-donation-card">
+            <div class="sx-donation-icon">
                 <i class="fa-solid fa-heart"></i>
             </div>
-            <h3 style="font-size: 1.3rem; margin: 0 0 10px; color: #0f172a;"><?= t('Açık Kaynak Geliştirmeyi Destekleyin', 'Support Open-Source Development', 'Open-Source-Entwicklung unterstützen', az: 'Açıq Mənbəli İnkişafı Dəstəkləyin') ?></h3>
-            <p style="font-size: .95rem; color: #475569; max-width: 600px; margin: 0 auto 20px; line-height: 1.5;">
+            <h3 class="sx-donation-title"><?= t('Açık Kaynak Geliştirmeyi Destekleyin', 'Support Open-Source Development', 'Open-Source-Entwicklung unterstützen', az: 'Açıq Mənbəli İnkişafı Dəstəkləyin') ?></h3>
+            <p class="sx-donation-copy">
                 <?= t('AiPBX\'in bağımsız, ücretsiz ve engelsiz kalması için sunucu ve geliştirme süreçlerimize GitHub Sponsors üzerinden destek olabilirsiniz.',
                       'Help keep AiPBX independent, free, and accessible by supporting our infrastructure and development via GitHub Sponsors.',
                       'Unterstützen Sie die unabhängige und kostenlose Weiterentwicklung von AiPBX über GitHub Sponsors.',
                       az: 'AiPBX-in müstəqil və pulsuz qalması üçün infrastruktur və inkişaf proseslərimizə GitHub Sponsors vasitəsilə dəstək ola bilərsiniz.') ?>
             </p>
-            <a href="https://github.com/sponsors/mahirgul" target="_blank" rel="noopener" class="sx-btn sx-btn-sponsor" style="display: inline-flex; align-items: center; gap: 8px;">
+            <a href="https://github.com/sponsors/mahirgul" target="_blank" rel="noopener" class="sx-donation-link sx-btn sx-btn-sponsor">
                 <i class="fa-solid fa-heart"></i> <?= t('GitHub\'da Sponsor Olun', 'Sponsor on GitHub', 'Auf GitHub sponsern', az: 'GitHub-da sponsor olun') ?>
             </a>
         </div>

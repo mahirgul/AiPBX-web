@@ -12,8 +12,8 @@ $heroSlides = [
         ),
         'href' => '/integrations#ai-voice',
         'link' => t('AI özelliklerini inceleyin', 'Explore AI features', 'KI-Funktionen ansehen', az: 'Süni intellekt imkanlarına baxın'),
-        'image' => '/img/shots/portal-local-ai.jpg',
-        'alt' => $L(['tr' => 'AiPBX yerel yapay zekâ ayarları', 'en' => 'AiPBX local AI settings', 'de' => 'Lokale KI-Einstellungen in AiPBX', 'az' => 'AiPBX yerli süni intellekt sazlamaları']),
+        'image' => '/img/shots/portal-ai-agent.jpg',
+        'alt' => $L(['tr' => 'AiPBX sesli ajan ayarları', 'en' => 'AiPBX voice agent settings', 'de' => 'Sprachagent-Einstellungen in AiPBX', 'az' => 'AiPBX səsli agent ayarları']),
     ],
     [
         'key' => 'crm',
@@ -58,7 +58,7 @@ $heroSlides = [
                 </div>
                 <div class="sx-hero-slide-media">
                     <div class="sx-frame-bar" aria-hidden="true"><i></i><i></i><i></i></div>
-                    <img src="<?= e($slide['image']) ?>" width="1440" height="<?= $i === 0 ? 900 : 810 ?>" alt="<?= e($slide['alt']) ?>" <?= $i === 0 ? 'fetchpriority="high"' : 'loading="lazy" decoding="async"' ?>>
+                    <img src="<?= e($slide['image']) ?>" width="1440" height="<?= $i === 0 ? 858 : 810 ?>" alt="<?= e($slide['alt']) ?>" <?= $i === 0 ? 'fetchpriority="high"' : 'loading="lazy" decoding="async"' ?>>
                 </div>
             </article>
         <?php endforeach; ?>

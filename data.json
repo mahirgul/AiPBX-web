@@ -11,11 +11,11 @@
     "website": "https://aipbx.bid",
     "repo": "https://github.com/mahirgul/AiPBX",
     "license": "MIT License",
-    "version": "1.82.5",
+    "version": "1.82.12",
     "androidVersion": "1.82.0",
     "build": "60",
-    "releaseDate": "2026-11-28",
-    "turnkeyCommand": "curl -fsSL aipbx.bid/i | sudo bash",
+    "releaseDate": "2026-12-01",
+    "turnkeyCommand": "curl -fsSL https://aipbx.bid/i | sudo bash",
     "gitCloneCommand": "git clone https://github.com/mahirgul/AiPBX.git /opt/aipbx && cd /opt/aipbx && sudo bash install.sh",
     "supportedOS": [
       "Ubuntu 26.04 LTS+"
@@ -68,10 +68,10 @@
     }
   ],
   "hero": {
-    "badgeTR": "✨ AiPBX 1.82.5 — %100 Ücretsiz & Açık Kaynak Yapay Zekâ Destekli VoIP SIP Santral",
-    "badgeEN": "✨ AiPBX 1.82.5 — 100% Free & Open Source AI-Powered VoIP SIP PBX",
-    "badgeDE": "✨ AiPBX 1.82.5 — Enterprise IP-Telefonanlage",
-    "badgeAZ": "✨ AiPBX 1.82.5 — Korporativ IP Santral Platforması",
+    "badgeTR": "✨ AiPBX 1.82.12 — %100 Ücretsiz & Açık Kaynak Yapay Zekâ Destekli VoIP SIP Santral",
+    "badgeEN": "✨ AiPBX 1.82.12 — 100% Free & Open Source AI-Powered VoIP SIP PBX",
+    "badgeDE": "✨ AiPBX 1.82.12 — Enterprise IP-Telefonanlage",
+    "badgeAZ": "✨ AiPBX 1.82.12 — Korporativ IP Santral Platforması",
     "titleTR": "%100 Açık Kaynak & Yapay Zekâ Destekli Kurumsal VoIP & SIP Santral",
     "titleEN": "100% Free Open Source & AI-Powered Enterprise VoIP & SIP PBX",
     "titleDE": "Enterprise IP-Telefonie, Konsequent Durchdacht.",
@@ -1259,10 +1259,10 @@
       "qEN": "How can I install AiPBX on my server?",
       "qDE": "Wie kann ich AiPBX auf meinem Server installieren?",
       "qAZ": "AiPBX sistemini serverimə necə quraşdıra bilərəm?",
-      "aTR": "Temiz bir 64-bit Ubuntu Server (26.04 LTS+) kurulumunda tek bir satır komut çalıştırmanız yeterlidir:\ncurl -fsSL aipbx.bid/i | sudo bash\nScript x86_64 ve ARM64 mimarilerini otomatik tanır; Asterisk 22, Nginx L4 stream, MariaDB, PHP 8 ve Go sohbet motorunu tam otomatik kurar.",
-      "aEN": "On a clean 64-bit Ubuntu Server (26.04 LTS+) installation, run our one-liner turnkey script:\ncurl -fsSL aipbx.bid/i | sudo bash\nThe installer automatically detects x86_64 or ARM64, and configures Asterisk 22, Nginx stream, MariaDB, PHP 8, and Go chat automatically.",
-      "aDE": "Führen Sie auf einem frischen 64-Bit-System mit Ubuntu Server (26.04 LTS+) einfach folgenden Einzeiler aus:\ncurl -fsSL aipbx.bid/i | sudo bash\nDas Skript erkennt x86_64 und ARM64 automatisch und installiert Asterisk 22, Nginx-Stream, MariaDB, PHP 8 und den Go-Chatdienst vollautomatisch.",
-      "aAZ": "Təmiz 64-bit Ubuntu Server (26.04 LTS+) sistemində tək sətirlik bir əmr icra etməyiniz kifayətdir:\ncurl -fsSL aipbx.bid/i | sudo bash\nSkript x86_64 və ARM64 arxitekturalarını avtomatik tanıyır və Asterisk 22, Nginx stream, MariaDB, PHP 8 və Go söhbət mühərrikini tam avtomatik quraşdırır."
+      "aTR": "Temiz bir 64-bit Ubuntu Server (26.04 LTS+) kurulumunda tek bir satır komut çalıştırmanız yeterlidir:\ncurl -fsSL https://aipbx.bid/i | sudo bash\nScript x86_64 ve ARM64 mimarilerini otomatik tanır; Asterisk 22, Nginx L4 stream, MariaDB, PHP 8 ve Go sohbet motorunu tam otomatik kurar.",
+      "aEN": "On a clean 64-bit Ubuntu Server (26.04 LTS+) installation, run our one-liner turnkey script:\ncurl -fsSL https://aipbx.bid/i | sudo bash\nThe installer automatically detects x86_64 or ARM64, and configures Asterisk 22, Nginx stream, MariaDB, PHP 8, and Go chat automatically.",
+      "aDE": "Führen Sie auf einem frischen 64-Bit-System mit Ubuntu Server (26.04 LTS+) einfach folgenden Einzeiler aus:\ncurl -fsSL https://aipbx.bid/i | sudo bash\nDas Skript erkennt x86_64 und ARM64 automatisch und installiert Asterisk 22, Nginx-Stream, MariaDB, PHP 8 und den Go-Chatdienst vollautomatisch.",
+      "aAZ": "Təmiz 64-bit Ubuntu Server (26.04 LTS+) sistemində tək sətirlik bir əmr icra etməyiniz kifayətdir:\ncurl -fsSL https://aipbx.bid/i | sudo bash\nSkript x86_64 və ARM64 arxitekturalarını avtomatik tanıyır və Asterisk 22, Nginx stream, MariaDB, PHP 8 və Go söhbət mühərrikini tam avtomatik quraşdırır."
     }
   ]
 }

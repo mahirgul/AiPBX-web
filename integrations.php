@@ -1,6 +1,6 @@
 <?php
 /**
- * aipbx.bid — Complete Integrations Catalog (AiPBX v1.82.5).
+ * aipbx.bid — Complete Integrations Catalog (AiPBX v1.82.12).
  * Covers CRM/ERP (Odoo, ERPNext/Frappe, n8n), VoIP Billing (ClientFence/FOSSBilling),
  * Microsoft Teams, Cisco CallManager, SSO/LDAP, AI Voice & ElevenLabs Hold Music,
  * Web Widgets, SMS/SMTP/CNAM/S3, REST API v1, Webhooks, and Modular Plugins.
@@ -336,10 +336,10 @@ $categories = [
             <div class="sx-apps">
                 <?php foreach ($cat['items'] as $item): ?>
                     <div class="sx-app<?= $item['wide'] ? ' sx-app-wide' : '' ?>">
-                        <div style="margin-bottom:8px;">
-                            <span style="display:inline-block;background:<?= $item['badgeBg'] ?>;color:#fff;font-size:.7rem;font-weight:700;padding:3px 9px;border-radius:999px;letter-spacing:.04em;"><?= e($item['badge']) ?></span>
+                        <div class="sx-integration-meta">
+                            <span class="sx-card-badge <?= e(siteToneClass($item['badgeBg'])) ?>"><?= e($item['badge']) ?></span>
                         </div>
-                        <h3><i class="<?= $item['icon'] ?>" style="color:<?= $item['iconColor'] ?>;margin-right:6px;"></i><?= $item['title'] ?></h3>
+                        <h3><i class="sx-integration-icon sx-tone-text <?= e(siteToneClass($item['iconColor'])) ?> <?= $item['icon'] ?>"></i><?= $item['title'] ?></h3>
                         <p><?= $item['desc'] ?></p>
                         <div class="row">
                             <?php foreach ($item['links'] as [$href, $icon, $label, $primary, $ext]): ?>

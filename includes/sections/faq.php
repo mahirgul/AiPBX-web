@@ -12,21 +12,21 @@
                         <p>
                             <?= e(getLocal($f, 'a')) ?>
                             <?php if (!empty($f['link'])): ?>
-                                <br><a href="<?= e($f['link']) ?>" style="display:inline-block;margin-top:8px;font-weight:700;text-decoration:none;"><?= t('Teknik makaleyi oku →', 'Read technical article →', 'Fachartikel lesen →', az: 'Texniki məqaləni oxu →') ?></a>
+                                <br><a href="<?= e($f['link']) ?>" class="sx-article-read-more"><?= t('Teknik makaleyi oku →', 'Read technical article →', 'Fachartikel lesen →', az: 'Texniki məqaləni oxu →') ?></a>
                             <?php endif; ?>
                         </p>
                     </details>
                 <?php endforeach; ?>
             </div>
-            <div style="max-width:780px;margin:22px auto 0;display:flex;flex-wrap:wrap;gap:8px;justify-content:center;">
-                <a href="/why-php" class="sx-btn sx-btn-ghost" style="padding:8px 14px;font-size:.86rem;"><?= t('Neden PHP?', 'Why PHP?', 'Warum PHP?', az: 'Niyə PHP?') ?></a>
-                <a href="/faq/why-not-node-react" class="sx-btn sx-btn-ghost" style="padding:8px 14px;font-size:.86rem;"><?= t('Neden Node.js / React değil?', 'Why not Node.js / React?', 'Warum nicht Node.js / React?', az: 'Niyə Node.js / React yox?') ?></a>
-                <a href="/faq/quic" class="sx-btn sx-btn-ghost" style="padding:8px 14px;font-size:.86rem;">VoIP over QUIC</a>
-                <a href="/faq/port-443-alpn" class="sx-btn sx-btn-ghost" style="padding:8px 14px;font-size:.86rem;">Port 443 ALPN</a>
-                <a href="/faq/onnx-local-tts" class="sx-btn sx-btn-ghost" style="padding:8px 14px;font-size:.86rem;">ONNX Local TTS</a>
-                <a href="/faq/silero-smart-turn" class="sx-btn sx-btn-ghost" style="padding:8px 14px;font-size:.86rem;">Silero VAD & Smart Turn</a>
-                <a href="/faq/go-chat" class="sx-btn sx-btn-ghost" style="padding:8px 14px;font-size:.86rem;">Go WebSocket Chat</a>
-                <a href="/faq" class="sx-btn sx-btn-primary" style="padding:8px 14px;font-size:.86rem;"><?= t('Tüm 12 teknoloji makalesi →', 'All 12 technology articles →', 'Alle 12 Technologie-Artikel →', az: 'Bütün 12 texnologiya məqaləsi →') ?></a>
+            <div class="sx-faq-links">
+                <a href="/why-php" class="sx-faq-link sx-btn sx-btn-ghost"><?= t('Neden PHP?', 'Why PHP?', 'Warum PHP?', az: 'Niyə PHP?') ?></a>
+                <a href="/faq/why-not-node-react" class="sx-faq-link sx-btn sx-btn-ghost"><?= t('Neden Node.js / React değil?', 'Why not Node.js / React?', 'Warum nicht Node.js / React?', az: 'Niyə Node.js / React yox?') ?></a>
+                <a href="/faq/quic" class="sx-faq-link sx-btn sx-btn-ghost">VoIP over QUIC</a>
+                <a href="/faq/port-443-alpn" class="sx-faq-link sx-btn sx-btn-ghost">Port 443 ALPN</a>
+                <a href="/faq/onnx-local-tts" class="sx-faq-link sx-btn sx-btn-ghost">ONNX Local TTS</a>
+                <a href="/faq/silero-smart-turn" class="sx-faq-link sx-btn sx-btn-ghost">Silero VAD & Smart Turn</a>
+                <a href="/faq/go-chat" class="sx-faq-link sx-btn sx-btn-ghost">Go WebSocket Chat</a>
+                <a href="/faq" class="sx-faq-link sx-btn sx-btn-primary"><?= t('Tüm 12 teknoloji makalesi →', 'All 12 technology articles →', 'Alle 12 Technologie-Artikel →', az: 'Bütün 12 texnologiya məqaləsi →') ?></a>
             </div>
         </div>
     </section>

@@ -11,10 +11,10 @@
                 <?php endforeach; ?>
             </div>
             <?php foreach ($shots as $i => [$id, $label, $caption]): ?>
-                <figure class="sx-shot<?= $i === 0 ? ' active' : '' ?>" id="shot-<?= $id ?>" style="margin:0;">
+                <figure class="sx-shot-margin sx-shot<?= $i === 0 ? ' active' : '' ?>" id="shot-<?= $id ?>">
                     <div class="sx-frame">
                         <div class="sx-frame-bar"><i></i><i></i><i></i></div>
-                        <img src="/img/shots/<?= $id ?>.jpg" width="1440" height="900" loading="lazy" alt="<?= e(strip_tags($label)) ?>">
+                        <img src="/img/shots/<?= $id ?>.jpg" width="1440" height="900" loading="lazy" alt="<?= e(strip_tags(strip_foreign_lang($label, $LANG))) ?>">
                     </div>
                     <figcaption><?= $caption ?></figcaption>
                 </figure>

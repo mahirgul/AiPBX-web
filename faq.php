@@ -83,13 +83,13 @@ if ($topic !== '') {
     <section class="sx-section">
         <div class="sx-wrap">
             <article class="sx-article">
-                <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-bottom:18px;font-size:.9rem;color:var(--sx-muted);">
+                <div class="sx-article-nav">
                     <div>
-                        <a href="/" style="font-weight:600;text-decoration:none;"><?= t('Ana Sayfa', 'Home', 'Startseite', az: 'Ana Səhifə') ?></a> /
-                        <a href="/faq" style="font-weight:600;text-decoration:none;"><?= t('SSS & Teknolojiler', 'FAQ & Tech', 'FAQ & Technik', az: 'Suallar & Texnologiya') ?></a> /
+                        <a href="/" class="sx-breadcrumb-link"><?= t('Ana Sayfa', 'Home', 'Startseite', az: 'Ana Səhifə') ?></a> /
+                        <a href="/faq" class="sx-breadcrumb-link"><?= t('SSS & Teknolojiler', 'FAQ & Tech', 'FAQ & Technik', az: 'Suallar & Texnologiya') ?></a> /
                         <span><?= e($artTitle) ?></span>
                     </div>
-                    <span style="display:inline-flex;align-items:center;gap:6px;background:<?= e($art['badgeBg']) ?>;color:#fff;font-size:.74rem;font-weight:700;padding:4px 10px;border-radius:999px;letter-spacing:.04em;">
+                    <span class="sx-article-badge <?= e(siteToneClass($art['badgeBg'])) ?>">
                         <i class="fa-solid <?= e($art['icon']) ?>"></i> <?= t_field($art, 'badge', '') ?>
                     </span>
                 </div>
@@ -103,7 +103,7 @@ if ($topic !== '') {
                     <?= t_field($art, 'callout', '') ?>
                 </div>
 
-                <div class="row" style="display:flex;gap:12px;flex-wrap:wrap;margin-top:28px;">
+                <div class="sx-article-actions row">
                     <?php if (!empty($art['docsLink'])): ?>
                         <?php $isExt = str_starts_with($art['docsLink'], 'https://'); ?>
                         <a href="<?= e($art['docsLink']) ?>"<?= $isExt ? ' target="_blank" rel="noopener"' : '' ?> class="sx-btn sx-btn-primary">
@@ -115,15 +115,15 @@ if ($topic !== '') {
                 </div>
 
                 <?php if ($prevSlug !== null || $nextSlug !== null): ?>
-                    <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:32px;padding-top:20px;border-top:1px solid var(--sx-line);font-size:.92rem;font-weight:600;">
+                    <div class="sx-article-pagination">
                         <div>
                             <?php if ($prevSlug !== null): ?>
-                                <a href="/faq/<?= e($prevSlug) ?>" style="text-decoration:none;">← <?= e(getLocal($techArticles[$prevSlug], 'title')) ?></a>
+                                <a href="/faq/<?= e($prevSlug) ?>" class="sx-plain-link">← <?= e(getLocal($techArticles[$prevSlug], 'title')) ?></a>
                             <?php endif; ?>
                         </div>
                         <div>
                             <?php if ($nextSlug !== null): ?>
-                                <a href="/faq/<?= e($nextSlug) ?>" style="text-decoration:none;"><?= e(getLocal($techArticles[$nextSlug], 'title')) ?> →</a>
+                                <a href="/faq/<?= e($nextSlug) ?>" class="sx-plain-link"><?= e(getLocal($techArticles[$nextSlug], 'title')) ?> →</a>
                             <?php endif; ?>
                         </div>
                     </div>
@@ -139,9 +139,9 @@ if ($topic !== '') {
             <div class="sx-apps">
                 <div class="sx-app">
                     <div>
-                        <span style="display:inline-block;background:#0f172a;color:#fff;font-size:.7rem;font-weight:700;padding:3px 9px;border-radius:999px;letter-spacing:.04em;"><?= t('MİMARİ · KAPASİTE', 'CONTROL PLANE · SIZING', 'ARCHITEKTUR · KAPAZITÄT', az: 'MEMARLIQ · TUTUM') ?></span>
+                        <span class="sx-card-badge sx-tone-slate"><?= t('MİMARİ · KAPASİTE', 'CONTROL PLANE · SIZING', 'ARCHITEKTUR · KAPAZITÄT', az: 'MEMARLIQ · TUTUM') ?></span>
                     </div>
-                    <h3><i class="fa-solid fa-server" style="color:#0f172a"></i> <?= t('Neden PHP? (4 vCPU / 4 GB RAM Kapasitesi)', 'Why PHP? (Architecture & 4 GB Server Sizing)', 'Warum PHP? (Architektur & Kapazität)', az: 'Niyə PHP? (Memarlıq & 4 GB Server Tutumu)') ?></h3>
+                    <h3><i class="sx-tone-slate sx-tone-text fa-solid fa-server"></i> <?= t('Neden PHP? (4 vCPU / 4 GB RAM Kapasitesi)', 'Why PHP? (Architecture & 4 GB Server Sizing)', 'Warum PHP? (Architektur & Kapazität)', az: 'Niyə PHP? (Memarlıq & 4 GB Server Tutumu)') ?></h3>
                     <p><?= t('PHP hiçbir sıcak ses/sinyalleşme yolunda değildir: SIP/RTP C\'de, sohbet Go\'da, canlı AI Python/ONNX\'te koşar. 4 vCPU / 4 GB RAM sunucu için gerçek insan & AI ajan sayıları.', 'PHP is never in the SIP, RTP, chat, or live AI voice hot path — C (Asterisk/Nginx), Go, and Python/ONNX do the heavy lifting. Real agent capacity on 4 vCPU / 4 GB RAM.', 'PHP liegt nie im SIP-, RTP-, Chat- oder Live-KI-Pfad — C, Go und Python/ONNX übernehmen die Echtzeitarbeit. Reale Kapazitätswerte für 4 vCPU / 4 GB RAM.', az: 'PHP heç vaxt səs/siqnalizasiya yolunda deyil — C, Go və Python/ONNX real vaxt yükünü daşıyır.') ?></p>
                     <div class="row">
                         <a href="/why-php" class="sx-btn sx-btn-primary"><i class="fa-solid fa-book-open"></i> <?= t('Makaleyi oku', 'Read article', 'Artikel lesen', az: 'Məqaləni oxu') ?></a>
@@ -150,9 +150,9 @@ if ($topic !== '') {
                 <?php foreach ($techArticles as $slug => $art): ?>
                     <div class="sx-app">
                         <div>
-                            <span style="display:inline-block;background:<?= e($art['badgeBg']) ?>;color:#fff;font-size:.7rem;font-weight:700;padding:3px 9px;border-radius:999px;letter-spacing:.04em;"><?= t_field($art, 'badge', '') ?></span>
+                            <span class="sx-card-badge <?= e(siteToneClass($art['badgeBg'])) ?>"><?= t_field($art, 'badge', '') ?></span>
                         </div>
-                        <h3><i class="fa-solid <?= e($art['icon']) ?>" style="color:<?= e($art['iconColor']) ?>"></i> <?= t_field($art, 'title', '') ?></h3>
+                        <h3><i class="sx-tone-text <?= e(siteToneClass($art['iconColor'])) ?> fa-solid <?= e($art['icon']) ?>"></i> <?= t_field($art, 'title', '') ?></h3>
                         <p><?= t_field($art, 'summary', '') ?></p>
                         <div class="row">
                             <a href="/faq/<?= e($slug) ?>" class="sx-btn sx-btn-ghost"><i class="fa-solid fa-arrow-right"></i> <?= t('Makaleyi oku', 'Read article', 'Artikel lesen', az: 'Məqaləni oxu') ?></a>
@@ -174,7 +174,7 @@ if ($topic !== '') {
                         <p>
                             <?= e(getLocal($f, 'a')) ?>
                             <?php if (!empty($f['link'])): ?>
-                                <br><a href="<?= e($f['link']) ?>" style="display:inline-block;margin-top:8px;font-weight:700;text-decoration:none;"><?= t('Teknik makaleyi oku →', 'Read technical article →', 'Fachartikel lesen →', az: 'Texniki məqaləni oxu →') ?></a>
+                                <br><a href="<?= e($f['link']) ?>" class="sx-article-read-more"><?= t('Teknik makaleyi oku →', 'Read technical article →', 'Fachartikel lesen →', az: 'Texniki məqaləni oxu →') ?></a>
                             <?php endif; ?>
                         </p>
                     </details>

@@ -8,7 +8,7 @@
             <div class="sx-grid">
                 <?php foreach ($features as [$icon, $color, $title, $text]): ?>
                     <div class="sx-card">
-                        <div class="ico" style="background:<?= $color ?>"><i class="fa-solid <?= $icon ?>"></i></div>
+                        <div class="sx-tone-bg <?= e(siteToneClass($color)) ?> ico"><i class="fa-solid <?= $icon ?>"></i></div>
                         <h3><?= $title ?></h3>
                         <p><?= $text ?></p>
                     </div>
