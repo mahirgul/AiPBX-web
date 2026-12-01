@@ -3,20 +3,25 @@ DirectoryIndex index.php index.html
 
 # Security Headers
 <IfModule mod_headers.c>
-    Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' data: https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data: blob: https:; frame-src https://www.youtube-nocookie.com; frame-ancestors 'self'; form-action 'self' https://groups.google.com; base-uri 'self'; object-src 'none'; connect-src 'self';"
+    <If "%{REQUEST_URI} =~ m#^/(?:(?:tr|de|az)/)?docs(?:/|$)#">
+        Header always set Content-Security-Policy "default-src 'self'; script-src 'self'; script-src-attr 'none'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' data: https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data: blob: https:; frame-src https://www.youtube-nocookie.com; frame-ancestors 'self'; form-action 'self' https://groups.google.com; base-uri 'self'; object-src 'none'; connect-src 'self';"
+    </If>
+    <ElseIf "%{REQUEST_URI} =~ m#^/demo(?:/|$)#">
+        Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' data: https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data: blob: https:; frame-src https://www.youtube-nocookie.com; frame-ancestors 'self'; form-action 'self' https://groups.google.com; base-uri 'self'; object-src 'none'; connect-src 'self';"
+    </ElseIf>
+    <Else>
+        Header always set Content-Security-Policy "default-src 'self'; script-src 'self'; script-src-attr 'none'; style-src-attr 'none'; style-src 'self' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' data: https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data: blob: https:; frame-src https://www.youtube-nocookie.com; frame-ancestors 'self'; form-action 'self' https://groups.google.com; base-uri 'self'; object-src 'none'; connect-src 'self';"
+    </Else>
 </IfModule>
 
 # Security: Deny direct web access to sensitive config, dotfiles, sql & backups
-<FilesMatch "^\.env(\..*)?$|config\.php$|data\.json$|\.(bak.*|backup.*|old.*|pre-.*|sql|log|ini|sh|credentials\.php|tgz|tar|gz)$|^(?!AiPBX-Simulator\.zip$).+\.zip$">
+<FilesMatch "^(?:IDEAS|ROADMAP|AGENTS)\.md$|^\.env(\..*)?$|config\.php$|data\.json$|\.(bak.*|backup.*|old.*|pre-.*|sql|log|ini|sh|credentials\.php|tgz|tar|gz)$|^(?!AiPBX-Simulator\.zip$).+\.zip$">
     Require all denied
 </FilesMatch>
 
 <IfModule mod_rewrite.c>
     RewriteEngine On
     RewriteBase /
-
-    # Quick installer shortcut: curl -fsSL aipbx.bid/i | sudo bash
-    RewriteRule ^(i|install\.sh)$ https://raw.githubusercontent.com/mahirgul/AiPBX/main/install.sh [R=302,L]
 
     # Block access to dotfiles except .well-known
     RewriteRule ^\.(?!well-known) - [F,L]
@@ -29,6 +34,9 @@ DirectoryIndex index.php index.html
     RewriteCond %{HTTP:X-Forwarded-Proto} !https
     RewriteCond %{HTTP_HOST} ^(www\.)?aipbx\.bid$ [NC]
     RewriteRule ^(.*)$ https://aipbx.bid/$1 [R=301,L]
+
+    # Quick installer shortcut: curl -fsSL https://aipbx.bid/i | sudo bash
+    RewriteRule ^(i|install\.sh)$ https://raw.githubusercontent.com/mahirgul/AiPBX/main/install.sh [R=302,L]
 
     # 2. Duplicate URL forms → one clean URL per page
     #    /en/... → /... (English is the unprefixed default since 2026-10-26;

@@ -130,7 +130,7 @@ $head = [
                     ) ?>
                 </div>
 
-                <div class="row" style="display:flex;gap:12px;flex-wrap:wrap;margin-top:28px;">
+                <div class="sx-article-actions row">
                     <a href="/docs/system-map" class="sx-btn sx-btn-primary"><i class="fa-solid fa-sitemap"></i> <?= t('Sistem Haritası', 'System Map', 'Systemübersicht', az: 'Sistem Xəritəsi') ?></a>
                     <a href="/docs/local-ai" class="sx-btn sx-btn-ghost"><i class="fa-solid fa-microchip"></i> <?= t('Yerel TTS Ölçümleri', 'Local TTS Benchmarks', 'Lokale-TTS-Benchmarks', az: 'Yerli TTS Ölçmələri') ?></a>
                     <a href="/install" class="sx-btn sx-btn-ghost"><i class="fa-solid fa-terminal"></i> <?= t('Kurulum', 'Install', 'Installation', az: 'Quraşdırma') ?></a>

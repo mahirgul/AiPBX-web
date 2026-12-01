@@ -67,6 +67,33 @@ function asset(string $path): string {
     return $path . '?v=' . ($t ?: '1');
 }
 
+/** CSS palette for feature, integration and article cards. */
+function siteToneClass(string $color): string {
+    return match (strtolower($color)) {
+        '#0f172a' => 'sx-tone-slate',
+        '#16a34a' => 'sx-tone-green',
+        '#714b67' => 'sx-tone-plum',
+        '#0284c7' => 'sx-tone-sky',
+        '#7c3aed' => 'sx-tone-violet',
+        '#059669' => 'sx-tone-emerald',
+        '#0891b2' => 'sx-tone-cyan',
+        '#4f46e5' => 'sx-tone-indigo',
+        '#d97706' => 'sx-tone-amber',
+        '#9333ea' => 'sx-tone-purple',
+        '#0369a1' => 'sx-tone-deep-sky',
+        '#dc2626' => 'sx-tone-red',
+        '#0ea5e9' => 'sx-tone-light-sky',
+        '#2563eb' => 'sx-tone-blue',
+        '#0d9488' => 'sx-tone-teal',
+        '#e11d48' => 'sx-tone-rose',
+        '#b45309' => 'sx-tone-ochre',
+        '#6d28d9' => 'sx-tone-deep-violet',
+        '#db2777' => 'sx-tone-pink',
+        '#ea580c' => 'sx-tone-orange',
+        default => 'sx-tone-slate',
+    };
+}
+
 /** The video id for the page language, falling back to Turkish (az) and English. */
 function video_id(string $kind, string $lang): string {
     $v = VIDEOS[$kind] ?? [];
@@ -82,12 +109,26 @@ function lang_url(string $slug, string $lang, bool $absolute = true): string {
     return ($absolute ? SITE_URL : '') . $path;
 }
 
+// Use the original request URI for redirects. Rewrites may have added a
+// synthetic topic/doc parameter to $_GET for an existing canonical path.
+$requestUri = parse_url($_SERVER['REQUEST_URI'] ?? '', PHP_URL_PATH);
+if (is_string($requestUri) && preg_match('~^/(?:(?:tr|en|de|az)/)?(faq|docs)/([A-Za-z0-9_-]+)/?$~D', $requestUri, $match)) {
+    $PAGE_SLUG = '/' . $match[1] . '/' . $match[2];
+}
+parse_str((string) (parse_url($_SERVER['REQUEST_URI'] ?? '', PHP_URL_QUERY) ?? ''), $redirectQuery);
+$articleParam = match ($PAGE_SLUG) { '/faq' => 'topic', '/docs' => 'doc', default => null };
+if ($articleParam !== null && is_string($_GET[$articleParam] ?? null)
+    && preg_match('/^[A-Za-z0-9_-]+$/D', $_GET[$articleParam])) {
+    $PAGE_SLUG .= '/' . $_GET[$articleParam];
+    unset($redirectQuery[$articleParam]);
+}
+
 $envLang = $_SERVER['SITE_LANG'] ?? $_SERVER['REDIRECT_SITE_LANG'] ?? '';
 $LANG = in_array($envLang, SITE_LANGS, true) ? $envLang : DEFAULT_LANG;
 
 // Legacy ?lang=xx URLs (already indexed / linked) → permanent redirect to the path-based URL.
-if (isset($_GET['lang']) && in_array(strtolower((string)$_GET['lang']), SITE_LANGS, true)) {
-    $q = $_GET;
+if (is_string($_GET['lang'] ?? null) && in_array(strtolower($_GET['lang']), SITE_LANGS, true)) {
+    $q = $redirectQuery;
     unset($q['lang']);
     $target = lang_url($PAGE_SLUG, strtolower((string)$_GET['lang'])) . ($q ? '?' . http_build_query($q) : '');
     header('Location: ' . $target, true, 301);
@@ -111,7 +152,7 @@ if ($LANG === DEFAULT_LANG && !isset($_COOKIE['aipbx_locale'])
         if ($code !== '' && $code !== '*') { break; }   // any other language: English
     }
     if ($preferred !== DEFAULT_LANG) {
-        $qs = $_SERVER['QUERY_STRING'] ?? '';
+        $qs = http_build_query($redirectQuery);
         header('Cache-Control: private, no-store');
         header('Vary: Accept-Language, Cookie');
         // The cookie is set on the redirect too: a browser that still holds the

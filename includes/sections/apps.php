@@ -12,7 +12,7 @@
             </div>
             <div class="sx-apps">
                 <div class="sx-app">
-                    <h3><i class="fa-brands fa-android" style="color:#16a34a"></i> Android</h3>
+                    <h3><i class="sx-tone-green sx-tone-text fa-brands fa-android"></i> Android</h3>
                     <p><?= t('Google Play Store\'dan indirin ya da APK dosyasını doğrudan edinin.', 'Get it on Google Play Store or download the APK directly.', 'Im Google Play Store herunterladen oder die APK direkt beziehen.', az: 'Google Play Store-dan yükləyin və ya APK faylını birbaşa əldə edin.') ?></p>
                     <div class="row">
                         <a href="<?= PLAY_STORE_URL ?>" target="_blank" rel="noopener" class="sx-btn sx-btn-primary"><i class="fa-brands fa-google-play"></i> Google Play</a>
@@ -20,7 +20,7 @@
                     </div>
                 </div>
                 <div class="sx-app">
-                    <h3><i class="fa-brands fa-apple" style="color:#0f172a"></i> iOS</h3>
+                    <h3><i class="sx-tone-slate sx-tone-text fa-brands fa-apple"></i> iOS</h3>
                     <p><?= t('Henüz App Store\'da değil; kaynak kodu GitHub\'da, imzasız IPA ve Simulator paketleri Sürümler sayfasında (Xcode ile imzalama gerekir).', 'Not on the App Store yet; source is on GitHub with unsigned IPA and Simulator builds on Releases (requires Xcode signing).', 'Noch nicht im App Store; Quellcode auf GitHub sowie unsignierte IPA- und Simulator-Builds unter Releases (Xcode-Signatur erforderlich).', az: 'Hələ App Store-da deyil; mənbə kodu GitHub-da, imzasız IPA və Simulator paketləri Buraxılışlar səhifəsindədir (Xcode imzalaması tələb olunur).') ?></p>
                     <div class="row">
                         <a href="https://github.com/<?= e(GITHUB_IOS_REPO) ?>/releases/latest" target="_blank" rel="noopener" class="sx-btn sx-btn-primary"><i class="fa-solid fa-download"></i> <?= t('Sürümler (IPA)', 'Releases (IPA)', 'Releases (IPA)', az: 'Buraxılışlar (IPA)') ?></a>
@@ -28,7 +28,7 @@
                     </div>
                 </div>
                 <div class="sx-app">
-                    <h3><i class="fa-solid fa-plug" style="color:#714b67"></i> Odoo</h3>
+                    <h3><i class="sx-tone-plum sx-tone-text fa-solid fa-plug"></i> Odoo</h3>
                     <p><?= t('Odoo 17, 18 ve 19 için ücretsiz bağlayıcı: tıkla-ara, arayanın kartı, çağrı geçmişi ve ses kayıtları. CRM modülü çağrıları fırsatlara yazar.', 'Free connector for Odoo 17, 18 and 19: click-to-call, caller pop-up, call history and recordings. The CRM module puts calls on opportunities.', 'Kostenloser Connector für Odoo 17, 18 und 19: Click-to-Call, Anrufer-Pop-up, Anrufliste und Aufnahmen. Das CRM-Modul legt Anrufe an Verkaufschancen ab.', az: 'Odoo 17, 18 və 19 üçün pulsuz qoşucu: kliklə zəng, zəng edənin kartı, zəng tarixçəsi və səs yazıları. CRM modulu zəngləri imkanlara yazır.') ?></p>
                     <div class="row">
                         <a href="<?= ODOO_CONNECTOR_URL ?>" target="_blank" rel="noopener" class="sx-btn sx-btn-primary"><i class="fa-solid fa-store"></i> AiPBX Connector</a>
@@ -37,7 +37,7 @@
                     </div>
                 </div>
                 <div class="sx-app">
-                    <h3><i class="fa-solid fa-cubes" style="color:#0284c7"></i> ERPNext / Frappe</h3>
+                    <h3><i class="sx-tone-sky sx-tone-text fa-solid fa-cubes"></i> ERPNext / Frappe</h3>
                     <p><?= t('Kendi sunucunuzdaki ERPNext ve Frappe Cloud için ücretsiz bağlayıcı: tıkla-ara, arayanın kartı, ses kayıtlı ve AI özetli Call Log, cevapsız çağrı ToDo\'su ve rehber eşitleme.', 'Free connector for self-hosted ERPNext and Frappe Cloud: click-to-call, caller pop-up, Call Log with recordings and AI summaries, missed-call ToDo, and contact sync.', 'Kostenloser Connector für Self-Hosted ERPNext und Frappe Cloud: Click-to-Call, Anrufer-Pop-up, Call Log mit Aufnahmen & KI-Zusammenfassung, ToDo bei verpassten Anrufen und Kontaktabgleich.', az: 'Öz serverinizdəki ERPNext və Frappe Cloud üçün pulsuz qoşucu: kliklə zəng, zəng edənin kartı, səs yazılı və AI xülasəli Call Log, cavabsız zəng ToDo-su və əlaqə sinxronizasiyası.') ?></p>
                     <div class="row">
                         <a href="https://github.com/<?= e(GITHUB_FRAPPE_REPO) ?>" target="_blank" rel="noopener" class="sx-btn sx-btn-primary"><i class="fa-brands fa-github"></i> GitHub</a>
