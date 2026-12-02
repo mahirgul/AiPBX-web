@@ -12,8 +12,8 @@ $heroSlides = [
         ),
         'href' => '/integrations#ai-voice',
         'link' => t('AI özelliklerini inceleyin', 'Explore AI features', 'KI-Funktionen ansehen', az: 'Süni intellekt imkanlarına baxın'),
-        'image' => '/img/shots/portal-ai-agent.jpg',
-        'alt' => $L(['tr' => 'AiPBX sesli ajan ayarları', 'en' => 'AiPBX voice agent settings', 'de' => 'Sprachagent-Einstellungen in AiPBX', 'az' => 'AiPBX səsli agent ayarları']),
+        'image' => '/img/hero/voice-assistant.svg',
+        'alt' => $L(['tr' => 'Kulaklıklı AiPBX robot asistanı ve çağrı kartları', 'en' => 'AiPBX robot assistant with a headset and call cards', 'de' => 'AiPBX-Roboterassistent mit Headset und Anrufkarten', 'az' => 'Qulaqlıqlı AiPBX robot köməkçisi və zəng kartları']),
     ],
     [
         'key' => 'crm',
@@ -27,8 +27,8 @@ $heroSlides = [
         ),
         'href' => '/integrations#crm-erp',
         'link' => t('CRM entegrasyonlarını görün', 'Explore CRM integrations', 'CRM-Integrationen ansehen', az: 'CRM inteqrasiyalarına baxın'),
-        'image' => '/img/shots/portal-connections.webp',
-        'alt' => $L(['tr' => 'AiPBX entegrasyon bağlantıları ekranı', 'en' => 'AiPBX integration connections screen', 'de' => 'Integrationsverbindungen in AiPBX', 'az' => 'AiPBX inteqrasiya bağlantıları ekranı']),
+        'image' => '/img/hero/crm.svg',
+        'alt' => $L(['tr' => 'AiPBX CRM müşteri kartı, çağrı geçmişi ve arama düğmesi', 'en' => 'AiPBX CRM customer record, call history and call button', 'de' => 'AiPBX-CRM mit Kundenakte, Anrufverlauf und Anrufschaltfläche', 'az' => 'AiPBX CRM müştəri kartı, zəng tarixçəsi və zəng düyməsi']),
     ],
     [
         'key' => 'call-center',
@@ -42,8 +42,8 @@ $heroSlides = [
         ),
         'href' => SITE_URL . '/demo/' . (in_array($LANG, ['tr', 'de'], true) ? $LANG : 'en') . '/cc-board/',
         'link' => t('Canlı demoyu açın', 'Open the live demo', 'Live-Demo öffnen', az: 'Canlı demonu açın'),
-        'image' => '/img/shots/portal-wallboard.webp',
-        'alt' => $L(['tr' => 'AiPBX çağrı merkezi duvar panosu', 'en' => 'AiPBX call center wallboard', 'de' => 'AiPBX-Callcenter-Wallboard', 'az' => 'AiPBX çağrı mərkəzi paneli']),
+        'image' => '/img/hero/call-center.svg',
+        'alt' => $L(['tr' => 'AiPBX çağrı kuyruğu göstergeleri ve kulaklıklı operatörler', 'en' => 'AiPBX call queue metrics and agents wearing headsets', 'de' => 'AiPBX-Warteschlangenkennzahlen und Mitarbeitende mit Headsets', 'az' => 'AiPBX zəng növbəsi göstəriciləri və qulaqlıqlı operatorlar']),
     ],
 ];
 ?>
@@ -58,7 +58,7 @@ $heroSlides = [
                 </div>
                 <div class="sx-hero-slide-media">
                     <div class="sx-frame-bar" aria-hidden="true"><i></i><i></i><i></i></div>
-                    <img src="<?= e($slide['image']) ?>" width="1440" height="<?= $i === 0 ? 858 : 810 ?>" alt="<?= e($slide['alt']) ?>" <?= $i === 0 ? 'fetchpriority="high"' : 'loading="lazy" decoding="async"' ?>>
+                    <img src="<?= e($slide['image']) ?>" width="960" height="540" alt="<?= e($slide['alt']) ?>" <?= $i === 0 ? 'fetchpriority="high"' : 'loading="lazy" decoding="async"' ?>>
                 </div>
             </article>
         <?php endforeach; ?>
