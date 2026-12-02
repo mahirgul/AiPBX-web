@@ -44,6 +44,15 @@
                         <a href="/docs/crm-integrations" class="sx-btn sx-btn-ghost"><i class="fa-solid fa-book"></i> <?= t('Kurulum kılavuzu', 'Setup guide', 'Anleitung', az: 'Quraşdırma bələdçisi') ?></a>
                     </div>
                 </div>
+                <div class="sx-app">
+                    <h3><i class="sx-tone-blue sx-tone-text fa-solid fa-puzzle-piece"></i> AiPBX Browser</h3>
+                    <p><?= t('Chrome, Edge ve Firefox eklentisi: herhangi bir sayfadan sağ tık veya tel: bağlantısıyla arayın, WebRTC çağrılarını yanıtlayın/aktarın, dahili rehberi, DND/kuyruk durumunu yönetin ve bildirim alın.', 'Chrome, Edge and Firefox extension: dial from any selected number or tel: link, control WebRTC calls, search the directory, manage DND/queues, and receive call & voicemail alerts.', 'Erweiterung für Chrome, Edge und Firefox: Rufnummern oder tel:-Links direkt wählen, WebRTC-Anrufe steuern, Telefonbuch durchsuchen, DND/Warteschlangen verwalten und Benachrichtigungen erhalten.', az: 'Chrome, Edge və Firefox əlavəsi: seçilmiş nömrədən və ya tel: linkindən zəng edin, WebRTC zənglərini idarə edin, kataloqda axtarın, DND/növbələri yönləndirin və bildirişlər alın.') ?></p>
+                    <div class="row">
+                        <a href="https://github.com/<?= e(GITHUB_BROWSER_REPO) ?>/releases/latest" target="_blank" rel="noopener" class="sx-btn sx-btn-primary"><i class="fa-solid fa-download"></i> <?= t('Sürümler (ZIP)', 'Releases (ZIP)', 'Releases (ZIP)', az: 'Buraxılışlar (ZIP)') ?></a>
+                        <a href="https://github.com/<?= e(GITHUB_BROWSER_REPO) ?>" target="_blank" rel="noopener" class="sx-btn sx-btn-ghost"><i class="fa-brands fa-github"></i> GitHub</a>
+                        <a href="/browser-privacy/" class="sx-btn sx-btn-ghost"><i class="fa-solid fa-shield-halved"></i> <?= t('Gizlilik', 'Privacy', 'Datenschutz', az: 'Məxfilik') ?></a>
+                    </div>
+                </div>
             </div>
         </div>
     </section>

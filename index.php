@@ -34,12 +34,13 @@ require_once __DIR__ . '/includes/content.php';
                 <a href="https://github.com/mahirgul/AiPBX" class="sx-btn sx-btn-ghost" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> GitHub</a>
             </div>
             <div class="sx-hero-meta">
-                <?php if ($version !== ''): ?><b><?= e($version) ?></b> · <?php endif; ?>Asterisk 22 · Ubuntu Server (x86_64 / ARM64) · <?= t('MIT lisansı', 'MIT license', 'MIT-Lizenz', az: 'MIT lisenziyası') ?>
+                <?php if ($version !== ''): ?><b><?= e($version) ?></b> · <?php endif; ?>Asterisk 22 · <?= t('Tek port 443', 'Single-port 443', 'Einzelport 443', az: 'Tək port 443') ?> · Ubuntu Server (x86_64 / ARM64) · <?= t('MIT lisansı', 'MIT license', 'MIT-Lizenz', az: 'MIT lisenziyası') ?>
             </div>
         </div>
     </section>
 
     <?php include __DIR__ . '/includes/sections/features.php'; ?>
+    <?php include __DIR__ . '/includes/sections/screens.php'; ?>
     <section class="sx-section" id="next">
         <div class="sx-wrap">
             <div class="sx-next">

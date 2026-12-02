@@ -318,6 +318,7 @@ const GITHUB_ANDROID_REPO = 'mahirgul/AiPBX-Android';
 const GITHUB_IOS_REPO = 'mahirgul/AiPBX-ios';
 const GITHUB_ODOO_REPO = 'mahirgul/AiPBX-Odoo';
 const GITHUB_FRAPPE_REPO = 'mahirgul/AiPBX-Frappe';
+const GITHUB_BROWSER_REPO = 'mahirgul/AiPBX-browser';
 
 function latest_release(string $repo = GITHUB_REPO): array {
     static $rels = [];
