@@ -20,6 +20,7 @@ require_once __DIR__ . '/includes/content.php';
     <section class="sx-hero">
         <div class="sx-wrap">
             <h1><?= t('Açık kaynak IP santral, <em>yapay zekâ</em> ile', 'The open-source IP PBX, with <em>AI</em> built in', 'Die Open-Source-Telefonanlage mit <em>KI</em>', az: 'Açıq mənbəli IP santral, <em>süni intellekt</em> ilə') ?></h1>
+            <?php include __DIR__ . '/includes/sections/hero-slider.php'; ?>
             <p><?= t(
                 'Tek komutla kurulan kurumsal santral: web portalı, masaüstü telefonlar, mobil uygulamalar, çağrı merkezi ve faks. Ücretsiz ve kendi sunucunuzda.',
                 'A business phone system installed with one command: web portal, desk phones, mobile apps, call centre and fax. Free, on your own server.',
@@ -35,7 +36,6 @@ require_once __DIR__ . '/includes/content.php';
             <div class="sx-hero-meta">
                 <?php if ($version !== ''): ?><b><?= e($version) ?></b> · <?php endif; ?>Asterisk 22 · Ubuntu Server (x86_64 / ARM64) · <?= t('MIT lisansı', 'MIT license', 'MIT-Lizenz', az: 'MIT lisenziyası') ?>
             </div>
-            <?php include __DIR__ . '/includes/sections/hero-slider.php'; ?>
         </div>
     </section>
 
