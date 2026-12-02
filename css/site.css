@@ -131,8 +131,11 @@
 .sx-hero-carousel { margin: clamp(26px, 4vw, 44px) auto; max-width: 1040px; text-align: left; }
 .sx-hero-stage { border: 1px solid var(--sx-line); border-radius: 20px; overflow: hidden; box-shadow: 0 20px 50px rgba(15, 23, 42, .11); }
 .sx-hero-slide { --slide-tone: #eaf5ff; display: grid; grid-template-columns: 35% minmax(0, 1fr); align-items: center; gap: 20px; padding: 24px; background: linear-gradient(120deg, var(--slide-tone), var(--sx-soft) 66%); }
+.sx-hero-slide-mcp { --slide-tone: #f3ecff; }
 .sx-hero-slide-crm { --slide-tone: #e8f6f1; }
 .sx-hero-slide-call-center { --slide-tone: #edf0fb; }
+.sx-hero-slide-port443 { --slide-tone: #e6f7f6; }
+.sx-hero-slide-apps { --slide-tone: #ebf2ff; }
 .sx-hero-slide[hidden], .sx-hero-slider-controls[hidden] { display: none; }
 .sx-hero-slide-copy { min-width: 0; padding: 14px clamp(0px, 1.7vw, 24px); }
 .sx-hero-slide h2 { margin: 0 0 12px; color: var(--sx-ink); font-size: clamp(1.5rem, 3vw, 2.35rem); letter-spacing: -.04em; line-height: 1.14; }
