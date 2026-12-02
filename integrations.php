@@ -69,12 +69,12 @@ $categories = [
                 'badgeBg' => '#0284c7',
                 'icon' => 'fa-solid fa-diagram-project',
                 'iconColor' => '#0284c7',
-                'title' => t('HubSpot, Zoho CRM, Pipedrive, Bitrix24 & Salesforce', 'HubSpot, Zoho CRM, Pipedrive, Bitrix24 & Salesforce', 'HubSpot, Zoho CRM, Pipedrive, Bitrix24 & Salesforce', az: 'HubSpot, Zoho CRM, Pipedrive, Bitrix24 & Salesforce'),
+                'title' => t('HubSpot, Zendesk, Zoho, Pipedrive & Salesforce', 'HubSpot, Zendesk, Zoho, Pipedrive & Salesforce', 'HubSpot, Zendesk, Zoho, Pipedrive & Salesforce', az: 'HubSpot, Zendesk, Zoho, Pipedrive & Salesforce'),
                 'desc' => t(
-                    'Her CRM için ayrı bağlantı paketi (API anahtarı + HMAC-SHA256 imzalı webhook). Hazır n8n, Make ve Zapier akışlarıyla aramaları, ses kayıtlarını, AI özetlerini ve rehberi çift yönlü eşitleyin.',
-                    'Dedicated connection pack per CRM (API key + HMAC-SHA256 signed webhooks). Sync calls, recordings, AI summaries, and contacts bi-directionally via n8n, Make, or Zapier.',
-                    'Eigenes Verbindungspaket pro CRM (API-Key + HMAC-SHA256-signierte Webhooks). Synchronisieren Sie Anrufe, Aufnahmen, KI-Zusammenfassungen und Kontakte über n8n, Make oder Zapier.',
-                    az: 'Hər CRM üçün ayrıca bağlantı paketi (API açarı + HMAC-SHA256 imzalı webhook). n8n, Make və Zapier ilə zəngləri, səs yazılarını və AI xülasələrini sinxronlaşdırın.'
+                    'HubSpot Call Log ve Zendesk Missed Calls için doğrudan topluluk eklentileri ile diğer CRM\'ler için ayrı bağlantı paketleri (API anahtarı + HMAC-SHA256 webhook). Hazır n8n, Make ve Zapier akışlarıyla aramaları ve kayıtları eşitleyin.',
+                    'Native HubSpot Call Log and Zendesk Missed Calls plugins plus dedicated connection packs (API key + HMAC-SHA256 signed webhooks). Sync calls, recordings, AI summaries, and contacts via n8n, Make, or Zapier.',
+                    'Native HubSpot-Call-Log- und Zendesk-Missed-Calls-Plugins sowie Verbindungspakete (API-Key + HMAC-SHA256-Webhooks). Synchronisieren Sie Anrufe, Aufnahmen und KI-Zusammenfassungen über n8n, Make oder Zapier.',
+                    az: 'HubSpot Call Log və Zendesk Missed Calls plaginləri, ayrıca bağlantı paketləri (API açarı + HMAC-SHA256 webhook). n8n, Make və Zapier ilə zəngləri və səs yazılarını sinxronlaşdırın.'
                 ),
                 'links' => [
                     ['/docs/crm-integrations', 'fa-solid fa-book', t('CRM & n8n Rehberi', 'CRM & n8n Guide', 'CRM- & n8n-Anleitung', az: 'CRM & n8n Bələdçisi'), false, false],
@@ -282,10 +282,10 @@ $categories = [
                 'iconColor' => '#6d28d9',
                 'title' => t('Eklenti Kataloğu, VoIP Billing (ClientFence) & Özel .zip SDK', 'Signed Plugin Catalog, VoIP Billing (ClientFence) & .zip SDK', 'Signierter Plugin-Katalog, VoIP Billing & .zip-SDK', az: 'İmzalı Plagin Kataloqu, VoIP Billing & .zip SDK'),
                 'desc' => t(
-                    '13 resmi eklentiye ek olarak imzalı topluluk kataloğu: VoIP Billing (ClientFence / FOSSBilling taslak fatura), Auto-Dialer & AMD, CNAM, SMS/MMS, LDAP Sync ve Operatör Şablonları; ya da kendi plugin.json tabanlı .zip eklentinizi yükleyin.',
-                    'Signed community catalog alongside 13 official plugins: VoIP Billing (ClientFence / FOSSBilling draft invoices), Auto-Dialer & AMD, CNAM, SMS/MMS, LDAP Sync, and Provider Templates; or upload your own plugin.json .zip package.',
-                    'Signierter Community-Katalog neben 13 offiziellen Plugins: VoIP Billing (ClientFence / FOSSBilling), Auto-Dialer & AMD, CNAM, SMS/MMS, LDAP Sync und Provider-Vorlagen; oder eigenes plugin.json .zip-Paket hochladen.',
-                    az: '13 rəsmi plaginlə yanaşı imzalı icma kataloqu: VoIP Billing (ClientFence / FOSSBilling), Auto-Dialer & AMD, CNAM, SMS/MMS, LDAP Sync və ya öz plugin.json .zip paketiniz.'
+                    '13 resmi eklentiye ek olarak imzalı topluluk kataloğu: VoIP Billing (ClientFence / FOSSBilling), HubSpot, Zendesk, Auto-Dialer & AMD, CNAM & SMS/MMS (Openapi.com dahil), LDAP Sync ve Operatör Şablonları; ya da kendi .zip eklentinizi yükleyin.',
+                    'Signed community catalog alongside 13 official plugins: VoIP Billing (ClientFence / FOSSBilling), HubSpot, Zendesk, Auto-Dialer & AMD, CNAM & SMS/MMS (incl. Openapi.com), LDAP Sync, and Provider Templates; or upload your own .zip package.',
+                    'Signierter Community-Katalog neben 13 offiziellen Plugins: VoIP Billing (ClientFence / FOSSBilling), HubSpot, Zendesk, Auto-Dialer & AMD, CNAM & SMS/MMS (inkl. Openapi.com), LDAP Sync und Provider-Vorlagen; oder eigenes .zip-Paket.',
+                    az: '13 rəsmi plaginlə yanaşı imzalı icma kataloqu: VoIP Billing (ClientFence / FOSSBilling), HubSpot, Zendesk, Auto-Dialer & AMD, CNAM & SMS/MMS (Openapi.com daxil), LDAP Sync və ya öz .zip paketiniz.'
                 ),
                 'links' => [
                     ['/docs/plugin-development', 'fa-solid fa-wrench', t('Eklenti Geliştirici Rehberi', 'Plugin Developer Guide', 'Plugin-Entwicklerhandbuch', az: 'Plagin Tərtibatçı Bələdçisi'), false, false],
