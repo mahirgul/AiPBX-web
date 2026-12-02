@@ -51,7 +51,6 @@
     var carousel = document.querySelector('[data-hero-carousel]');
     if (!carousel) { return; }
     var slides = Array.from(carousel.querySelectorAll('[data-hero-slide]'));
-    var choices = Array.from(carousel.querySelectorAll('[data-hero-select]'));
     var controls = carousel.querySelector('[data-hero-controls]');
     var toggle = carousel.querySelector('[data-hero-toggle]');
     var motion = window.matchMedia('(prefers-reduced-motion: reduce)');
@@ -65,7 +64,6 @@
         current = (index + slides.length) % slides.length;
         slides.forEach(function (slide, i) {
             slide.hidden = i !== current;
-            choices[i].setAttribute('aria-pressed', String(i === current));
         });
     }
 
@@ -87,9 +85,6 @@
         schedule();
     }
 
-    choices.forEach(function (button, index) {
-        button.addEventListener('click', function () { setPlaying(false); show(index); });
-    });
     carousel.querySelectorAll('[data-hero-step]').forEach(function (button) {
         button.addEventListener('click', function () { setPlaying(false); show(current + Number(button.dataset.heroStep)); });
     });
@@ -99,7 +94,6 @@
         event.preventDefault();
         setPlaying(false);
         show(current + (event.key === 'ArrowLeft' ? -1 : 1));
-        choices[current].focus();
     });
     carousel.addEventListener('pointerenter', function (event) {
         if (event.pointerType === 'mouse') { hovering = true; schedule(); }
