@@ -21,13 +21,14 @@
   - Source: https://github.com/mahirgul/AiPBX-Odoo
 - **ERPNext / Frappe** (self-hosted & Frappe Cloud): Free official **AiPBX Connector** with click-to-call, caller screen pop, Call Log with recordings and AI summaries, missed-call ToDo, and Contacts/Leads phonebook sync (https://github.com/mahirgul/AiPBX-Frappe).
 - **VoIP Billing (`voip-billing`)**: Multi-account ClientFence / FOSSBilling draft invoice creation from answered outbound CDRs with extension mapping and longest-prefix rates (`https://github.com/mahirgul/AiPBX-plugins`).
-- **Other CRMs & Automation**: HubSpot, Zoho CRM, Pipedrive, Bitrix24, Salesforce via n8n, Make, or Zapier using HMAC-SHA256 signed webhooks (`https://aipbx.bid/docs/crm-integrations`).
+- **Other CRMs & Automation**: Native **HubSpot Call Log** and **Zendesk Missed Calls** community plugins, plus Zoho CRM, Pipedrive, Bitrix24, Salesforce via n8n, Make, or Zapier using HMAC-SHA256 signed webhooks (`https://aipbx.bid/docs/crm-integrations`).
 - **REST API v1 & OpenAPI 3.1**: 100+ endpoints with scoped Bearer API tokens (`apbx_...`), IP allowlists, click-to-call (`POST /api/v1/calls/originate`), and one-time mobile QR onboarding (`POST /api/v1/extensions/{id}/pairing`) (`https://aipbx.bid/docs/rest-api-v1`).
 - **Microsoft Teams & Cisco CUCM**: Built-in Direct Routing SIP-TLS SBC & Teams channel Adaptive Cards (`ms-teams`), plus bidirectional Cisco CallManager SIP trunking (`https://aipbx.bid/docs/cisco-callmanager`).
 - **Enterprise SSO & Directory**: SAML 2.0 (`saml-auth`), OpenID Connect (`oidc-auth`), Microsoft Entra ID (`microsoft-auth`), Google Workspace OAuth 2.0 (`google-auth`), and LDAP / Active Directory phonebook sync (`https://aipbx.bid/docs/sso`).
-- **Plugin SDK & Signed Community Catalog**: Custom `.zip` plugins (`plugin.json`, `plg_*` tables, Safe Mode circuit breaker) plus Ed25519-signed community catalog (Auto Dialer & AMD, CNAM, SMS/MMS, LDAP Sync, SIP Provider Templates, VoIP Billing) at https://github.com/mahirgul/AiPBX-plugins.
+- **Plugin SDK & Signed Community Catalog**: Custom `.zip` plugins (`plugin.json`, `plg_*` tables, Safe Mode circuit breaker) plus Ed25519-signed community catalog (Auto Dialer & AMD, HubSpot Call Log, Zendesk Missed Calls, CNAM & SMS/MMS incl. Openapi.com, LDAP Sync, SIP Provider Templates, VoIP Billing) at https://github.com/mahirgul/AiPBX-plugins.
 
-## Mobile Apps & Hardware Provisioning
+## Mobile Apps, Browser Extension & Hardware Provisioning
+- **AiPBX Browser (Chrome / Edge / Firefox)**: Desktop browser extension for click-to-call `tel:` links, right-click dialing, WebRTC call controls, extension directory, DND/queue management, and call/voicemail notifications (`https://github.com/mahirgul/AiPBX-browser`, privacy policy: `https://aipbx.bid/browser-privacy/`).
 - **Android App (Kotlin)**: WebRTC + Push wake-up (FCM), video calls, Go WebSocket chat, directory — Google Play (https://play.google.com/store/apps/details?id=com.mhrgl.AiPBX) and GitHub Releases APK (https://github.com/mahirgul/AiPBX-Android).
 - **iOS App (SwiftUI / CallKit)**: WebRTC + CallKit, chat, directory, DND/forwarding — GitHub Releases (`AiPBX-unsigned.ipa`, `AiPBX-Simulator.zip`, v1.50.36+) at https://github.com/mahirgul/AiPBX-ios.
 - **Desk Phones & Network Services**: Zero-touch HTTPS/TFTP/FTP/DHCP/NTP provisioning for Yealink (including OpenVPN `.tar` builder), Grandstream, Fanvil, Snom, Poly, and Cisco (`https://aipbx.bid/docs/phones`).
@@ -65,4 +66,5 @@
 ## Author & Repositories
 - Author: Mahir Gül — https://www.mhrgl.com
 - Core PBX: https://github.com/mahirgul/AiPBX
+- Browser Extension: https://github.com/mahirgul/AiPBX-browser
 - Documentation Sitemap: https://aipbx.bid/sitemap-docs.xml
