@@ -2,7 +2,6 @@
 $heroSlides = [
     [
         'key' => 'ai',
-        'label' => t('Yapay zekâ', 'AI', 'KI', az: 'Süni intellekt'),
         'title' => t('Çağrıları yapay zekâyla karşılayın', 'Let AI answer your calls', 'KI nimmt Ihre Anrufe an', az: 'Zəngləri süni intellektlə cavablandırın'),
         'copy' => t(
             'Sesli AI asistanları arayanı anlar, doğru ekibe yönlendirir ve görüşmeleri özetler.',
@@ -17,7 +16,6 @@ $heroSlides = [
     ],
     [
         'key' => 'crm',
-        'label' => t('Açık kaynak CRM', 'Open-source CRM', 'Open-Source-CRM', az: 'Açıq mənbəli CRM'),
         'title' => t('Santrali CRM’inize bağlayın', 'Bring calls into your CRM', 'Anrufe direkt im CRM', az: 'Santralı CRM sisteminizə qoşun'),
         'copy' => t(
             'Odoo ve ERPNext/Frappe ile tıkla-ara, gelen çağrıda müşteri kartı ve çağrı geçmişi.',
@@ -32,7 +30,6 @@ $heroSlides = [
     ],
     [
         'key' => 'call-center',
-        'label' => t('Çağrı merkezi', 'Call center', 'Callcenter', az: 'Çağrı mərkəzi'),
         'title' => t('Kuyrukları anlık takip edin', 'Track your queues in real time', 'Warteschlangen in Echtzeit sehen', az: 'Növbələri real vaxtda izləyin'),
         'copy' => t(
             'Canlı duvar panosu, operatör ekranı ve SLA raporları aynı portalda.',
@@ -64,11 +61,6 @@ $heroSlides = [
         <?php endforeach; ?>
     </div>
     <div class="sx-hero-slider-controls" data-hero-controls hidden>
-        <div class="sx-hero-slider-topics">
-            <?php foreach ($heroSlides as $i => $slide): ?>
-                <button type="button" data-hero-select="<?= $i ?>" aria-controls="hero-<?= e($slide['key']) ?>" aria-pressed="<?= $i === 0 ? 'true' : 'false' ?>"><?= $slide['label'] ?></button>
-            <?php endforeach; ?>
-        </div>
         <div class="sx-hero-slider-actions">
             <button type="button" data-hero-step="-1" aria-controls="hero-slides" aria-label="<?= e($L(['tr' => 'Önceki özellik', 'en' => 'Previous feature', 'de' => 'Vorherige Funktion', 'az' => 'Əvvəlki xüsusiyyət'])) ?>"><span aria-hidden="true">‹</span></button>
             <button type="button" data-hero-toggle aria-controls="hero-slides"
