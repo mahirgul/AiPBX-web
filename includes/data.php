@@ -27,6 +27,7 @@ const SITE_URL     = 'https://aipbx.bid';
 const SITE_LANGS   = ['tr', 'en', 'de', 'az'];
 const DEFAULT_LANG = 'en';
 const YOUTUBE_CHANNEL = 'https://www.youtube.com/@aipbx';
+const REDDIT_COMMUNITY_URL = 'https://www.reddit.com/r/AiPBX/';
 const PLAY_STORE_URL = 'https://play.google.com/store/apps/details?id=com.mhrgl.AiPBX';
 // Odoo App Store (the page has a version switch: 17.0, 18.0, 19.0).
 const ODOO_CONNECTOR_URL = 'https://apps.odoo.com/apps/modules/19.0/aipbx_connector';

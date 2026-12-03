@@ -90,6 +90,19 @@
                 </span>
             </div>
 
+            <div class="sx-contact-card">
+                <div class="sx-contact-icon github"><i class="fa-solid fa-comments" aria-hidden="true"></i></div>
+                <h4><?= t('Reddit Topluluğu', 'Reddit Community', 'Reddit-Community', az: 'Reddit İcması') ?></h4>
+                <p><?= t('AiPBX hakkında soru sorun, kurulumunuzu paylaşın ve toplulukla fikir alışverişi yapın.',
+                          'Ask questions about AiPBX, share your setup, and discuss ideas with the community.',
+                          'Stellen Sie Fragen zu AiPBX, teilen Sie Ihre Einrichtung und diskutieren Sie Ideen mit der Community.',
+                          az: 'AiPBX haqqında sual verin, quraşdırmanızı paylaşın və icma ilə fikir mübadiləsi aparın.') ?></p>
+                <div class="sx-contact-val">r/AiPBX</div>
+                <a href="<?= REDDIT_COMMUNITY_URL ?>" target="_blank" rel="noopener" class="sx-contact-btn github">
+                    <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> <?= t('Reddit topluluğuna git', 'Visit Reddit community', 'Reddit-Community öffnen', az: 'Reddit icmasına keç') ?>
+                </a>
+            </div>
+
             <!-- GitHub Issues -->
             <div class="sx-contact-card">
                 <div class="sx-contact-icon github"><i class="fa-brands fa-github"></i></div>
