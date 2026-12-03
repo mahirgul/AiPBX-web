@@ -22,6 +22,7 @@ $rel = latest_release();
             <a href="https://github.com/mahirgul/AiPBX/issues" target="_blank" rel="noopener"><?= t('Hata bildir', 'Report an issue', 'Fehler melden', az: 'Xəta bildir') ?></a>
             <a href="https://github.com/sponsors/mahirgul" target="_blank" rel="noopener" class="sx-footer-sponsor"><i class="fa-solid fa-heart"></i> <?= t('Sponsor Ol', 'Sponsor', 'Sponsorn', az: 'Sponsor ol') ?></a>
             <a href="https://signup.upcloud.com/?promo=affiliate-aipbx250&amp;utm_source=aipbx&amp;utm_medium=affiliate&amp;utm_campaign=affiliate-aipbx250" target="_blank" rel="noopener sponsored" class="sx-footer-hosting"><i class="sx-footer-icon fa-solid fa-cloud"></i>UpCloud ($250 <?= t('Kredi', 'Credit', 'Guthaben', az: 'Kredit') ?>)</a>
+            <a href="<?= REDDIT_COMMUNITY_URL ?>" target="_blank" rel="noopener">Reddit · r/AiPBX</a>
             <a href="<?= YOUTUBE_CHANNEL ?>" target="_blank" rel="noopener">YouTube</a>
             <a href="https://www.linkedin.com/in/mhrgl/" target="_blank" rel="noopener"><i class="sx-footer-icon fa-brands fa-linkedin"></i>LinkedIn</a>
             <a href="https://github.com/mahirgul/AiPBX" target="_blank" rel="noopener">GitHub</a>

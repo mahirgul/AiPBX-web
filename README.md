@@ -7,6 +7,8 @@ The official marketing website, documentation viewer, and mobile portal for [AiP
 🧩 **Plugins Repository:** [mahirgul/AiPBX-plugins](https://github.com/mahirgul/AiPBX-plugins)  
 📱 **Google Play Store:** [AiPBX on Google Play](https://play.google.com/store/apps/details?id=com.mhrgl.AiPBX)
 
+💬 **Reddit community:** [r/AiPBX](https://www.reddit.com/r/AiPBX/)
+
 ---
 
 ## 🌟 Overview
