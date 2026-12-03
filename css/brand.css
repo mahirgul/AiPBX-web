@@ -1,0 +1,59 @@
+.sx-brand-assets {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+    gap: 18px;
+    padding-bottom: 48px;
+}
+
+.sx-brand-asset.sx-card {
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+    overflow: hidden;
+}
+
+.sx-brand-preview {
+    display: grid;
+    place-items: center;
+    aspect-ratio: 1;
+    border-bottom: 1px solid var(--sx-line);
+    background-color: #fff;
+}
+
+.sx-brand-preview img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.sx-brand-preview-black {
+    background-color: #000;
+}
+
+.sx-brand-preview-transparent,
+.sx-brand-preview-transparent-dark {
+    background-image: conic-gradient(#e2e8f0 25%, #f8fafc 0 50%, #e2e8f0 0 75%, #f8fafc 0);
+    background-size: 24px 24px;
+}
+
+.sx-brand-preview-transparent-dark {
+    background-image: conic-gradient(#182334 25%, #263347 0 50%, #182334 0 75%, #263347 0);
+}
+
+.sx-brand-asset-body {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    padding: 18px;
+}
+
+.sx-brand-asset-body h2 {
+    margin: 0;
+    font-size: 1.05rem;
+}
+
+.sx-brand-asset-body .sx-btn {
+    margin-top: auto;
+}

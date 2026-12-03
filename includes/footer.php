@@ -17,6 +17,7 @@ $rel = latest_release();
             <a href="/faq"><?= t('SSS & Teknolojiler', 'FAQ & Tech', 'FAQ & Technik', az: 'Suallar & Texnologiya') ?></a>
             <a href="/docs/roadmap"><?= t('Yol Haritası (Roadmap)', 'Roadmap', 'Roadmap', az: 'Yol xəritəsi') ?></a>
             <a href="/contact"><?= t('İletişim', 'Contact', 'Kontakt', az: 'Əlaqə') ?></a>
+            <a href="<?= e(lang_url('/brand', $LANG, false)) ?>"><?= t('AiPBX Logoları', 'AiPBX Logos', 'AiPBX-Logos', az: 'AiPBX loqoları') ?></a>
             <a href="https://github.com/mahirgul/AiPBX/releases" target="_blank" rel="noopener"><?= t('Sürüm notları', 'Release notes', 'Versionshinweise', az: 'Buraxılış qeydləri') ?></a>
             <a href="<?= PLAY_STORE_URL ?>" target="_blank" rel="noopener"><i class="sx-footer-icon fa-brands fa-google-play"></i>Google Play</a>
             <a href="https://github.com/mahirgul/AiPBX/issues" target="_blank" rel="noopener"><?= t('Hata bildir', 'Report an issue', 'Fehler melden', az: 'Xəta bildir') ?></a>

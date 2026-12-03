@@ -84,6 +84,13 @@ $pageSeoMap = array (
     'az' => array ('title' => 'AiPBX Suallar & Texnologiyalar: QUIC, ALPN, WebRTC, Go, ONNX, HEPv3', 'desc' => 'AiPBX-də işlədilən və sınaqdan keçirilən texnologiyalar: VoIP over QUIC, Port 443 ALPN, Asterisk 22 PJSIP, Go söhbət, ONNX TTS, Silero VAD, HEPv3, Passkey və CallKit.', 'keywords' => 'AiPBX suallar, VoIP over QUIC, Port 443 ALPN, ONNX TTS, Silero VAD, HEPv3, Go söhbət, Passkey, CallKit'),
     'slug' => '/faq',
   ),
+  'brand' => array (
+    'tr' => array ('title' => 'AiPBX Logoları', 'desc' => 'Beyaz, siyah veya saydam zeminli AiPBX logolarını PNG olarak indirin.', 'keywords' => 'AiPBX logo, PNG'),
+    'en' => array ('title' => 'AiPBX Logos', 'desc' => 'Download AiPBX logos as PNGs with white, black, or transparent backgrounds.', 'keywords' => 'AiPBX logo, PNG'),
+    'de' => array ('title' => 'AiPBX-Logos', 'desc' => 'AiPBX-Logos als PNG mit weißem, schwarzem oder transparentem Hintergrund herunterladen.', 'keywords' => 'AiPBX Logo, PNG'),
+    'az' => array ('title' => 'AiPBX loqoları', 'desc' => 'AiPBX loqolarını ağ, qara və ya şəffaf fonlu PNG kimi endirin.', 'keywords' => 'AiPBX loqo, PNG'),
+    'slug' => '/brand',
+  ),
   'contact' => array (
     'tr' => array (
       'title' => 'AiPBX İletişim & Destek: Proje Lideri & Danışmanlık',

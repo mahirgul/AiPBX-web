@@ -25,6 +25,7 @@ $resourceGroup = ['group' => t('Kaynaklar', 'Resources', 'Ressourcen', az: 'Resu
     ['/faq',       t('SSS & Teknolojiler', 'FAQ & Tech', 'FAQ & Technik', az: 'Suallar & Texnologiya'), 'faq'],
     ['/why-php',   t('Neden PHP?', 'Why PHP?', 'Warum PHP?', az: 'Niyə PHP?'), 'why-php'],
     ['/videos',    t('Videolar', 'Videos', 'Videos', az: 'Videolar'), 'videos'],
+    [lang_url('/brand', $LANG, false), t('AiPBX Logoları', 'AiPBX Logos', 'AiPBX-Logos', az: 'AiPBX loqoları'), 'brand'],
 ]];
 // The portal itself with made-up data, in the visitor's language (no Azerbaijani portal copy).
 $demoItem = ['https://aipbx.bid/demo/' . (in_array($LANG, ['tr', 'de'], true) ? $LANG : 'en') . '/dashboard/', t('Dene', 'Try', 'Testen', az: 'Sına'), ''];
