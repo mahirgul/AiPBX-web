@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img">
+<title>AiPBX Single-Port 443 Architecture</title>
+<defs>
+<linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#e6f7f6"/><stop offset="1" stop-color="#cde9ee"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#fff" stop-opacity=".85"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<linearGradient id="acc" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#0d9488"/><stop offset="1" stop-color="#0f766e"/></linearGradient>
+<pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M44 0H0V44" fill="none" stroke="#fff" stroke-opacity=".46"/></pattern>
+</defs>
+<rect width="960" height="540" fill="url(#bg)"/>
+<ellipse cx="480" cy="240" rx="460" ry="340" fill="url(#glow)"/>
+<rect width="960" height="540" fill="url(#grid)" opacity=".75"/>
+<circle cx="480" cy="270" r="215" fill="none" stroke="#fff" stroke-opacity=".6"/>
+<!-- Left Clients -->
+<rect x="74" y="110" width="210" height="72" rx="14" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="96" y="142" fill="#0f172a" font-family="system-ui,sans-serif" font-size="14" font-weight="700">HTTPS Portal &amp; API</text>
+<text x="96" y="163" fill="#0d9488" font-family="monospace" font-size="12" font-weight="700">ALPN: h2 / http/1.1</text>
+<rect x="74" y="198" width="210" height="72" rx="14" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="96" y="230" fill="#0f172a" font-family="system-ui,sans-serif" font-size="14" font-weight="700">WebRTC &amp; Team Chat</text>
+<text x="96" y="251" fill="#0284c7" font-family="monospace" font-size="12" font-weight="700">WSS + TURNS Relay</text>
+<rect x="74" y="286" width="210" height="72" rx="14" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="96" y="318" fill="#0f172a" font-family="system-ui,sans-serif" font-size="14" font-weight="700">Desk &amp; Mobile SIP</text>
+<text x="96" y="339" fill="#4f46e5" font-family="monospace" font-size="12" font-weight="700">SIP / TLS Encrypted</text>
+<rect x="74" y="374" width="210" height="56" rx="14" fill="#fff1f2" stroke="#fecdd3" stroke-width="2"/>
+<text x="96" y="407" fill="#be123c" font-family="system-ui,sans-serif" font-size="13" font-weight="700">No 5060 / NAT Port Chaos</text>
+<!-- Converging lines to Port 443 -->
+<path d="M284 146 L388 248 M284 234 L388 265 M284 322 L388 282" stroke="#0d9488" stroke-width="3"/>
+<!-- Center Port 443 Multiplexer -->
+<rect x="388" y="172" width="184" height="196" rx="22" fill="url(#acc)"/>
+<text x="480" y="232" text-anchor="middle" fill="#ccfbf1" font-family="system-ui,sans-serif" font-size="13" font-weight="700">SINGLE PORT</text>
+<text x="480" y="284" text-anchor="middle" fill="#fff" font-family="system-ui,sans-serif" font-size="48" font-weight="800">443</text>
+<rect x="412" y="308" width="136" height="32" rx="16" fill="#fff" fill-opacity=".2"/>
+<text x="480" y="329" text-anchor="middle" fill="#fff" font-family="system-ui,sans-serif" font-size="12" font-weight="700">Nginx L4 SNI/ALPN</text>
+<!-- Diverging lines to internal services -->
+<path d="M572 248 L676 146 M572 265 L676 234 M572 282 L676 322 M572 300 L676 402" stroke="#0f766e" stroke-width="3"/>
+<!-- Right Backends -->
+<rect x="676" y="114" width="210" height="64" rx="14" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="698" y="143" fill="#0f172a" font-family="system-ui,sans-serif" font-size="14" font-weight="700">Apache Portal (:8443)</text>
+<text x="698" y="162" fill="#64748b" font-family="system-ui,sans-serif" font-size="12">Admin, My Phone, REST API</text>
+<rect x="676" y="198" width="210" height="64" rx="14" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="698" y="227" fill="#0f172a" font-family="system-ui,sans-serif" font-size="14" font-weight="700">Go Chat (:8090)</text>
+<text x="698" y="246" fill="#64748b" font-family="system-ui,sans-serif" font-size="12">WebSocket Messaging</text>
+<rect x="676" y="282" width="210" height="64" rx="14" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="698" y="311" fill="#0f172a" font-family="system-ui,sans-serif" font-size="14" font-weight="700">Asterisk 22 (:5061)</text>
+<text x="698" y="330" fill="#64748b" font-family="system-ui,sans-serif" font-size="12">PJSIP TLS &amp; WebRTC</text>
+<rect x="676" y="366" width="210" height="64" rx="14" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="698" y="395" fill="#0f172a" font-family="system-ui,sans-serif" font-size="14" font-weight="700">coturn (:5349)</text>
+<text x="698" y="414" fill="#64748b" font-family="system-ui,sans-serif" font-size="12">Ephemeral TURN Relay</text>
+</svg>
