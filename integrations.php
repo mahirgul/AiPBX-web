@@ -1,6 +1,6 @@
 <?php
 /**
- * aipbx.bid — Complete Integrations Catalog (AiPBX v1.82.14).
+ * aipbx.bid — Complete Integrations Catalog (AiPBX v1.82.15).
  * Covers CRM/ERP (Odoo, ERPNext/Frappe, n8n), VoIP Billing (ClientFence/FOSSBilling),
  * Microsoft Teams, Cisco CallManager, SSO/LDAP, AI Voice & ElevenLabs Hold Music,
  * Web Widgets, SMS/SMTP/CNAM/S3, REST API v1, Webhooks, and Modular Plugins.
