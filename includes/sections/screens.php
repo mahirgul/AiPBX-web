@@ -3,7 +3,7 @@
 ?>
     <section class="sx-section" id="screenshots">
         <div class="sx-wrap">
-            <h2 class="sx-h2"><?= t('Ekranlar', 'Screenshots', 'Screenshots', az: 'Ekranlar') ?></h2>
+            <h1 class="sx-h2"><?= t('Ekranlar', 'Screenshots', 'Screenshots', az: 'Ekranlar') ?></h1>
             <p class="sx-lead"><?= t('Demo santralden, olduğu gibi.', 'From the demo PBX, as they are.', 'Aus der Demo-Anlage, unverändert.', az: 'Demo santraldan, olduğu kimi.') ?></p>
             <div class="sx-tabs" role="tablist">
                 <?php foreach ($shots as $i => [$id, $label]): ?>

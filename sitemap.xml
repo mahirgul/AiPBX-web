@@ -868,4 +868,84 @@
     <xhtml:link rel="alternate" hreflang="az" href="https://aipbx.bid/az/faq/why-not-node-react"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aipbx.bid/faq/why-not-node-react"/>
   </url>
+  <url>
+    <loc>https://aipbx.bid/tr/about</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://aipbx.bid/tr/about"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aipbx.bid/about"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aipbx.bid/de/about"/>
+    <xhtml:link rel="alternate" hreflang="az" href="https://aipbx.bid/az/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aipbx.bid/about"/>
+  </url>
+  <url>
+    <loc>https://aipbx.bid/about</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://aipbx.bid/tr/about"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aipbx.bid/about"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aipbx.bid/de/about"/>
+    <xhtml:link rel="alternate" hreflang="az" href="https://aipbx.bid/az/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aipbx.bid/about"/>
+  </url>
+  <url>
+    <loc>https://aipbx.bid/de/about</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://aipbx.bid/tr/about"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aipbx.bid/about"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aipbx.bid/de/about"/>
+    <xhtml:link rel="alternate" hreflang="az" href="https://aipbx.bid/az/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aipbx.bid/about"/>
+  </url>
+  <url>
+    <loc>https://aipbx.bid/az/about</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://aipbx.bid/tr/about"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aipbx.bid/about"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aipbx.bid/de/about"/>
+    <xhtml:link rel="alternate" hreflang="az" href="https://aipbx.bid/az/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aipbx.bid/about"/>
+  </url>
+  <url>
+    <loc>https://aipbx.bid/tr/screenshots</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://aipbx.bid/tr/screenshots"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aipbx.bid/screenshots"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aipbx.bid/de/screenshots"/>
+    <xhtml:link rel="alternate" hreflang="az" href="https://aipbx.bid/az/screenshots"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aipbx.bid/screenshots"/>
+  </url>
+  <url>
+    <loc>https://aipbx.bid/screenshots</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://aipbx.bid/tr/screenshots"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aipbx.bid/screenshots"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aipbx.bid/de/screenshots"/>
+    <xhtml:link rel="alternate" hreflang="az" href="https://aipbx.bid/az/screenshots"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aipbx.bid/screenshots"/>
+  </url>
+  <url>
+    <loc>https://aipbx.bid/de/screenshots</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://aipbx.bid/tr/screenshots"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aipbx.bid/screenshots"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aipbx.bid/de/screenshots"/>
+    <xhtml:link rel="alternate" hreflang="az" href="https://aipbx.bid/az/screenshots"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aipbx.bid/screenshots"/>
+  </url>
+  <url>
+    <loc>https://aipbx.bid/az/screenshots</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://aipbx.bid/tr/screenshots"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aipbx.bid/screenshots"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aipbx.bid/de/screenshots"/>
+    <xhtml:link rel="alternate" hreflang="az" href="https://aipbx.bid/az/screenshots"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aipbx.bid/screenshots"/>
+  </url>
 </urlset>

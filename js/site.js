@@ -1,33 +1,56 @@
 // aipbx.bid — menu, language list, screenshot tabs and copy buttons.
 (function () {
+    // Keep bookmarks to the former home page sections and the old gallery.
+    var oldHome = /^\/(?:tr\/|de\/|az\/)?$/.test(location.pathname);
+    var oldFeatures = /^\/(?:tr\/|de\/|az\/)?features$/.test(location.pathname);
+    var moved = {'#features': '/features', '#mission': '/about', '#screenshots': '/screenshots'};
+    if ((oldHome && typeof moved[location.hash] === 'string') || (oldFeatures && location.hash === '#screenshots')) {
+        var prefix = location.pathname.match(/^\/(tr|de|az)\//);
+        location.replace((prefix ? '/' + prefix[1] : '') + moved[location.hash] + location.search);
+        return;
+    }
+
     var nav = document.getElementById('sxNav');
-    var burger = document.getElementById('sxBurger');
-    if (nav && burger) {
-        burger.addEventListener('click', function () {
-            var open = nav.classList.toggle('open');
-            burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    if (nav) {
+        var buttons = Array.from(nav.querySelectorAll('button[aria-controls]'));
+        var openButton = null;
+        function panelFor(button) {
+            return document.getElementById(button.getAttribute('aria-controls'));
+        }
+        function closeMenu() {
+            if (!openButton) return;
+            panelFor(openButton).hidden = true;
+            openButton.setAttribute('aria-expanded', 'false');
+            openButton = null;
+        }
+        function insideMenu(target) {
+            return openButton && (openButton.contains(target) || panelFor(openButton).contains(target));
+        }
+        buttons.forEach(function (button) {
+            button.addEventListener('click', function () {
+                var wasOpen = openButton === button;
+                closeMenu();
+                if (wasOpen) return;
+                openButton = button;
+                panelFor(button).hidden = false;
+                button.setAttribute('aria-expanded', 'true');
+            });
         });
-        // Closing on a link: the home page links are anchors on the same page.
-        document.querySelectorAll('#sxMobile a').forEach(function (a) {
-            a.addEventListener('click', function () { nav.classList.remove('open'); burger.setAttribute('aria-expanded', 'false'); });
+        document.addEventListener('click', function (event) {
+            if (!insideMenu(event.target) || event.target.closest('a')) closeMenu();
         });
+        document.addEventListener('focusin', function (event) {
+            if (!insideMenu(event.target)) closeMenu();
+        });
+        document.addEventListener('keydown', function (event) {
+            if (event.key !== 'Escape' || !openButton) return;
+            var button = openButton;
+            event.preventDefault();
+            closeMenu();
+            button.focus();
+        });
+        window.matchMedia('(max-width: 860px)').addEventListener('change', closeMenu);
     }
-
-    var lang = document.getElementById('sxLang');
-    if (lang) {
-        lang.querySelector('button').addEventListener('click', function (e) { e.stopPropagation(); lang.classList.toggle('open'); });
-        document.addEventListener('click', function () { lang.classList.remove('open'); });
-    }
-
-    var menus = document.querySelectorAll('.sx-res');
-    menus.forEach(function (menu) {
-        menu.querySelector('button').addEventListener('click', function (e) {
-            e.stopPropagation();
-            menus.forEach(function (m) { if (m !== menu) { m.classList.remove('open'); } });
-            menu.classList.toggle('open');
-        });
-    });
-    document.addEventListener('click', function () { menus.forEach(function (m) { m.classList.remove('open'); }); });
 
     document.querySelectorAll('[data-shot-tab]').forEach(function (tab) {
         tab.addEventListener('click', function () {

@@ -1,6 +1,6 @@
 <?php
 /**
- * aipbx.bid — features, portal screenshots, FAQ and sponsoring.
+ * aipbx.bid — features, FAQ and sponsoring.
  */
 $page = 'features';
 require_once __DIR__ . '/includes/data.php';
@@ -16,8 +16,10 @@ $featureVisuals = [
     'fa-database' => '/img/hero/crm.svg',
     'fa-heart-pulse' => '/img/shots/portal-health-sm.jpg',
 ];
-$head = [t('AiPBX özellikleri: yapay zekâ destekli açık kaynak IP santral', 'AiPBX features: the open-source IP PBX with AI', 'AiPBX Funktionen: die Open-Source-IP-Telefonanlage mit KI', az: 'AiPBX xüsusiyyətləri: süni intellektli açıq mənbəli IP santral'),
-    t('SIP ve VoIP santralde ne gerekiyorsa tek portalda: dahililer, SIP trunk, IVR, kuyruklar, çağrı merkezi, faks, WebRTC ve yapay zekâ.', 'Everything a SIP and VoIP phone system needs, in one portal: extensions, SIP trunks, IVR, queues, a call center, fax, WebRTC and AI.', 'Alles, was eine SIP- und VoIP-Telefonanlage braucht, in einem Portal: Nebenstellen, SIP-Trunks, IVR, Warteschlangen, Callcenter, Fax, WebRTC und KI.', az: 'SIP və VoIP santralda lazım olan hər şey bir portalda: daxili nömrələr, SIP trunk, IVR, növbələr, çağrı mərkəzi, faks, WebRTC və süni intellekt.')];
+$head = [
+    t('Bir santralde ne gerekiyorsa', 'Everything a phone system needs', 'Alles, was eine Telefonanlage braucht', az: 'Santralda lazım olan hər şey'),
+    t('Asterisk üzerine kurulu, tek bir portaldan yönetilir.', 'Built on Asterisk, managed from one web portal.', 'Auf Asterisk aufgebaut, über ein Webportal verwaltet.', az: 'Asterisk üzərində qurulub, bir portaldan idarə olunur.'),
+];
 ?>
 <!DOCTYPE html>
 <html lang="<?= e($LANG) ?>" data-lang="<?= e($LANG) ?>">
@@ -31,7 +33,6 @@ $head = [t('AiPBX özellikleri: yapay zekâ destekli açık kaynak IP santral', 
 <main>
     <?php include __DIR__ . '/includes/sections/pagehead.php'; ?>
     <?php include __DIR__ . '/includes/sections/features.php'; ?>
-    <?php include __DIR__ . '/includes/sections/screens.php'; ?>
     <?php include __DIR__ . '/includes/sections/faq.php'; ?>
     <?php include __DIR__ . '/includes/sections/sponsor.php'; ?>
 </main>

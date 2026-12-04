@@ -16,13 +16,15 @@ $langFlags = [
 
 // The Product and Resources menus keep the bar short.
 // A group is ['group' => label, 'items' => [[href, label, page key], ...]]; its button shows as active on any of its pages.
-$productGroup = ['group' => t('Ürün', 'Product', 'Produkt', az: 'Məhsul'), 'items' => [
+$productGroup = ['id' => 'sxProductLinks', 'group' => t('Ürün', 'Product', 'Produkt', az: 'Məhsul'), 'items' => [
     ['/features', t('Özellikler', 'Features', 'Funktionen', az: 'Xüsusiyyətlər'), 'features'],
+    ['/screenshots', t('Ekran Görüntüleri', 'Screenshots', 'Screenshots', az: 'Ekran görüntüləri'), 'screenshots'],
     ['/integrations', t('Entegrasyonlar', 'Integrations', 'Integrationen', az: 'İnteqrasiyalar'), 'integrations'],
     ['/install',  t('Kurulum', 'Install', 'Installation', az: 'Quraşdırma'), 'install'],
     ['/mobile',   t('Mobil', 'Mobile', 'Mobil', az: 'Mobil'), 'mobile'],
 ]];
-$resourceGroup = ['group' => t('Kaynaklar', 'Resources', 'Ressourcen', az: 'Resurslar'), 'items' => [
+$resourceGroup = ['id' => 'sxResourceLinks', 'group' => t('Kaynaklar', 'Resources', 'Ressourcen', az: 'Resurslar'), 'items' => [
+    ['/about',     t('AiPBX Hakkında', 'About AiPBX', 'Über AiPBX', az: 'AiPBX haqqında'), 'about'],
     ['/docs',      t('Belgeler', 'Docs', 'Doku', az: 'Sənədlər'), 'docs'],
     ['/faq',       t('SSS & Teknolojiler', 'FAQ & Tech', 'FAQ & Technik', az: 'Suallar & Texnologiya'), 'faq'],
     ['/why-php',   t('Neden PHP?', 'Why PHP?', 'Warum PHP?', az: 'Niyə PHP?'), 'why-php'],
@@ -39,7 +41,7 @@ $navItems = [
 ];
 $groupActive = static function (array $g) use ($page, $PAGE_SLUG): bool {
     foreach ($g['items'] as [$href, , $key]) {
-        if (($page ?? '') === $key || str_starts_with((string) $PAGE_SLUG, $href)) {
+        if (($page ?? '') === $key || str_starts_with((string) $PAGE_SLUG, $href . '/')) {
             return true;
         }
     }
@@ -55,10 +57,10 @@ $groupActive = static function (array $g) use ($page, $PAGE_SLUG): bool {
             <?php foreach ($navItems as $item): ?>
                 <?php if (isset($item['group'])): ?>
                     <li class="sx-res">
-                        <button type="button" class="sx-res-btn<?= $groupActive($item) ? ' active' : '' ?>" aria-haspopup="true" aria-expanded="false"><?= $item['group'] ?> <i class="fa-solid fa-chevron-down"></i></button>
-                        <div class="sx-res-menu">
+                        <button type="button" class="sx-res-btn<?= $groupActive($item) ? ' active' : '' ?>" aria-controls="<?= e($item['id']) ?>" aria-expanded="false"><?= $item['group'] ?> <i class="fa-solid fa-chevron-down"></i></button>
+                        <div class="sx-res-menu" id="<?= e($item['id']) ?>" hidden>
                             <?php foreach ($item['items'] as [$href, $label, $key]): ?>
-                                <a href="<?= $href ?>"<?= ($page ?? '') === $key ? ' class="active"' : '' ?>><?= $label ?></a>
+                                <a href="<?= $href ?>"<?= ($page ?? '') === $key ? ' class="active" aria-current="page"' : '' ?>><?= $label ?></a>
                             <?php endforeach; ?>
                         </div>
                     </li>
@@ -68,11 +70,11 @@ $groupActive = static function (array $g) use ($page, $PAGE_SLUG): bool {
             <?php endforeach; ?>
         </ul>
         <div class="sx-actions">
-            <div class="sx-lang" id="sxLang">
-                <button class="sx-lang-btn" type="button" aria-haspopup="true" aria-label="Language">
+            <div class="sx-lang">
+                <button class="sx-lang-btn" type="button" aria-expanded="false" aria-controls="sxLanguageLinks" aria-label="<?= e(t('Dil', 'Language', 'Sprache', az: 'Dil')) ?>">
                     <?= $langFlags[$LANG] ?><span><?= strtoupper($LANG) ?></span>
                 </button>
-                <div class="sx-lang-menu">
+                <div class="sx-lang-menu" id="sxLanguageLinks" hidden>
                     <?php foreach (SITE_LANGS as $l): ?>
                         <a href="<?= e(lang_url($PAGE_SLUG, $l)) ?>" hreflang="<?= $l ?>" lang="<?= $l ?>"<?= $l === $LANG ? ' class="active" aria-current="true"' : '' ?>><?= $langFlags[$l] ?><?= e($langNames[$l]) ?></a>
                     <?php endforeach; ?>
@@ -82,16 +84,16 @@ $groupActive = static function (array $g) use ($page, $PAGE_SLUG): bool {
             <a href="https://signup.upcloud.com/?promo=affiliate-aipbx250&amp;utm_source=aipbx&amp;utm_medium=affiliate&amp;utm_campaign=affiliate-aipbx250" class="sx-icon sx-icon-cloud" target="_blank" rel="noopener sponsored" aria-label="UpCloud" title="<?= e(['tr' => 'UpCloud ($250 Ücretsiz Kredi)', 'en' => 'UpCloud ($250 Free Credit)', 'de' => 'UpCloud ($250 Startguthaben)', 'az' => 'UpCloud ($250 Pulsuz Kredit)'][$LANG]) ?>"><i class="fa-solid fa-cloud"></i></a>
             <a href="<?= YOUTUBE_CHANNEL ?>" class="sx-icon sx-icon-yt" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube"><i class="fa-brands fa-youtube"></i></a>
             <a href="https://github.com/mahirgul/AiPBX" class="sx-icon sx-icon-gh" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><i class="fa-brands fa-github"></i></a>
-            <button class="sx-burger" id="sxBurger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="sxMobile"><span></span><span></span><span></span></button>
+            <button class="sx-burger" id="sxBurger" type="button" aria-label="<?= e(t('Menü', 'Menu', 'Menü', az: 'Menyu')) ?>" aria-expanded="false" aria-controls="sxMobile"><span></span><span></span><span></span></button>
         </div>
     </div>
-    <div class="sx-mobile" id="sxMobile">
+    <div class="sx-mobile" id="sxMobile" hidden>
         <?php foreach ($navItems as $item): ?>
             <?php if (isset($item['group'])): ?>
                 <details class="sx-mres"<?= $groupActive($item) ? ' open' : '' ?>>
                     <summary><?= $item['group'] ?> <i class="fa-solid fa-chevron-down"></i></summary>
-                    <?php foreach ($item['items'] as [$href, $label]): ?>
-                        <a href="<?= $href ?>"><?= $label ?></a>
+                    <?php foreach ($item['items'] as [$href, $label, $key]): ?>
+                        <a href="<?= $href ?>"<?= ($page ?? '') === $key ? ' aria-current="page"' : '' ?>><?= $label ?></a>
                     <?php endforeach; ?>
                 </details>
             <?php else: [$href, $label] = $item; ?>

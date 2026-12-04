@@ -42,6 +42,20 @@ $pageSeoMap = array (
     'az' => array ('title' => 'AiPBX xüsusiyyətləri: açıq mənbəli IP santral, SIP, VoIP və süni intellekt', 'desc' => 'AiPBX xüsusiyyətləri: AI səsli agentlər, ElevenLabs gözləmə musiqisi (MOH), Odoo & ERPNext qoşucuları, GDPR uyğunluğu, növbələr, faks, WebRTC və 23 dil.', 'keywords' => 'AiPBX xüsusiyyətləri, self-hosted PBX, AI voice agent, ElevenLabs gözləmə musiqisi, MOH, Odoo ERPNext Frappe, GDPR, çağrı mərkəzi, Asterisk 22, WebRTC, 23 dil'),
     'slug' => '/features',
   ),
+  'about' => array (
+    'tr' => array ('title' => 'AiPBX Hakkında — Vizyon, misyon ve hedefler', 'desc' => 'AiPBX’in açık kaynak, erişilebilir ve güvenli iletişim için vizyonunu, misyonunu ve hedeflerini keşfedin.', 'keywords' => 'AiPBX, açık kaynak iletişim, vizyon, misyon'),
+    'en' => array ('title' => 'About AiPBX — Why we build AiPBX', 'desc' => 'Explore the vision, mission and goals behind AiPBX and its approach to open, accessible and secure communication.', 'keywords' => 'AiPBX, open-source communication, vision, mission'),
+    'de' => array ('title' => 'Über AiPBX — Vision, Mission und Ziele', 'desc' => 'Entdecken Sie die Vision, Mission und Ziele von AiPBX für offene, barrierefreie und sichere Kommunikation.', 'keywords' => 'AiPBX, Open-Source-Kommunikation, Vision, Mission'),
+    'az' => array ('title' => 'AiPBX haqqında — Vizyon, missiya və hədəflər', 'desc' => 'AiPBX-in açıq, əlçatan və təhlükəsiz ünsiyyət üçün vizyonunu, missiyasını və hədəflərini öyrənin.', 'keywords' => 'AiPBX, açıq mənbəli ünsiyyət, vizyon, missiya'),
+    'slug' => '/about',
+  ),
+  'screenshots' => array (
+    'tr' => array ('title' => 'AiPBX Ekran Görüntüleri', 'desc' => 'AiPBX demo santralinin yönetim panelinden ve web portalından ekran görüntülerine bakın.', 'keywords' => 'AiPBX, ekran görüntüleri, demo santral, web portalı'),
+    'en' => array ('title' => 'AiPBX Screenshots', 'desc' => 'Browse screenshots of the AiPBX demo phone system and web portal.', 'keywords' => 'AiPBX, screenshots, demo PBX, web portal'),
+    'de' => array ('title' => 'AiPBX-Screenshots', 'desc' => 'Sehen Sie Screenshots der AiPBX-Demoanlage und ihres Webportals.', 'keywords' => 'AiPBX, Screenshots, Demo-Telefonanlage, Webportal'),
+    'az' => array ('title' => 'AiPBX ekran görüntüləri', 'desc' => 'AiPBX demo santralının və veb portalının ekran görüntülərinə baxın.', 'keywords' => 'AiPBX, ekran görüntüləri, demo santral, veb portal'),
+    'slug' => '/screenshots',
+  ),
   'integrations' => array (
     'tr' => array ('title' => 'AiPBX Entegrasyonları: Odoo, ERPNext, Microsoft Teams, CRM, SSO, AI & API', 'desc' => 'Odoo 17/18/19, ERPNext / Frappe, ClientFence VoIP Billing, Microsoft Teams Direct Routing SBC, Cisco CUCM, HubSpot, Zendesk, Openapi.com SMS/CNAM, n8n, SAML 2.0/OIDC SSO ve REST API v1.', 'keywords' => 'AiPBX entegrasyonları, Odoo 17 18 19, ERPNext, Frappe, ClientFence, FOSSBilling, VoIP billing, Microsoft Teams Direct Routing SBC, Cisco CUCM, HubSpot, Zendesk, Openapi.com, Zoho, n8n, SAML 2.0, OIDC, LDAP, ElevenLabs hold music, REST API v1, webhooks'),
     'en' => array ('title' => 'AiPBX Integrations: Odoo, ERPNext, Microsoft Teams, CRM, SSO, AI & API', 'desc' => 'Odoo 17/18/19, ERPNext / Frappe, ClientFence VoIP Billing, Microsoft Teams Direct Routing SBC, Cisco CUCM, HubSpot, Zendesk, Openapi.com SMS/CNAM, n8n, SAML 2.0/OIDC SSO, and REST API v1.', 'keywords' => 'AiPBX integrations, Odoo 17/18/19, ERPNext, Frappe, ClientFence, FOSSBilling, VoIP billing, Microsoft Teams Direct Routing SBC, Cisco CUCM, HubSpot, Zendesk, Openapi.com, Zoho, n8n, SAML 2.0, OIDC, LDAP, ElevenLabs hold music, REST API v1, webhooks'),
