@@ -1,7 +1,7 @@
 <?php
 /**
- * aipbx.bid — home page: what AiPBX is, the main features and where to go next.
- * Details have their own pages (features, install, videos, mobile) and /docs.
+ * aipbx.bid — home page: AiPBX introduction, feature carousel and main actions.
+ * Details have their own pages.
  */
 $page = 'index';
 require_once __DIR__ . '/includes/data.php';
@@ -39,25 +39,6 @@ require_once __DIR__ . '/includes/content.php';
         </div>
     </section>
 
-    <?php include __DIR__ . '/includes/sections/features.php'; ?>
-    <?php include __DIR__ . '/includes/sections/mission.php'; ?>
-    <?php include __DIR__ . '/includes/sections/screens.php'; ?>
-    <section class="sx-section" id="next">
-        <div class="sx-wrap">
-            <div class="sx-next">
-                <a href="/install" class="sx-next-card"><i class="fa-solid fa-terminal"></i>
-                    <b><?= t('Kurulum', 'Install', 'Installation', az: 'Quraşdırma') ?></b>
-                    <span><?= t('Tek komut, yaklaşık 15 dakika.', 'One command, about 15 minutes.', 'Ein Befehl, etwa 15 Minuten.', az: 'Bir əmr, təxminən 15 dəqiqə.') ?></span></a>
-                <a href="/videos" class="sx-next-card"><i class="fa-solid fa-circle-play"></i>
-                    <b><?= t('Videolar', 'Videos', 'Videos', az: 'Videolar') ?></b>
-                    <span><?= t('Kurulum ve panel, altyazılı anlatımla.', 'Installation and portal, narrated and subtitled.', 'Installation und Portal, mit Sprecher und Untertiteln.', az: 'Quraşdırma və panel, səsli izah və altyazı ilə.') ?></span></a>
-                <a href="/mobile" class="sx-next-card"><i class="fa-solid fa-mobile-screen"></i>
-                    <b><?= t('Mobil', 'Mobile', 'Mobil', az: 'Mobil') ?></b>
-                    <span><?= t('Android ve iOS uygulamaları.', 'Android and iOS apps.', 'Android- und iOS-Apps.', az: 'Android və iOS tətbiqləri.') ?></span></a>
-            </div>
-            <p class="sx-more"><a href="/features"><?= t('Bütün özellikler, ekranlar ve sık sorulanlar', 'All features, screenshots and questions', 'Alle Funktionen, Screenshots und Fragen', az: 'Bütün xüsusiyyətlər, ekranlar və suallar') ?> →</a></p>
-        </div>
-    </section>
 </main>
 
 <?php include __DIR__ . '/includes/footer.php'; ?>

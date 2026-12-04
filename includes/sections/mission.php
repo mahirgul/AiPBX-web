@@ -3,7 +3,7 @@
 ?>
     <section class="sx-section" id="mission" aria-labelledby="mission-heading">
         <div class="sx-wrap">
-            <h2 class="sx-h2" id="mission-heading"><?= t('AiPBX’in amacı', 'Why we build AiPBX', 'Warum wir AiPBX entwickeln', az: 'AiPBX-in məqsədi') ?></h2>
+            <h1 class="sx-h2" id="mission-heading"><?= t('AiPBX’in amacı', 'Why we build AiPBX', 'Warum wir AiPBX entwickeln', az: 'AiPBX-in məqsədi') ?></h1>
             <div class="sx-grid sx-mission-grid">
                 <article class="sx-card">
                     <div class="sx-tone-bg sx-tone-blue ico" aria-hidden="true"><i class="fa-solid fa-globe"></i></div>

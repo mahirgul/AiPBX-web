@@ -12,7 +12,7 @@ $rel = latest_release();
             · <?= t('MIT lisansı', 'MIT License', 'MIT-Lizenz', az: 'MIT lisenziyası') ?>
         </div>
         <div class="sx-footer-links">
-            <a href="<?= e(lang_url('/', $LANG, false) . '#mission') ?>"><?= t('Vizyon ve Misyon', 'Vision and Mission', 'Vision und Mission', az: 'Vizyon və Missiya') ?></a>
+            <a href="/about"><?= t('Vizyon ve Misyon', 'Vision and Mission', 'Vision und Mission', az: 'Vizyon və Missiya') ?></a>
             <a href="/docs"><?= t('Dokümantasyon', 'Documentation', 'Dokumentation', az: 'Sənədlər') ?></a>
             <a href="/why-php"><?= t('Neden PHP?', 'Why PHP?', 'Warum PHP?', az: 'Niyə PHP?') ?></a>
             <a href="/faq"><?= t('SSS & Teknolojiler', 'FAQ & Tech', 'FAQ & Technik', az: 'Suallar & Texnologiya') ?></a>
