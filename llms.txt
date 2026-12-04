@@ -1,4 +1,4 @@
-# AiPBX (v1.82.18) — Open-Source AI-Powered Enterprise IP PBX
+# AiPBX (v1.82.19) — Open-Source AI-Powered Enterprise IP PBX
 > Free, MIT-licensed enterprise IP telephony platform built on Asterisk 22 LTS, PJSIP, WebRTC, Nginx Port 443 ALPN multiplexing, Go WebSocket chat, 23 interface languages (100% translated, 7,211 strings), and a modular plugin system with an Ed25519-signed community catalog.
 
 ## Core Platform
@@ -7,7 +7,7 @@
 - **One-Command Installer & Rollback Upgrades**: Ubuntu Server 26.04 LTS+ (`x86_64` & `ARM64`); automated database backups (`aipbx-backup`), `aipbx-update` with automatic rollback, `aipbx-selftest`, `firewalld` + `fail2ban` jails, Passkeys (WebAuthn/FIDO2), and TOTP 2FA.
 - **Privacy & Telecom Compliance**: 100% opt-in compliance presets for GDPR, KVKK (Turkey Law 6698), US CCPA/FCC, HIPAA, PCI-DSS v4.0, and LGPD; pre-call DTMF consent/opt-out, periodic recording beep, live Luhn PII redaction, nightly retention purge, SAR JSON export, Right to Erasure, and Cloud AI Lock.
 
-## AI & Voice Automation (`v1.82.18`)
+## AI & Voice Automation (`v1.82.19`)
 - **Built-in AI Voice Agents (`/ai-agent`)**: Realtime (OpenAI Realtime, Gemini Live, xAI, Qwen, OpenAI-compatible) and Cascade (`STT -> LLM -> TTS`) agents bridged over Asterisk ARI or AudioSocket, Guided Setup Wizard (`/ai-wizard`), per-agent call recording with CDR playback, Knowledge Base RAG (`ai-knowledge`), saved external SQL/HTTP tools, DTMF collection/sending, and autonomous outbound IVR navigation (`dial_and_navigate`).
 - **Local TTS & Detectors (`ailocal` / `aipbx-ai`)**: On-premise CPU/GPU ONNX voices — **EMA Lightning** (Turkish), **Piper**, and **Kokoro** — plus optional **Silero VAD** and **Smart Turn** end-of-turn detectors (`https://aipbx.bid/docs/local-ai`).
 - **Cloud AI (`aicloud`)**: Multi-account provider management with `SecretBox` encryption and monthly quota tracking for OpenAI, Google Gemini, Groq, Deepgram, ElevenLabs, Microsoft Azure AI Speech, Amazon Polly, OpenRouter, NVIDIA NIM, Qwen, and any OpenAI-compatible endpoint including self-hosted Ollama (`https://aipbx.bid/docs/cloud-ai`).
