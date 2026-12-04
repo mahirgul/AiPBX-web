@@ -167,6 +167,12 @@
 .sx-frame-bar i { width: 11px; height: 11px; border-radius: 50%; background: #cbd5e1; display: block; }
 .sx-frame img { display: block; width: 100%; height: auto; }
 
+/* Project mission */
+#mission { scroll-margin-top: 72px; }
+.sx-grid.sx-mission-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); margin-top: 28px; }
+.sx-mission-grid ul { padding-inline-start: 1.15em; margin: 0; color: var(--sx-muted); font-size: .92rem; }
+.sx-mission-grid li + li { margin-top: 6px; }
+
 /* Features */
 .sx-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
 .sx-card { background: #fff; border: 1px solid var(--sx-line); border-radius: var(--sx-radius); padding: 22px; }

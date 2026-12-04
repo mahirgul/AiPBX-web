@@ -14,11 +14,13 @@ $langFlags = [
     'de' => '<svg class="flag-icon" viewBox="0 0 900 600" width="20" height="14" aria-hidden="true"><rect width="900" height="600" fill="#fff"/><rect width="900" height="200" fill="#ed2939"/><rect y="400" width="900" height="200" fill="#ed2939"/></svg>', 'az' => '<svg class="flag-icon" viewBox="0 0 1200 800" width="20" height="14" aria-hidden="true"><rect width="1200" height="800" fill="#00B5E2"/><rect y="267" width="1200" height="266" fill="#EF3340"/><rect y="533" width="1200" height="267" fill="#509E2F"/><circle cx="580" cy="400" r="92" fill="#fff"/><circle cx="604" cy="400" r="76" fill="#EF3340"/><polygon fill="#fff" points="680,354 673,382 647,367 662,393 634,400 662,407 647,433 673,418 680,446 687,418 713,433 698,407 726,400 698,393 713,367 687,382"/></svg>',
 ];
 
-// Two menus keep the bar short: Product (features, integrations) and Resources (docs, FAQ, Why PHP, videos).
+// The Product and Resources menus keep the bar short.
 // A group is ['group' => label, 'items' => [[href, label, page key], ...]]; its button shows as active on any of its pages.
 $productGroup = ['group' => t('Ürün', 'Product', 'Produkt', az: 'Məhsul'), 'items' => [
     ['/features', t('Özellikler', 'Features', 'Funktionen', az: 'Xüsusiyyətlər'), 'features'],
     ['/integrations', t('Entegrasyonlar', 'Integrations', 'Integrationen', az: 'İnteqrasiyalar'), 'integrations'],
+    ['/install',  t('Kurulum', 'Install', 'Installation', az: 'Quraşdırma'), 'install'],
+    ['/mobile',   t('Mobil', 'Mobile', 'Mobil', az: 'Mobil'), 'mobile'],
 ]];
 $resourceGroup = ['group' => t('Kaynaklar', 'Resources', 'Ressourcen', az: 'Resurslar'), 'items' => [
     ['/docs',      t('Belgeler', 'Docs', 'Doku', az: 'Sənədlər'), 'docs'],
@@ -31,8 +33,6 @@ $resourceGroup = ['group' => t('Kaynaklar', 'Resources', 'Ressourcen', az: 'Resu
 $demoItem = ['https://aipbx.bid/demo/' . (in_array($LANG, ['tr', 'de'], true) ? $LANG : 'en') . '/dashboard/', t('Dene', 'Try', 'Testen', az: 'Sına'), ''];
 $navItems = [
     $productGroup,
-    ['/install',  t('Kurulum', 'Install', 'Installation', az: 'Quraşdırma'), 'install'],
-    ['/mobile',   t('Mobil', 'Mobile', 'Mobil', az: 'Mobil'), 'mobile'],
     $resourceGroup,
     $demoItem,
     ['/contact',  t('İletişim', 'Contact', 'Kontakt', az: 'Əlaqə'), 'contact'],

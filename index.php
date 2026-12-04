@@ -40,6 +40,7 @@ require_once __DIR__ . '/includes/content.php';
     </section>
 
     <?php include __DIR__ . '/includes/sections/features.php'; ?>
+    <?php include __DIR__ . '/includes/sections/mission.php'; ?>
     <?php include __DIR__ . '/includes/sections/screens.php'; ?>
     <section class="sx-section" id="next">
         <div class="sx-wrap">
