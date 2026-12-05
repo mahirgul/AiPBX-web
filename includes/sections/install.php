@@ -28,6 +28,7 @@
                     </ul>
                     <a href="https://github.com/mahirgul/AiPBX/blob/main/INSTALL.md" class="sx-btn sx-btn-ghost" target="_blank" rel="noopener"><i class="fa-solid fa-book"></i> <?= t('Kurulum kılavuzu', 'Installation guide', 'Installationsanleitung', az: 'Quraşdırma bələdçisi') ?></a>
                     <a href="/docs" class="sx-btn sx-btn-ghost"><i class="fa-solid fa-life-ring"></i> <?= t('Dokümantasyon', 'Documentation', 'Dokumentation', az: 'Sənədlər') ?></a>
+                    <a href="/security" class="sx-btn sx-btn-ghost"><i class="fa-solid fa-shield-halved"></i> <?= t('Güvenlik rehberi', 'Security guide', 'Sicherheitsleitfaden', az: 'Təhlükəsizlik bələdçisi') ?></a>
                     <div class="sx-install-hosting">
                         <div class="sx-install-hosting-title">
                             <i class="sx-install-hosting-icon fa-solid fa-cloud"></i>
