@@ -25,6 +25,7 @@ $productGroup = ['id' => 'sxProductLinks', 'group' => t('Ürün', 'Product', 'Pr
 ]];
 $resourceGroup = ['id' => 'sxResourceLinks', 'group' => t('Kaynaklar', 'Resources', 'Ressourcen', az: 'Resurslar'), 'items' => [
     ['/about',     t('AiPBX Hakkında', 'About AiPBX', 'Über AiPBX', az: 'AiPBX haqqında'), 'about'],
+    ['/security',  t('Güvenlik', 'Security', 'Sicherheit', az: 'Təhlükəsizlik'), 'security'],
     ['/docs',      t('Belgeler', 'Docs', 'Doku', az: 'Sənədlər'), 'docs'],
     ['/faq',       t('SSS & Teknolojiler', 'FAQ & Tech', 'FAQ & Technik', az: 'Suallar & Texnologiya'), 'faq'],
     ['/why-php',   t('Neden PHP?', 'Why PHP?', 'Warum PHP?', az: 'Niyə PHP?'), 'why-php'],

@@ -368,6 +368,7 @@
 .sx-article p, .sx-article li { color: var(--sx-text); font-size: 1rem; line-height: 1.7; }
 .sx-article ul, .sx-article ol { padding-left: 22px; margin: 12px 0 18px; }
 .sx-article li { margin-bottom: 8px; }
+.sx-security-guide h2[id] { scroll-margin-top: 80px; }
 .sx-callout { background: var(--sx-soft); border: 1px solid var(--sx-line); border-left: 4px solid var(--sx-primary); border-radius: 10px; padding: 16px 20px; margin: 20px 0; color: var(--sx-text); }
 .sx-table-wrap { overflow-x: auto; margin: 16px 0 24px; border: 1px solid var(--sx-line); border-radius: 12px; background: #fff; }
 .sx-table { width: 100%; border-collapse: collapse; font-size: .94rem; }

@@ -49,6 +49,13 @@ $pageSeoMap = array (
     'az' => array ('title' => 'AiPBX haqqında — Vizyon, missiya və hədəflər', 'desc' => 'AiPBX-in açıq, əlçatan və təhlükəsiz ünsiyyət üçün vizyonunu, missiyasını və hədəflərini öyrənin.', 'keywords' => 'AiPBX, açıq mənbəli ünsiyyət, vizyon, missiya'),
     'slug' => '/about',
   ),
+  'security' => array (
+    'tr' => array ('title' => 'AiPBX Güvenlik Rehberi', 'desc' => 'AiPBX güvenliğini kurulumdan üretime adım adım inceleyin. Linux, firewall, TLS, SIP, kullanıcı rolleri, güncellemeler ve şifreli yedekler.', 'keywords' => 'AiPBX güvenlik, Linux güvenliği, IP santral, güvenlik duvarı, SIP TLS, şifreli yedek'),
+    'en' => array ('title' => 'AiPBX Security Guide', 'desc' => 'Follow AiPBX security from installation to production. Linux hardening, firewall, TLS, SIP, user roles, updates and encrypted backups.', 'keywords' => 'AiPBX security, Linux hardening, PBX security, firewall, SIP TLS, encrypted backups'),
+    'de' => array ('title' => 'AiPBX-Sicherheitsleitfaden', 'desc' => 'AiPBX-Sicherheit von der Installation bis zum Betrieb. Linux-Härtung, Firewall, TLS, SIP, Rollen, Updates und verschlüsselte Backups.', 'keywords' => 'AiPBX Sicherheit, Linux-Härtung, Telefonanlage, Firewall, SIP TLS, verschlüsselte Backups'),
+    'az' => array ('title' => 'AiPBX Təhlükəsizlik Bələdçisi', 'desc' => 'Quraşdırmadan istismara qədər AiPBX təhlükəsizliyi. Linux, firewall, TLS, SIP, rollar, yeniləmələr və şifrələnmiş ehtiyat nüsxələr.', 'keywords' => 'AiPBX təhlükəsizlik, Linux, IP santral, firewall, SIP TLS, şifrələnmiş ehtiyat nüsxə'),
+    'slug' => '/security',
+  ),
   'screenshots' => array (
     'tr' => array ('title' => 'AiPBX Ekran Görüntüleri', 'desc' => 'AiPBX demo santralinin yönetim panelinden ve web portalından ekran görüntülerine bakın.', 'keywords' => 'AiPBX, ekran görüntüleri, demo santral, web portalı'),
     'en' => array ('title' => 'AiPBX Screenshots', 'desc' => 'Browse screenshots of the AiPBX demo phone system and web portal.', 'keywords' => 'AiPBX, screenshots, demo PBX, web portal'),

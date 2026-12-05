@@ -948,4 +948,44 @@
     <xhtml:link rel="alternate" hreflang="az" href="https://aipbx.bid/az/screenshots"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aipbx.bid/screenshots"/>
   </url>
+  <url>
+    <loc>https://aipbx.bid/tr/security</loc>
+    <lastmod>2026-12-05</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://aipbx.bid/tr/security"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aipbx.bid/security"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aipbx.bid/de/security"/>
+    <xhtml:link rel="alternate" hreflang="az" href="https://aipbx.bid/az/security"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aipbx.bid/security"/>
+  </url>
+  <url>
+    <loc>https://aipbx.bid/security</loc>
+    <lastmod>2026-12-05</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://aipbx.bid/tr/security"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aipbx.bid/security"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aipbx.bid/de/security"/>
+    <xhtml:link rel="alternate" hreflang="az" href="https://aipbx.bid/az/security"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aipbx.bid/security"/>
+  </url>
+  <url>
+    <loc>https://aipbx.bid/de/security</loc>
+    <lastmod>2026-12-05</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://aipbx.bid/tr/security"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aipbx.bid/security"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aipbx.bid/de/security"/>
+    <xhtml:link rel="alternate" hreflang="az" href="https://aipbx.bid/az/security"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aipbx.bid/security"/>
+  </url>
+  <url>
+    <loc>https://aipbx.bid/az/security</loc>
+    <lastmod>2026-12-05</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://aipbx.bid/tr/security"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aipbx.bid/security"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aipbx.bid/de/security"/>
+    <xhtml:link rel="alternate" hreflang="az" href="https://aipbx.bid/az/security"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aipbx.bid/security"/>
+  </url>
 </urlset>
