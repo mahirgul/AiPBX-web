@@ -50,10 +50,10 @@ $pageSeoMap = array (
     'slug' => '/about',
   ),
   'security' => array (
-    'tr' => array ('title' => 'AiPBX Güvenlik Rehberi', 'desc' => 'AiPBX güvenliğini kurulumdan üretime adım adım inceleyin. Linux, firewall, TLS, SIP, kullanıcı rolleri, güncellemeler ve şifreli yedekler.', 'keywords' => 'AiPBX güvenlik, Linux güvenliği, IP santral, güvenlik duvarı, SIP TLS, şifreli yedek'),
-    'en' => array ('title' => 'AiPBX Security Guide', 'desc' => 'Follow AiPBX security from installation to production. Linux hardening, firewall, TLS, SIP, user roles, updates and encrypted backups.', 'keywords' => 'AiPBX security, Linux hardening, PBX security, firewall, SIP TLS, encrypted backups'),
-    'de' => array ('title' => 'AiPBX-Sicherheitsleitfaden', 'desc' => 'AiPBX-Sicherheit von der Installation bis zum Betrieb. Linux-Härtung, Firewall, TLS, SIP, Rollen, Updates und verschlüsselte Backups.', 'keywords' => 'AiPBX Sicherheit, Linux-Härtung, Telefonanlage, Firewall, SIP TLS, verschlüsselte Backups'),
-    'az' => array ('title' => 'AiPBX Təhlükəsizlik Bələdçisi', 'desc' => 'Quraşdırmadan istismara qədər AiPBX təhlükəsizliyi. Linux, firewall, TLS, SIP, rollar, yeniləmələr və şifrələnmiş ehtiyat nüsxələr.', 'keywords' => 'AiPBX təhlükəsizlik, Linux, IP santral, firewall, SIP TLS, şifrələnmiş ehtiyat nüsxə'),
+    'tr' => array ('title' => 'AiPBX Güvenlik Rehberi', 'desc' => 'AiPBX’in Linux, Asterisk, portal ve API için sağladığı güvenlik önlemlerini ve kurulum yöneticisinin yapması gerekenleri öğrenin.', 'keywords' => 'AiPBX güvenlik, Linux güvenliği, IP santral, güvenlik duvarı, SIP TLS, şifreli yedek'),
+    'en' => array ('title' => 'AiPBX Security Guide', 'desc' => 'See the protections AiPBX provides for Linux, Asterisk, the portal and API, and the steps administrators take to secure a deployment.', 'keywords' => 'AiPBX security, Linux hardening, PBX security, firewall, SIP TLS, encrypted backups'),
+    'de' => array ('title' => 'AiPBX-Sicherheitsleitfaden', 'desc' => 'Erfahren Sie, wie AiPBX Linux, Asterisk, Portal und API schützt und welche Schritte Administratoren für den sicheren Betrieb übernehmen.', 'keywords' => 'AiPBX Sicherheit, Linux-Härtung, Telefonanlage, Firewall, SIP TLS, verschlüsselte Backups'),
+    'az' => array ('title' => 'AiPBX Təhlükəsizlik Bələdçisi', 'desc' => 'AiPBX-in Linux, Asterisk, portal və API üçün qoruması və administratorun təhlükəsiz quraşdırma addımları ilə tanış olun.', 'keywords' => 'AiPBX təhlükəsizlik, Linux, IP santral, firewall, SIP TLS, şifrələnmiş ehtiyat nüsxə'),
     'slug' => '/security',
   ),
   'screenshots' => array (
