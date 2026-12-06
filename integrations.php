@@ -228,8 +228,44 @@ $categories = [
     [
         'id' => 'web-messaging-data',
         'heading' => t('Web, Mesajlaşma, Harici Veri & Depolama', 'Web, Messaging, External Data & Storage', 'Web, Messaging, Externe Daten & Speicher', az: 'Veb, Mesajlaşma, Xarici Verilənlər & Saxlama'),
-        'lead' => t('Web sitenizden tek tıkla arama, SMS/SMTP geçitleri, harici veritabanı CNAM sorgusu ve S3 arşivleme.', 'Click-to-call website widgets, SMS/SMTP gateways, external DB caller ID lookup, and S3 archiving.', 'Click-to-Call-Web-Widgets, SMS-/SMTP-Gateways, externe Datenbank-CNAM-Abfrage und S3-Archivierung.', az: 'Veb saytdan kliklə zəng, SMS/SMTP keçidləri, xarici DB CNAM sorğusu və S3 arxivləşdirmə.'),
+        'lead' => t('WhatsApp Business ve Telegram paylaşımlı gelen kutuları, web sitenizden tıkla-ara, SMS/SMTP geçitleri, CNAM sorgusu ve S3 arşivleme.', 'Shared WhatsApp Business and Telegram inboxes, click-to-call website widgets, SMS/SMTP gateways, external DB caller ID lookup, and S3 archiving.', 'Gemeinsame WhatsApp-Business- und Telegram-Posteingänge, Click-to-Call-Web-Widgets, SMS-/SMTP-Gateways, CNAM-Abfrage und S3-Archivierung.', az: 'WhatsApp Business və Telegram paylaşılan gələnlər qutuları, veb saytdan kliklə zəng, SMS/SMTP keçidləri, CNAM sorğusu və S3 arxivləşdirmə.'),
         'items' => [
+            [
+                'wide' => false,
+                'badge' => 'WHATSAPP BUSINESS',
+                'badgeBg' => '#16a34a',
+                'icon' => 'fa-brands fa-whatsapp',
+                'iconColor' => '#16a34a',
+                'title' => t('WhatsApp Business Paylaşımlı Gelen Kutusu', 'WhatsApp Business Shared Inbox', 'WhatsApp Business Geteilter Posteingang', az: 'WhatsApp Business Paylaşılan Gələnlər Qutusu'),
+                'desc' => t(
+                    'Meta WhatsApp Cloud API için çoklu numara destekli paylaşımlı gelen kutusu: ajan kuyrukları, sohbet devirleri, medya/dosya ekleri, onaylı şablon mesajlar ve Meta app secret webhook doğrulaması (whatsapp eklentisi).',
+                    'Multi-number shared inbox for Meta WhatsApp Cloud API: agent queues, conversation transfers, media/file attachments, approved template messages, and Meta app secret webhook verification (whatsapp plugin).',
+                    'Gemeinsamer Posteingang für die Meta WhatsApp Cloud API mit mehreren Nummern: Agenten-Warteschlangen, Übergaben, Medienanhänge, freigegebene Vorlagen und Webhook-Verifizierung.',
+                    az: 'Meta WhatsApp Cloud API üçün çoxnömrəli paylaşılan gələnlər qutusu: agent növbələri, söhbət ötürmələri, media əlavələri, təsdiqlənmiş şablonlar və webhook doğrulaması (whatsapp plagini).'
+                ),
+                'links' => [
+                    ['https://github.com/mahirgul/AiPBX-plugins/tree/main/plugins/community/whatsapp', 'fa-brands fa-github', 'WhatsApp Plugin', true, true],
+                    ['/docs/plugin-development', 'fa-solid fa-book', t('Eklenti Rehberi', 'Plugin Guide', 'Plugin-Anleitung', az: 'Plagin Bələdçisi'), false, false],
+                ],
+            ],
+            [
+                'wide' => false,
+                'badge' => 'TELEGRAM INBOX',
+                'badgeBg' => '#0ea5e9',
+                'icon' => 'fa-brands fa-telegram',
+                'iconColor' => '#0ea5e9',
+                'title' => t('Telegram Paylaşımlı Gelen Kutusu', 'Telegram Shared Inbox', 'Telegram Geteilter Posteingang', az: 'Telegram Paylaşılan Gələnlər Qutusu'),
+                'desc' => t(
+                    'Telegram Bot API (BotFather token ve imzalı webhook secret) ile paylaşımlı gelen kutusu: ajan kuyrukları, sohbet devirleri, medya/dosya ekleri ve yeni kuyruk/devir e-posta bildirimleri (telegram eklentisi).',
+                    'Shared inbox for Telegram Bot API (BotFather token and webhook secret): agent queues, conversation handoffs, media/file attachments, and e-mail notifications for new queue items and transfers (telegram plugin).',
+                    'Gemeinsamer Posteingang für die Telegram Bot API (BotFather-Token & Webhook-Secret): Agenten-Warteschlangen, Übergaben, Medienanhänge und E-Mail-Benachrichtigungen.',
+                    az: 'Telegram Bot API (BotFather token və webhook secret) üçün paylaşılan gələnlər qutusu: agent növbələri, söhbət ötürmələri, media əlavələri və e-poçt bildirişləri (telegram plagini).'
+                ),
+                'links' => [
+                    ['https://github.com/mahirgul/AiPBX-plugins/tree/main/plugins/community/telegram', 'fa-brands fa-github', 'Telegram Plugin', true, true],
+                    ['/docs/plugin-development', 'fa-solid fa-book', t('Eklenti Rehberi', 'Plugin Guide', 'Plugin-Anleitung', az: 'Plagin Bələdçisi'), false, false],
+                ],
+            ],
             [
                 'wide' => false,
                 'badge' => 'WEB WIDGETS & WORDPRESS',
@@ -282,10 +318,10 @@ $categories = [
                 'iconColor' => '#6d28d9',
                 'title' => t('Eklenti Kataloğu, VoIP Billing (ClientFence) & Özel .zip SDK', 'Signed Plugin Catalog, VoIP Billing (ClientFence) & .zip SDK', 'Signierter Plugin-Katalog, VoIP Billing & .zip-SDK', az: 'İmzalı Plagin Kataloqu, VoIP Billing & .zip SDK'),
                 'desc' => t(
-                    '13 resmi eklentiye ek olarak imzalı topluluk kataloğu: VoIP Billing (ClientFence / FOSSBilling), HubSpot, Zendesk, Auto-Dialer & AMD, CNAM & SMS/MMS (Openapi.com dahil), LDAP Sync ve Operatör Şablonları; ya da kendi .zip eklentinizi yükleyin.',
-                    'Signed community catalog alongside 13 official plugins: VoIP Billing (ClientFence / FOSSBilling), HubSpot, Zendesk, Auto-Dialer & AMD, CNAM & SMS/MMS (incl. Openapi.com), LDAP Sync, and Provider Templates; or upload your own .zip package.',
-                    'Signierter Community-Katalog neben 13 offiziellen Plugins: VoIP Billing (ClientFence / FOSSBilling), HubSpot, Zendesk, Auto-Dialer & AMD, CNAM & SMS/MMS (inkl. Openapi.com), LDAP Sync und Provider-Vorlagen; oder eigenes .zip-Paket.',
-                    az: '13 rəsmi plaginlə yanaşı imzalı icma kataloqu: VoIP Billing (ClientFence / FOSSBilling), HubSpot, Zendesk, Auto-Dialer & AMD, CNAM & SMS/MMS (Openapi.com daxil), LDAP Sync və ya öz .zip paketiniz.'
+                    '13 resmi eklentiye ek olarak imzalı topluluk kataloğu: WhatsApp Business, Telegram Inbox, VoIP Billing (ClientFence / FOSSBilling), HubSpot, Zendesk, Auto-Dialer & AMD, CNAM & SMS/MMS (Openapi.com dahil), LDAP Sync ve Operatör Şablonları; ya da kendi .zip eklentinizi yükleyin.',
+                    'Signed community catalog alongside 13 official plugins: WhatsApp Business, Telegram Inbox, VoIP Billing (ClientFence / FOSSBilling), HubSpot, Zendesk, Auto-Dialer & AMD, CNAM & SMS/MMS (incl. Openapi.com), LDAP Sync, and Provider Templates; or upload your own .zip package.',
+                    'Signierter Community-Katalog neben 13 offiziellen Plugins: WhatsApp Business, Telegram Inbox, VoIP Billing (ClientFence / FOSSBilling), HubSpot, Zendesk, Auto-Dialer & AMD, CNAM & SMS/MMS (inkl. Openapi.com), LDAP Sync und Provider-Vorlagen; oder eigenes .zip-Paket.',
+                    az: '13 rəsmi plaginlə yanaşı imzalı icma kataloqu: WhatsApp Business, Telegram Inbox, VoIP Billing (ClientFence / FOSSBilling), HubSpot, Zendesk, Auto-Dialer & AMD, CNAM & SMS/MMS (Openapi.com daxil), LDAP Sync və ya öz .zip paketiniz.'
                 ),
                 'links' => [
                     ['/docs/plugin-development', 'fa-solid fa-wrench', t('Eklenti Geliştirici Rehberi', 'Plugin Developer Guide', 'Plugin-Entwicklerhandbuch', az: 'Plagin Tərtibatçı Bələdçisi'), false, false],

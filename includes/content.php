@@ -94,6 +94,8 @@ $features = [
 ];
 
 $shots = [
+    ['portal-contacts', t('Favoriler & meşguliyet', 'Contacts & presence', 'Kontakte & Präsenz', az: 'Kontaktlar & status'),
+        t('Yıldızlı favori kişilerinizin anlık meşguliyet (BLF) durumlarını izleyin; tek tıkla sesli arama, görüntülü arama veya sohbet başlatın.', 'Monitor live BLF presence for your starred favorite contacts and launch audio calls, video calls, or chat in one click.', 'Live-Präsenzstatus (BLF) Ihrer Favoriten im Blick behalten und per Klick Audio-, Videoanrufe oder Chats starten.', az: 'Ulduzlu favorit kontaktlarınızın real vaxt statusunu izləyin; bir kliklə səsli, görüntülü zəng və ya söhbət başladın.')],
     ['portal-health', t('Sağlık kontrolleri', 'Health checks', 'Zustandsprüfungen', az: 'Sağlamlıq yoxlamaları'),
         t('Santral kendini izler; bir sorun olduğunda e-posta gönderir.', 'The PBX watches itself and sends an e-mail when something is wrong.', 'Die Anlage überwacht sich selbst und meldet Probleme per E-Mail.', az: 'Santral özünü izləyir; problem olduqda e-poçt göndərir.')],
     ['portal-local-ai', t('Yerel TTS', 'Local TTS', 'Lokale Sprachausgabe', az: 'Yerli səsləndirmə'),
