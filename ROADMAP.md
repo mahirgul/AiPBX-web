@@ -13,3 +13,9 @@ Review duplicate markup, styles and locale routing using the
 Extend existing website includes and style utilities when the public pages need a
 shared component. Check desktop, mobile, locale routes and canonical URLs after
 consolidation.
+
+The reviewed public pages use the shared head, navigation and footer includes.
+Simple content pages can use `includes/section-page.php`. The localized
+`404.php` has its own head and handles the error response directly, keeping
+404 status and locale selection independent of the redirect and cookie logic
+for ordinary pages.
