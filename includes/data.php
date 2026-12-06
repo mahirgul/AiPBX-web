@@ -320,6 +320,7 @@ const GITHUB_IOS_REPO = 'mahirgul/AiPBX-ios';
 const GITHUB_ODOO_REPO = 'mahirgul/AiPBX-Odoo';
 const GITHUB_FRAPPE_REPO = 'mahirgul/AiPBX-Frappe';
 const GITHUB_BROWSER_REPO = 'mahirgul/AiPBX-browser';
+const FIREFOX_ADDON_URL = 'https://addons.mozilla.org/en-US/firefox/addon/aipbx-browser/';
 
 function latest_release(string $repo = GITHUB_REPO): array {
     static $rels = [];
