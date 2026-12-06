@@ -11,7 +11,7 @@
     "website": "https://aipbx.bid",
     "repo": "https://github.com/mahirgul/AiPBX",
     "license": "MIT License",
-    "version": "1.82.21",
+    "version": "1.82.22",
     "androidVersion": "1.82.0",
     "build": "60",
     "releaseDate": "2026-12-06",
@@ -68,10 +68,10 @@
     }
   ],
   "hero": {
-    "badgeTR": "✨ AiPBX 1.82.21 — %100 Ücretsiz & Açık Kaynak Yapay Zekâ Destekli VoIP SIP Santral",
-    "badgeEN": "✨ AiPBX 1.82.21 — 100% Free & Open Source AI-Powered VoIP SIP PBX",
-    "badgeDE": "✨ AiPBX 1.82.21 — Enterprise IP-Telefonanlage",
-    "badgeAZ": "✨ AiPBX 1.82.21 — Korporativ IP Santral Platforması",
+    "badgeTR": "✨ AiPBX 1.82.22 — %100 Ücretsiz & Açık Kaynak Yapay Zekâ Destekli VoIP SIP Santral",
+    "badgeEN": "✨ AiPBX 1.82.22 — 100% Free & Open Source AI-Powered VoIP SIP PBX",
+    "badgeDE": "✨ AiPBX 1.82.22 — Enterprise IP-Telefonanlage",
+    "badgeAZ": "✨ AiPBX 1.82.22 — Korporativ IP Santral Platforması",
     "titleTR": "%100 Açık Kaynak & Yapay Zekâ Destekli Kurumsal VoIP & SIP Santral",
     "titleEN": "100% Free Open Source & AI-Powered Enterprise VoIP & SIP PBX",
     "titleDE": "Enterprise IP-Telefonie, Konsequent Durchdacht.",
