@@ -67,6 +67,51 @@
             if (navigator.clipboard) { navigator.clipboard.writeText(text).then(done); }
         });
     });
+
+    var secTabs = document.querySelectorAll('[data-sec-tab]');
+    var secPanels = document.querySelectorAll('[data-sec-panel]');
+    if (secTabs.length && secPanels.length) {
+        var activateSec = function (id, updateHash) {
+            secTabs.forEach(function (t) {
+                var active = t.getAttribute('data-sec-tab') === id;
+                t.classList.toggle('active', active);
+                t.setAttribute('aria-selected', active ? 'true' : 'false');
+            });
+            secPanels.forEach(function (p) {
+                var active = p.getAttribute('data-sec-panel') === id;
+                if (active) { p.removeAttribute('hidden'); } else { p.setAttribute('hidden', ''); }
+            });
+            if (updateHash && window.history && window.history.replaceState) {
+                window.history.replaceState(null, '', '#' + id);
+            }
+        };
+        var activateSecFromHash = function () {
+            var hash = (window.location.hash || '').replace(/^#/, '');
+            if (!hash) { return; }
+            var target = document.getElementById(hash);
+            if (!target) { return; }
+            var panel = target.closest ? target.closest('[data-sec-panel]') : null;
+            if (panel) {
+                activateSec(panel.getAttribute('data-sec-panel'), false);
+                if (typeof target.scrollIntoView === 'function') { target.scrollIntoView(); }
+            }
+        };
+        secTabs.forEach(function (tab) {
+            tab.addEventListener('click', function () {
+                activateSec(tab.getAttribute('data-sec-tab'), true);
+            });
+        });
+        document.querySelectorAll('[data-sec-jump]').forEach(function (btn) {
+            btn.addEventListener('click', function () {
+                var id = btn.getAttribute('data-sec-jump');
+                activateSec(id, true);
+                var panel = document.getElementById('panel-' + id);
+                if (panel && typeof panel.scrollIntoView === 'function') { panel.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+            });
+        });
+        activateSecFromHash();
+        window.addEventListener('hashchange', activateSecFromHash);
+    }
 })();
 
 // The home-page hero leaves its first feature visible without JavaScript.
