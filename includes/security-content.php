@@ -1,14 +1,15 @@
 <?php
 /** Product controls are based on the referenced release. Deployment choices follow separately. */
-$source = 'https://github.com/mahirgul/AiPBX/blob/v1.82.19/';
+$source = 'https://github.com/mahirgul/AiPBX/blob/v1.82.22/';
 
 $securitySections = [
     'built-in' => [
-        'title' => t('AiPBX olarak güvenlik için ne yaptık?', 'What AiPBX does for security', 'Was AiPBX für die Sicherheit tut', az: 'AiPBX təhlükəsizlik üçün nə edir?'),
-        'intro' => t('Kurulumun hazırladığı güvenlik önlemleri, kodda uyguladığımız kontroller ve yönetici isterse etkinleştirebileceği seçenekler.',
-            'Protections the installer sets up, checks enforced by the code, and controls administrators can choose to enable.',
-            'Schutz durch die Installation, Prüfungen im Code und Optionen, die Administratoren aktivieren können.',
-            az: 'Quraşdırıcının hazırladığı qoruma, kodun tətbiq etdiyi yoxlamalar və administratorun aktiv edə biləcəyi seçimlər.'),
+        'badge' => t('Bölüm 1 · Geliştirme Ekibi', 'Part 1 · Engineering Team', 'Teil 1 · Entwicklerteam', az: 'Bölmə 1 · İnkişaf Qrupu'),
+        'title' => t('Geliştirme sırasında güvenlik için neler yaptık?', 'What we built for security during development', 'Was wir während der Entwicklung für die Sicherheit gebaut haben', az: 'İnkişaf zamanı təhlükəsizlik üçün nələr etdik?'),
+        'intro' => t('AiPBX geliştirme ekibi olarak kurulum betiklerinde, sunucu servislerinde ve uygulama kodunda varsayılan olarak uyguladığımız korumalar.',
+            'Protections our engineering team builds into the installer scripts, host services, and application code by default.',
+            'Schutzmaßnahmen, die unser Entwicklerteam standardmäßig in Installationsskripten, Host-Diensten und Anwendungscode umsetzt.',
+            az: 'AiPBX inkişaf qrupu olaraq quraşdırma skriptlərində, server xidmətlərində və tətbiq kodunda standart olaraq tətbiq etdiyimiz qorumalar.'),
         'topics' => [
             'linux' => [
                 t('Linux ve kurulum', 'Linux and installation', 'Linux und Installation', az: 'Linux və quraşdırma'),
@@ -77,11 +78,12 @@ $securitySections = [
         ],
     ],
     'operator' => [
-        'title' => t('Kurulum yöneticisi olarak ne yapmalısınız?', 'What you should do as an administrator', 'Was Sie als Administrator tun sollten', az: 'Administrator kimi nə etməlisiniz?'),
-        'intro' => t('Bu adımları ilk kurulumdan canlı kullanıma kadar kendi ağınıza, cihazlarınıza ve veri politikanıza göre uygulayın.',
-            'Follow these steps from installation to go-live, adapting them to your network, devices and data policy.',
-            'Setzen Sie diese Schritte von der Installation bis zur Inbetriebnahme passend zu Ihrem Netz, Ihren Geräten und Ihren Datenschutzvorgaben um.',
-            az: 'Bu addımları quraşdırmadan istismara qədər öz şəbəkənizə, cihazlarınıza və məlumat siyasətinizə uyğun tətbiq edin.'),
+        'badge' => t('Bölüm 2 · Sistem Yöneticileri', 'Part 2 · System Administrators', 'Teil 2 · Systemadministratoren', az: 'Bölmə 2 · Sistem Administratorları'),
+        'title' => t('Yöneticiler neler yapabilir ve neler yapmalı?', 'What administrators can and should do', 'Was Administratoren tun können und sollten', az: 'Administratorlar nələr edə bilər və etməlidir?'),
+        'intro' => t('Kendi sunucunuzda ilk kurulumdan canlı kullanıma kadar yöneticilerin alabileceği ek önlemler ve mutlaka uygulaması gereken adımlar.',
+            'Optional hardening controls and essential operational steps administrators should apply from initial setup to production.',
+            'Optionale Härtungsmaßnahmen und notwendige Betriebsschritte, die Administratoren von der Installation bis zum Produktivbetrieb umsetzen sollten.',
+            az: 'Öz serverinizdə ilkin quraşdırmadan canlı istifadəyə qədər administratorların görə biləcəyi əlavə tədbirlər və mütləq tətbiq etməli olduğu addımlar.'),
         'topics' => [
             'install' => [
                 t('Sunucuyu hazırlayın ve kurulum kaynağını doğrulayın', 'Prepare the host and verify the installation source', 'Server vorbereiten und Installationsquelle prüfen', az: 'Serveri hazırlayın və quraşdırma mənbəyini yoxlayın'),

@@ -18,54 +18,76 @@ include __DIR__ . '/pagehead.php';
 <section class="sx-section">
     <div class="sx-wrap">
         <article class="sx-article sx-security-guide">
-            <nav class="sx-article-actions" aria-label="<?= e($sectionNavigationLabel) ?>">
-                <?php foreach ($securitySections as $id => $sectionContent): ?>
-                    <a class="sx-btn <?= $id === 'built-in' ? 'sx-btn-primary' : 'sx-btn-ghost' ?>" href="#<?= e($id) ?>">
+            <div class="sx-tabs sx-security-tabs" role="tablist" aria-label="<?= e($sectionNavigationLabel) ?>">
+                <?php $i = 0; foreach ($securitySections as $id => $sectionContent): ?>
+                    <button type="button"
+                            class="sx-tab<?= $i === 0 ? ' active' : '' ?>"
+                            role="tab"
+                            aria-selected="<?= $i === 0 ? 'true' : 'false' ?>"
+                            aria-controls="panel-<?= e($id) ?>"
+                            data-sec-tab="<?= e($id) ?>">
                         <?= $sectionContent['title'] ?>
-                    </a>
-                <?php endforeach; ?>
-            </nav>
+                    </button>
+                <?php $i++; endforeach; ?>
+            </div>
 
-            <?php foreach ($securitySections as $id => $sectionContent): ?>
-                <section aria-labelledby="<?= e($id) ?>">
-                    <h2 id="<?= e($id) ?>"><?= $sectionContent['title'] ?></h2>
-                    <p><?= $sectionContent['intro'] ?></p>
+            <?php $i = 0; foreach ($securitySections as $id => $sectionContent): ?>
+                <section id="panel-<?= e($id) ?>"
+                         class="sx-security-panel"
+                         role="tabpanel"
+                         data-sec-panel="<?= e($id) ?>"<?= $i > 0 ? ' hidden' : '' ?>>
+                    <div class="sx-security-banner sx-security-banner--<?= e($id) ?>">
+                        <span class="sx-security-badge"><?= $sectionContent['badge'] ?></span>
+                        <h2 id="<?= e($id) ?>"><?= $sectionContent['title'] ?></h2>
+                        <p><?= $sectionContent['intro'] ?></p>
+                    </div>
 
                     <?php foreach ($sectionContent['topics'] as $topicId => [$title, $paragraph, $references]): ?>
-                        <h3 id="<?= e($topicId) ?>"><?= $title ?></h3>
-                        <p><?= $paragraph ?></p>
+                        <div class="sx-security-topic">
+                            <h3 id="<?= e($topicId) ?>"><?= $title ?></h3>
+                            <p><?= $paragraph ?></p>
 
-                        <?php if ($topicId === 'firewall'): ?>
-                            <?php $firewallCheck = "sudo firewall-cmd --get-active-zones
+                            <?php if ($topicId === 'firewall'): ?>
+                                <?php $firewallCheck = "sudo firewall-cmd --get-active-zones
 sudo firewall-cmd --list-all-zones
 sudo ss -lntup
 sudo fail2ban-client status"; ?>
-                            <div class="sx-code">
-                                <button type="button" class="sx-copy" data-copy="<?= e($firewallCheck) ?>"><?= t('Kopyala', 'Copy', 'Kopieren', az: 'Kopyala') ?></button>
-                                <code><?= e($firewallCheck) ?></code>
-                            </div>
-                        <?php endif; ?>
+                                <div class="sx-code">
+                                    <button type="button" class="sx-copy" data-copy="<?= e($firewallCheck) ?>"><?= t('Kopyala', 'Copy', 'Kopieren', az: 'Kopyala') ?></button>
+                                    <code><?= e($firewallCheck) ?></code>
+                                </div>
+                            <?php endif; ?>
 
-                        <p>
-                            <strong><?= t('Kaynaklar', 'References', 'Quellen', az: 'Mənbələr') ?></strong> ·
-                            <?php foreach ($references as $index => $reference): ?>
-                                <?php
-                                $internal = str_starts_with($reference, '/');
-                                $slug = basename(parse_url($reference, PHP_URL_PATH));
-                                $label = $internal ? ucwords(str_replace('-', ' ', $slug)) : $slug;
-                                ?>
-                                <?= $index === 0 ? '' : ' · ' ?><a href="<?= e($internal ? lang_url($reference, $LANG, false) : $reference) ?>"><?= e($label) ?></a>
-                            <?php endforeach; ?>
-                        </p>
+                            <p class="sx-security-refs">
+                                <strong><?= t('Kaynaklar', 'References', 'Quellen', az: 'Mənbələr') ?></strong> ·
+                                <?php foreach ($references as $index => $reference): ?>
+                                    <?php
+                                    $internal = str_starts_with($reference, '/');
+                                    $slug = basename(parse_url($reference, PHP_URL_PATH));
+                                    $label = $internal ? ucwords(str_replace('-', ' ', $slug)) : $slug;
+                                    ?>
+                                    <?= $index === 0 ? '' : ' · ' ?><a href="<?= e($internal ? lang_url($reference, $LANG, false) : $reference) ?>"><?= e($label) ?></a>
+                                <?php endforeach; ?>
+                            </p>
+                        </div>
                     <?php endforeach; ?>
-                </section>
-            <?php endforeach; ?>
 
-            <div class="sx-article-actions">
-                <a class="sx-btn sx-btn-primary" href="https://github.com/mahirgul/AiPBX/security/advisories/new">
-                    <?= t('Güvenlik açığını özel olarak bildir', 'Report a vulnerability privately', 'Schwachstelle privat melden', az: 'Zəifliyi məxfi bildirin') ?>
-                </a>
-            </div>
+                    <div class="sx-article-actions">
+                        <?php if ($id === 'built-in'): ?>
+                            <button type="button" class="sx-btn sx-btn-ghost" data-sec-jump="operator">
+                                <?= t('Bölüm 2: Yöneticiler neler yapmalı? →', 'Part 2: What administrators should do →', 'Teil 2: Was Administratoren tun sollten →', az: 'Bölmə 2: Administratorlar nə etməlidir? →') ?>
+                            </button>
+                        <?php else: ?>
+                            <button type="button" class="sx-btn sx-btn-ghost" data-sec-jump="built-in">
+                                <?= t('← Bölüm 1: Geliştirme ekibi korumaları', '← Part 1: Engineering team protections', '← Teil 1: Schutz durch das Entwicklerteam', az: '← Bölmə 1: İnkişaf qrupu qorumaları') ?>
+                            </button>
+                        <?php endif; ?>
+                        <a class="sx-btn sx-btn-primary" href="https://github.com/mahirgul/AiPBX/security/advisories/new">
+                            <?= t('Güvenlik açığını özel olarak bildir', 'Report a vulnerability privately', 'Schwachstelle privat melden', az: 'Zəifliyi məxfi bildirin') ?>
+                        </a>
+                    </div>
+                </section>
+            <?php $i++; endforeach; ?>
         </article>
     </div>
 </section>
