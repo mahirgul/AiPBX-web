@@ -28,7 +28,7 @@
 - **Plugin SDK & Signed Community Catalog**: Custom `.zip` plugins (`plugin.json`, `plg_*` tables, Safe Mode circuit breaker) plus Ed25519-signed community catalog (Auto Dialer & AMD, HubSpot Call Log, Zendesk Missed Calls, CNAM & SMS/MMS incl. Openapi.com, LDAP Sync, SIP Provider Templates, VoIP Billing) at https://github.com/mahirgul/AiPBX-plugins.
 
 ## Mobile Apps, Browser Extension & Hardware Provisioning
-- **AiPBX Browser (Chrome / Edge / Firefox)**: Desktop browser extension for click-to-call `tel:` links, right-click dialing, WebRTC call controls, extension directory, DND/queue management, and call/voicemail notifications (`https://addons.mozilla.org/en-US/firefox/addon/aipbx-browser/`, `https://github.com/mahirgul/AiPBX-browser`, privacy policy: `https://aipbx.bid/browser-privacy/`).
+- **AiPBX Browser (Chrome / Edge / Firefox)**: Desktop browser extension for click-to-call `tel:` links, right-click dialing, WebRTC call controls, extension directory, DND/queue management, and call/voicemail notifications (`https://chromewebstore.google.com/detail/aipbx-browser/afnmnaclijhijadbdiinmnmekmmnfjkc`, `https://addons.mozilla.org/en-US/firefox/addon/aipbx-browser/`, `https://github.com/mahirgul/AiPBX-browser`, privacy policy: `https://aipbx.bid/browser-privacy/`).
 - **Android App (Kotlin)**: WebRTC + Push wake-up (FCM), video calls, Go WebSocket chat, directory — Google Play (https://play.google.com/store/apps/details?id=com.mhrgl.AiPBX) and GitHub Releases APK (https://github.com/mahirgul/AiPBX-Android).
 - **iOS App (SwiftUI / CallKit)**: WebRTC + CallKit, chat, directory, DND/forwarding — GitHub Releases (`AiPBX-unsigned.ipa`, `AiPBX-Simulator.zip`, v1.50.36+) at https://github.com/mahirgul/AiPBX-ios.
 - **Desk Phones & Network Services**: Zero-touch HTTPS/TFTP/FTP/DHCP/NTP provisioning for Yealink (including OpenVPN `.tar` builder), Grandstream, Fanvil, Snom, Poly, and Cisco (`https://aipbx.bid/docs/phones`).
@@ -66,5 +66,5 @@
 ## Author & Repositories
 - Author: Mahir Gül — https://www.mhrgl.com
 - Core PBX: https://github.com/mahirgul/AiPBX
-- Browser Extension: https://github.com/mahirgul/AiPBX-browser (Firefox Add-ons: https://addons.mozilla.org/en-US/firefox/addon/aipbx-browser/)
+- Browser Extension: https://github.com/mahirgul/AiPBX-browser (Chrome Web Store: https://chromewebstore.google.com/detail/aipbx-browser/afnmnaclijhijadbdiinmnmekmmnfjkc, Firefox Add-ons: https://addons.mozilla.org/en-US/firefox/addon/aipbx-browser/)
 - Documentation Sitemap: https://aipbx.bid/sitemap-docs.xml
