@@ -63,7 +63,8 @@
     document.querySelectorAll('[data-copy]').forEach(function (btn) {
         btn.addEventListener('click', function () {
             var text = btn.getAttribute('data-copy');
-            var done = function () { var o = btn.textContent; btn.textContent = '✓'; setTimeout(function () { btn.textContent = o; }, 1800); };
+            if (!btn.dataset.copyOrig) { btn.dataset.copyOrig = btn.textContent; }
+            var done = function () { btn.textContent = '✓'; clearTimeout(btn._copyTimer); btn._copyTimer = setTimeout(function () { btn.textContent = btn.dataset.copyOrig; }, 1800); };
             if (navigator.clipboard) { navigator.clipboard.writeText(text).then(done); }
         });
     });

@@ -72,7 +72,7 @@ $groupActive = static function (array $g) use ($page, $PAGE_SLUG): bool {
         </ul>
         <div class="sx-actions">
             <div class="sx-lang">
-                <button class="sx-lang-btn" type="button" aria-expanded="false" aria-controls="sxLanguageLinks" aria-label="<?= e(t('Dil', 'Language', 'Sprache', az: 'Dil')) ?>">
+                <button class="sx-lang-btn" type="button" aria-expanded="false" aria-controls="sxLanguageLinks" aria-label="<?= e(strip_tags(strip_foreign_lang(t('Dil', 'Language', 'Sprache', az: 'Dil'), $LANG))) ?>">
                     <?= $langFlags[$LANG] ?><span><?= strtoupper($LANG) ?></span>
                 </button>
                 <div class="sx-lang-menu" id="sxLanguageLinks" hidden>
@@ -85,7 +85,7 @@ $groupActive = static function (array $g) use ($page, $PAGE_SLUG): bool {
             <a href="https://signup.upcloud.com/?promo=affiliate-aipbx250&amp;utm_source=aipbx&amp;utm_medium=affiliate&amp;utm_campaign=affiliate-aipbx250" class="sx-icon sx-icon-cloud" target="_blank" rel="noopener sponsored" aria-label="UpCloud" title="<?= e(['tr' => 'UpCloud ($250 Ücretsiz Kredi)', 'en' => 'UpCloud ($250 Free Credit)', 'de' => 'UpCloud ($250 Startguthaben)', 'az' => 'UpCloud ($250 Pulsuz Kredit)'][$LANG]) ?>"><i class="fa-solid fa-cloud"></i></a>
             <a href="<?= YOUTUBE_CHANNEL ?>" class="sx-icon sx-icon-yt" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube"><i class="fa-brands fa-youtube"></i></a>
             <a href="https://github.com/mahirgul/AiPBX" class="sx-icon sx-icon-gh" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><i class="fa-brands fa-github"></i></a>
-            <button class="sx-burger" id="sxBurger" type="button" aria-label="<?= e(t('Menü', 'Menu', 'Menü', az: 'Menyu')) ?>" aria-expanded="false" aria-controls="sxMobile"><span></span><span></span><span></span></button>
+            <button class="sx-burger" id="sxBurger" type="button" aria-label="<?= e(strip_tags(strip_foreign_lang(t('Menü', 'Menu', 'Menü', az: 'Menyu'), $LANG))) ?>" aria-expanded="false" aria-controls="sxMobile"><span></span><span></span><span></span></button>
         </div>
     </div>
     <div class="sx-mobile" id="sxMobile" hidden>

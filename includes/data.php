@@ -217,7 +217,7 @@ function localize_links(string $html, string $lang): string {
         $url  = $m[1];
         $path = parse_url($url, PHP_URL_PATH) ?? '/';
         if (str_starts_with($url, '//')
-            || preg_match('#^/(tr|en|de|az|css|js|img|downloads|admin|api|cdn-cgi|\.well-known)(/|$)#', $path)
+            || preg_match('#^/(tr|en|de|az|css|js|img|downloads|admin|api|cdn-cgi|\.well-known|browser-privacy|demo)(/|$)#', $path)
             || str_contains(basename($path), '.')) {
             return $m[0];
         }
