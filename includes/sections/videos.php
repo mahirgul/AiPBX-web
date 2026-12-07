@@ -9,9 +9,12 @@
             <p class="sx-lead"><?= t('Kurulumu ve paneli adım adım, altyazılı anlatımla izleyin.', 'Watch the installation and the portal step by step, narrated and subtitled.', 'Installation und Portal Schritt für Schritt, mit Sprecher und Untertiteln.', az: 'Quraşdırmanı və paneli addım-addım, səsli izah və altyazı ilə izləyin.') ?></p>
             <div class="sx-videos">
                 <?php foreach ($vids as $kind => $vid): ?>
+                <?php $vTitle = $kind === 'install'
+                    ? t('AiPBX adım adım kurulum videosu', 'AiPBX step-by-step installation video', 'AiPBX Schritt-für-Schritt-Installationsvideo', az: 'AiPBX addım-addım quraşdırma videosu')
+                    : t('AiPBX yönetim paneli menü turu videosu', 'AiPBX admin portal menu tour video', 'AiPBX Verwaltungsportal-Menütour-Video', az: 'AiPBX idarəetmə paneli menyu turu videosu'); ?>
                 <figure class="sx-video-card">
                     <button type="button" class="sx-video" data-yt="<?= e($vid) ?>" data-lang="<?= e($LANG) ?>" aria-label="<?= e(['tr' => 'Videoyu oynat', 'en' => 'Play video', 'de' => 'Video abspielen', 'az' => 'Videonu oynat'][$LANG]) ?>">
-                        <img src="https://i.ytimg.com/vi/<?= e($vid) ?>/hqdefault.jpg" alt="" loading="lazy" width="480" height="360">
+                        <img src="https://i.ytimg.com/vi/<?= e($vid) ?>/hqdefault.jpg" alt="<?= e($vTitle) ?>" loading="lazy" decoding="async" width="480" height="360">
                         <span class="sx-play"><i class="fa-solid fa-play"></i></span>
                     </button>
                     <figcaption><?= $kind === 'install'
