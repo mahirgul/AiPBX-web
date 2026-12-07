@@ -68,6 +68,7 @@ $seoOverride = [
     'desc'  => mb_strimwidth($firstPara !== '' ? $firstPara : 'AiPBX documentation: ' . $title, 0, 160, '…'),
     'slug'  => '/docs/' . $current,
     'english_only' => true,
+    'noindex' => ($query !== '' || !empty($notFound) || $LANG !== 'en'),
 ];
 $h = fn($s) => htmlspecialchars((string) $s, ENT_QUOTES | ENT_SUBSTITUTE | ENT_HTML5, 'UTF-8');
 ?>
@@ -76,7 +77,6 @@ $h = fn($s) => htmlspecialchars((string) $s, ENT_QUOTES | ENT_SUBSTITUTE | ENT_H
 <head>
     <?php include __DIR__ . '/includes/head.php'; ?>
     <?php include __DIR__ . '/includes/seo-helper.php'; ?>
-    <?php if ($query !== '' || !empty($notFound) || $LANG !== 'en'): ?><meta name="robots" content="noindex, follow"><?php endif; ?>
     <link rel="stylesheet" href="/css/docs-md.css?v=1.1.1">
 </head>
 

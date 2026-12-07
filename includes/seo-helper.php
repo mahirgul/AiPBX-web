@@ -326,14 +326,20 @@ if (in_array($pageKey, ['install', 'videos'], true)) {
 <meta name="description" content="<?= e($seoDesc) ?>">
 <meta name="keywords" content="<?= e($seoKw) ?>">
 <meta name="author" content="Mahir Gül">
+<?php if (!empty($seoOverride['noindex'])): ?>
+<meta name="robots" content="noindex, follow">
+<?php else: ?>
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<?php endif; ?>
 
 <!-- Canonical & Hreflang -->
 <link rel="canonical" href="<?= e($canonical) ?>">
+<?php if ($altUrls !== []): ?>
 <?php foreach ($altUrls as $l => $u): ?>
 <link rel="alternate" hreflang="<?= $l ?>" href="<?= e($u) ?>">
 <?php endforeach; ?>
 <link rel="alternate" hreflang="x-default" href="<?= e($altUrls['en']) ?>">
+<?php endif; ?>
 
 <!-- Open Graph -->
 <meta property="og:site_name" content="AiPBX">
