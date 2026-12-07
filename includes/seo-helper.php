@@ -171,9 +171,14 @@ if (isset($seoOverride)) {
         $seoKw = $seoOverride['keywords'];
     }
     $seoSlug   = $seoOverride['slug'];
-    $canonical = lang_url($seoSlug, $LANG);
-    foreach (SITE_LANGS as $l) {
-        $altUrls[$l] = lang_url($seoSlug, $l);
+    if (!empty($seoOverride['english_only'])) {
+        $canonical = lang_url($seoSlug, DEFAULT_LANG);
+        $altUrls   = [];
+    } else {
+        $canonical = lang_url($seoSlug, $LANG);
+        foreach (SITE_LANGS as $l) {
+            $altUrls[$l] = lang_url($seoSlug, $l);
+        }
     }
 }
 
