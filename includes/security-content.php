@@ -1,6 +1,6 @@
 <?php
 /** Product controls are based on the referenced release. Deployment choices follow separately. */
-$source = 'https://github.com/mahirgul/AiPBX/blob/v1.82.23/';
+$source = 'https://github.com/mahirgul/AiPBX/blob/v1.82.24/';
 
 $securitySections = [
     'built-in' => [
