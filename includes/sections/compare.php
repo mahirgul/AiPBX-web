@@ -69,36 +69,38 @@ $rows = [
 ?>
 <section class="sx-section">
     <div class="sx-wrap">
-        <div style="overflow-x:auto">
-            <table class="sx-table" style="width:100%;border-collapse:collapse;background:var(--sx-card);border:1px solid var(--sx-border);border-radius:12px;overflow:hidden">
-                <thead>
-                    <tr style="background:var(--sx-bg-alt);text-align:left">
-                        <th style="padding:14px 16px;border-bottom:1px solid var(--sx-border)"><?= t('Özellik', 'Capability', 'Funktion', az: 'Xüsusiyyət') ?></th>
-                        <th style="padding:14px 16px;border-bottom:1px solid var(--sx-border);color:var(--sx-primary)">AiPBX (MIT)</th>
-                        <th style="padding:14px 16px;border-bottom:1px solid var(--sx-border)">FreePBX</th>
-                        <th style="padding:14px 16px;border-bottom:1px solid var(--sx-border)">Issabel</th>
-                        <th style="padding:14px 16px;border-bottom:1px solid var(--sx-border)">3CX</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <?php foreach ($rows as $r): ?>
-                    <tr>
-                        <td style="padding:12px 16px;border-bottom:1px solid var(--sx-border);font-weight:600"><?= e($r[0]) ?></td>
-                        <td style="padding:12px 16px;border-bottom:1px solid var(--sx-border)"><?= e($r[1]) ?></td>
-                        <td style="padding:12px 16px;border-bottom:1px solid var(--sx-border)"><?= e($r[2]) ?></td>
-                        <td style="padding:12px 16px;border-bottom:1px solid var(--sx-border)"><?= e($r[3]) ?></td>
-                        <td style="padding:12px 16px;border-bottom:1px solid var(--sx-border)"><?= e($r[4]) ?></td>
-                    </tr>
-                    <?php endforeach; ?>
-                </tbody>
-            </table>
-        </div>
+        <article class="sx-article">
+            <div class="sx-table-wrap">
+                <table class="sx-table">
+                    <thead>
+                        <tr>
+                            <th scope="col"><?= t('Özellik', 'Capability', 'Funktion', az: 'Xüsusiyyət') ?></th>
+                            <th scope="col">AiPBX (MIT)</th>
+                            <th scope="col">FreePBX</th>
+                            <th scope="col">Issabel</th>
+                            <th scope="col">3CX</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <?php foreach ($rows as $r): ?>
+                        <tr>
+                            <th scope="row"><?= $r[0] ?></th>
+                            <td><?= $r[1] ?></td>
+                            <td><?= $r[2] ?></td>
+                            <td><?= $r[3] ?></td>
+                            <td><?= $r[4] ?></td>
+                        </tr>
+                        <?php endforeach; ?>
+                    </tbody>
+                </table>
+            </div>
 
-        <div class="sx-cta-row" style="margin-top:28px;display:flex;gap:12px;flex-wrap:wrap">
-            <a href="<?= e(lang_url('/install', $LANG)) ?>" class="sx-btn sx-btn-primary"><i class="fa-solid fa-terminal"></i> <?= t('Tek Komutla Kur', 'Install in One Command', 'Mit einem Befehl installieren', az: 'Bir əmrlə quraşdır') ?></a>
-            <a href="<?= e(lang_url('/features', $LANG)) ?>" class="sx-btn sx-btn-ghost"><i class="fa-solid fa-list-check"></i> <?= t('Tüm Özellikler', 'All Features', 'Alle Funktionen', az: 'Bütün xüsusiyyətlər') ?></a>
-            <a href="/docs" class="sx-btn sx-btn-ghost"><i class="fa-solid fa-book"></i> <?= t('Dokümantasyon', 'Documentation', 'Dokumentation', az: 'Sənədlər') ?></a>
-            <a href="<?= e(lang_url('/why-php', $LANG)) ?>" class="sx-btn sx-btn-ghost"><i class="fa-solid fa-server"></i> <?= t('Mimari & Kapasite', 'Architecture & Sizing', 'Architektur & Kapazität', az: 'Memarlıq və Tutum') ?></a>
-        </div>
+            <div class="sx-article-actions">
+                <a href="<?= e(lang_url('/install', $LANG)) ?>" class="sx-btn sx-btn-primary"><i class="fa-solid fa-terminal"></i> <?= t('Tek Komutla Kur', 'Install in One Command', 'Mit einem Befehl installieren', az: 'Bir əmrlə quraşdır') ?></a>
+                <a href="<?= e(lang_url('/features', $LANG)) ?>" class="sx-btn sx-btn-ghost"><i class="fa-solid fa-list-check"></i> <?= t('Tüm Özellikler', 'All Features', 'Alle Funktionen', az: 'Bütün xüsusiyyətlər') ?></a>
+                <a href="/docs" class="sx-btn sx-btn-ghost"><i class="fa-solid fa-book"></i> <?= t('Dokümantasyon', 'Documentation', 'Dokumentation', az: 'Sənədlər') ?></a>
+                <a href="<?= e(lang_url('/why-php', $LANG)) ?>" class="sx-btn sx-btn-ghost"><i class="fa-solid fa-server"></i> <?= t('Mimari & Kapasite', 'Architecture & Sizing', 'Architektur & Kapazität', az: 'Memarlıq və Tutum') ?></a>
+            </div>
+        </article>
     </div>
 </section>
