@@ -11,35 +11,35 @@ $pageSeoMap = array (
   array (
     'tr' => 
     array (
-      'title' => 'AiPBX — Açık kaynak, yapay zekâ destekli IP santral',
-      'desc' => 'Tek komutla kurulan ücretsiz kurumsal IP santral: Asterisk 22, AI sesli ajanlar, ElevenLabs bekleme müziği, Odoo & ERPNext bağlayıcıları, WebRTC, Android/iOS, faks.',
-      'keywords' => 'AiPBX, %100 ücretsiz IP santral, açık kaynak IP santral, yapay zeka destekli santral, AI voice agent, ElevenLabs bekleme müziği, MOH, Odoo VoIP, ERPNext Frappe, Asterisk 22, PJSIP, WebRTC softphone, CallKit, QR eşleştirme, KVKK GDPR, 23 dil',
+      'title' => 'AiPBX — Açık kaynak, yerleşik yapay zekâlı IP ve sanal santral',
+      'desc' => 'Tek komutla kurulan ücretsiz açık kaynak IP santral, sanal santral ve çağrı merkezi: Asterisk 22, yerleşik AI sesli ajanlar, SIP trunk, WebRTC, Odoo/ERPNext, Android/iOS, faks.',
+      'keywords' => 'AiPBX, %100 ücretsiz IP santral, ücretsiz PBX, açık kaynak IP santral, opensource PBX, sanal santral, bulut santral, kurumsal IP santral, yazılımsal santral, yerleşik yapay zeka, yapay zeka destekli santral, AI ajan, AI voice agent, çağrı merkezi, çağrı merkezi yazılımı, birleşik iletişim, ACD, IVR, sesli yanıt sistemi, çağrı kuyruğu, çağrı kaydı, çağrı filtreleme, BLF, CDR, ElevenLabs bekleme müziği, MOH, Odoo VoIP, ERPNext Frappe, Asterisk 22, PJSIP, SIP trunk, SIP sunucu, VoIP sunucu, WebRTC softphone, SIP TLS, SRTP, T.38 faks, Opus, G.729, CallKit, QR eşleştirme, KVKK GDPR, 23 dil',
     ),
     'en' => 
     array (
-      'title' => 'AiPBX — Open-source IP PBX with AI built in',
-      'desc' => 'Self-hosted MIT open-source IP PBX installed with one command: Asterisk 22, AI voice agents, ElevenLabs hold music, Odoo & ERPNext connectors, WebRTC, iOS/Android, fax.',
-      'keywords' => 'AiPBX, self-hosted PBX, open source IP PBX, AI voice agent, ElevenLabs hold music, MOH, Odoo VoIP connector, ERPNext Frappe, Asterisk 22, PJSIP, WebRTC softphone, CallKit, QR pairing, GDPR KVKK, 23 languages, free business phone system',
+      'title' => 'AiPBX — Open-source virtual & IP PBX with built-in AI',
+      'desc' => 'Free self-hosted MIT open-source IP PBX, virtual PBX and call center installed in one command: Asterisk 22, built-in AI voice agents, SIP trunking, WebRTC, iOS/Android, Odoo, fax.',
+      'keywords' => 'AiPBX, free PBX, free PBX open source, open source IP PBX, opensource PBX, virtual PBX, cloud PBX, hosted PBX, self-hosted PBX, free business phone system, enterprise VoIP phone system, unified communications, built-in AI, AI PBX, AI agent, AI voice agent, AI receptionist, call center, call center software, contact center, ACD, IVR, auto attendant, call queues, ring groups, call recording, call screening, BLF, CDR, wallboard, ElevenLabs hold music, MOH, Odoo VoIP connector, ERPNext Frappe, Asterisk 22, PJSIP, SIP trunk, SIP server, VoIP server, WebRTC softphone, SIP TLS, SRTP, SBC, T.38 fax, Opus, G.729, DID, NAT traversal, STUN TURN, CallKit, QR pairing, GDPR KVKK, 23 languages',
     ),
     'de' => 
     array (
-      'title' => 'AiPBX — Open-Source-Telefonanlage mit KI',
-      'desc' => 'Kostenlose Self-Hosted IP-Telefonanlage mit einem Befehl: Asterisk 22, KI-Sprachagenten, ElevenLabs-Wartemusik, Odoo & ERPNext Connectoren, WebRTC, Android/iOS, Fax.',
-      'keywords' => 'AiPBX, Self-Hosted Telefonanlage, Open Source IP TK-Anlage, KI Sprachagent, ElevenLabs Wartemusik, MOH, Odoo VoIP, ERPNext Frappe, Asterisk 22, WebRTC Telefonie, CallKit, QR-Pairing, DSGVO, 23 Sprachen',
+      'title' => 'AiPBX — Open-Source IP- & virtuelle Telefonanlage mit integrierter KI',
+      'desc' => 'Kostenlose Self-Hosted Open-Source-Telefonanlage, virtuelle Telefonanlage und Callcenter mit einem Befehl: Asterisk 22, integrierte KI-Sprachagenten, SIP-Trunk, WebRTC, Android/iOS, Fax.',
+      'keywords' => 'AiPBX, kostenlose Telefonanlage, Open Source Telefonanlage, opensource PBX, virtuelle Telefonanlage, Cloud Telefonanlage, Self-Hosted Telefonanlage, IP-Telefonanlage, VoIP Telefonanlage, Software-Telefonanlage, Unified Communications, integrierte KI, KI Telefonanlage, KI Agent, KI Sprachagent, KI Empfang, Callcenter, Callcenter Software, Contact Center, ACD, IVR, Warteschlangen, Gesprächsaufzeichnung, Anrufüberprüfung, Rufumleitung, BLF, CDR, Wallboard, ElevenLabs Wartemusik, MOH, Odoo VoIP, ERPNext Frappe, Asterisk 22, PJSIP, SIP Trunk, SIP Server, VoIP Server, WebRTC Softphone, SIP TLS, SRTP, SBC, T.38 Fax, Opus, G.729, CallKit, QR-Pairing, DSGVO, 23 Sprachen',
     ),
     'az' => 
     array (
-      'title' => 'AiPBX — Süni intellektli açıq mənbəli IP santral',
-      'desc' => 'Bir əmrlə quraşdırılan pulsuz korporativ IP santral: Asterisk 22, AI səsli agentlər, ElevenLabs gözləmə musiqisi, Odoo & ERPNext qoşucuları, WebRTC, Android/iOS, faks.',
-      'keywords' => 'AiPBX, self-hosted PBX, açıq mənbəli IP santral, AI voice agent, ElevenLabs gözləmə musiqisi, MOH, Odoo VoIP, ERPNext Frappe, Asterisk 22, PJSIP, WebRTC softphone, CallKit, QR qoşulma, GDPR, 23 dil',
+      'title' => 'AiPBX — Daxili süni intellektli açıq mənbəli IP və virtual santral',
+      'desc' => 'Bir əmrlə quraşdırılan pulsuz açıq mənbəli IP santral, virtual santral və çağrı mərkəzi: Asterisk 22, daxili AI səsli agentlər, SIP trunk, WebRTC, Odoo/ERPNext, Android/iOS, faks.',
+      'keywords' => 'AiPBX, pulsuz IP santral, açıq mənbəli IP santral, opensource PBX, virtual santral, bulud santral, korporativ IP santral, self-hosted PBX, birləşmiş rabitə, daxili süni intellekt, AI santral, AI agent, AI voice agent, çağrı mərkəzi, əlaqə mərkəzi, ACD, IVR, səsli menyu, zəng növbəsi, zəng qeydi, zənglərin süzgəcdən keçirilməsi, BLF, CDR, ElevenLabs gözləmə musiqisi, MOH, Odoo VoIP, ERPNext Frappe, Asterisk 22, PJSIP, SIP trunk, SIP server, VoIP server, WebRTC softphone, SIP TLS, SRTP, T.38 faks, Opus, G.729, CallKit, QR qoşulma, GDPR, 23 dil',
     ),
     'slug' => '/',
   ),
   'features' => array (
-    'tr' => array ('title' => 'AiPBX Özellikleri: Açık Kaynak IP Santral, SIP, VoIP ve Yapay Zekâ', 'desc' => 'AiPBX özellikleri: AI sesli ajanlar, ElevenLabs bekleme müziği (MOH), Odoo & ERPNext bağlayıcıları, KVKK/GDPR gizliliği, kuyruklar, faks, WebRTC, 23 dil.', 'keywords' => 'AiPBX özellikleri, self-hosted PBX, AI voice agent, ElevenLabs hold music, MOH, Odoo ERPNext Frappe, KVKK GDPR, Asterisk 22, SIP trunk, çağrı merkezi, IVR, WebRTC, 23 dil'),
-    'en' => array ('title' => 'AiPBX Features: Open-Source IP PBX, SIP, VoIP Phone System with AI', 'desc' => 'What AiPBX does: AI voice agents, ElevenLabs hold music (MOH), Odoo & ERPNext connectors, GDPR/KVKK compliance, queues, IVR, fax, WebRTC, and 23 languages.', 'keywords' => 'AiPBX features, self-hosted PBX, open source IP PBX, AI voice agent, ElevenLabs hold music, MOH, Odoo ERPNext Frappe, GDPR KVKK, call center software, Asterisk 22, WebRTC, fax server, 23 languages'),
-    'de' => array ('title' => 'AiPBX Funktionen: Open-Source-IP-Telefonanlage, SIP, VoIP und KI', 'desc' => 'Was AiPBX kann: KI-Sprachagenten, ElevenLabs-Wartemusik (MOH), Odoo & ERPNext Connectoren, DSGVO-Compliance, Warteschlangen, Callcenter, Fax, WebRTC, 23 Sprachen.', 'keywords' => 'AiPBX Funktionen, Self-Hosted Telefonanlage, KI Sprachagent, ElevenLabs Wartemusik, MOH, Odoo ERPNext Frappe, DSGVO, Callcenter Software, Asterisk 22, WebRTC, Faxserver, 23 Sprachen'),
-    'az' => array ('title' => 'AiPBX xüsusiyyətləri: açıq mənbəli IP santral, SIP, VoIP və süni intellekt', 'desc' => 'AiPBX xüsusiyyətləri: AI səsli agentlər, ElevenLabs gözləmə musiqisi (MOH), Odoo & ERPNext qoşucuları, GDPR uyğunluğu, növbələr, faks, WebRTC və 23 dil.', 'keywords' => 'AiPBX xüsusiyyətləri, self-hosted PBX, AI voice agent, ElevenLabs gözləmə musiqisi, MOH, Odoo ERPNext Frappe, GDPR, çağrı mərkəzi, Asterisk 22, WebRTC, 23 dil'),
+    'tr' => array ('title' => 'AiPBX Özellikleri: Açık Kaynak IP & Sanal Santral, Çağrı Merkezi, SIP, VoIP ve Yapay Zekâ', 'desc' => 'AiPBX özellikleri: yerleşik AI sesli ajanlar, çağrı merkezi (ACD, kuyruk, duvar panosu), çağrı filtreleme, ElevenLabs MOH, Odoo/ERPNext, KVKK/GDPR, T.38 faks, WebRTC.', 'keywords' => 'AiPBX özellikleri, ücretsiz PBX, açık kaynak IP santral, sanal santral, bulut santral, self-hosted PBX, yerleşik yapay zeka, AI ajan, AI voice agent, ElevenLabs hold music, MOH, Odoo ERPNext Frappe, KVKK GDPR, Asterisk 22, PJSIP, SIP trunk, çağrı merkezi, ACD, IVR, çağrı kuyruğu, çağrı kaydı, çağrı filtreleme, BLF, CDR, T.38 faks, WebRTC, 23 dil'),
+    'en' => array ('title' => 'AiPBX Features: Open-Source IP & Virtual PBX, Call Center, SIP, VoIP with Built-in AI', 'desc' => 'What AiPBX does: built-in AI voice agents, call center (ACD, queues, wallboard, spy/whisper), call screening, ElevenLabs MOH, Odoo/ERPNext, GDPR/KVKK, IVR, T.38 fax, WebRTC.', 'keywords' => 'AiPBX features, free PBX, free PBX open source, virtual PBX, cloud PBX, self-hosted PBX, open source IP PBX, built-in AI, AI agent, AI voice agent, ElevenLabs hold music, MOH, Odoo ERPNext Frappe, GDPR KVKK, call center software, contact center, ACD, IVR, ring groups, call queues, call recording, call screening, BLF, CDR, Asterisk 22, PJSIP, SIP trunk, WebRTC, T.38 fax server, 23 languages'),
+    'de' => array ('title' => 'AiPBX Funktionen: Open-Source & virtuelle Telefonanlage, Callcenter, SIP, VoIP und KI', 'desc' => 'Was AiPBX kann: integrierte KI-Sprachagenten, Callcenter (ACD, Warteschlangen, Wallboard), Anrufüberprüfung, ElevenLabs MOH, Odoo/ERPNext, DSGVO, T.38 Fax, WebRTC.', 'keywords' => 'AiPBX Funktionen, kostenlose Telefonanlage, virtuelle Telefonanlage, Cloud Telefonanlage, Self-Hosted Telefonanlage, integrierte KI, KI Agent, KI Sprachagent, ElevenLabs Wartemusik, MOH, Odoo ERPNext Frappe, DSGVO, Callcenter Software, Contact Center, ACD, IVR, Warteschlangen, Gesprächsaufzeichnung, Anrufüberprüfung, BLF, CDR, Asterisk 22, PJSIP, SIP Trunk, WebRTC, T.38 Faxserver, 23 Sprachen'),
+    'az' => array ('title' => 'AiPBX xüsusiyyətləri: açıq mənbəli IP və virtual santral, çağrı mərkəzi, SIP, VoIP və AI', 'desc' => 'AiPBX xüsusiyyətləri: daxili AI səsli agentlər, çağrı mərkəzi (ACD, növbələr, panel), zənglərin süzgəcdən keçirilməsi, ElevenLabs MOH, Odoo/ERPNext, GDPR, faks, WebRTC.', 'keywords' => 'AiPBX xüsusiyyətləri, pulsuz IP santral, virtual santral, bulud santral, self-hosted PBX, daxili süni intellekt, AI agent, AI voice agent, ElevenLabs gözləmə musiqisi, MOH, Odoo ERPNext Frappe, GDPR, çağrı mərkəzi, əlaqə mərkəzi, ACD, IVR, zəng növbəsi, zəng qeydi, BLF, CDR, Asterisk 22, PJSIP, SIP trunk, WebRTC, T.38 faks, 23 dil'),
     'slug' => '/features',
   ),
   'about' => array (
@@ -97,6 +97,13 @@ $pageSeoMap = array (
     'de' => array ('title' => 'Warum PHP? — AiPBX-Architektur und Serverdimensionierung', 'desc' => 'Aufgaben von PHP-Portal, Asterisk, Go-Live-Updates und Python-KI. So messen Sie die Kapazität unter realer Anruf- und Portallast.', 'keywords' => 'AiPBX Architektur, warum PHP, Asterisk 22, Go WebSocket, Serverdimensionierung'),
     'az' => array ('title' => 'Niyə PHP? — AiPBX Memarlığı və Server Tutumu', 'desc' => 'PHP portalı, Asterisk, Go canlı yeniləmələri və Python AI xidmətlərinin məsuliyyətləri. Server tutumunu real zəng və portal yükü ilə ölçün.', 'keywords' => 'AiPBX memarlıq, niyə PHP, Asterisk 22, Go WebSocket, server tutumu'),
     'slug' => '/why-php',
+  ),
+  'compare' => array (
+    'tr' => array ('title' => 'AiPBX vs FreePBX, Issabel & 3CX: Açık Kaynak IP Santral Karşılaştırması', 'desc' => 'AiPBX, FreePBX, Issabel ve 3CX karşılaştırması: MIT açık kaynak lisansı, yerleşik AI sesli ajanlar, çağrı merkezi, WebRTC, Odoo/ERPNext ve tek komutla kurulum.', 'keywords' => 'AiPBX vs FreePBX, AiPBX vs Issabel, AiPBX vs 3CX, FreePBX alternatifi, 3CX alternatifi, Issabel alternatifi, Asterisk GUI, ücretsiz IP santral, açık kaynak santral, sanal santral karşılaştırma, self-hosted VoIP, AI PBX'),
+    'en' => array ('title' => 'AiPBX vs FreePBX, Issabel & 3CX: Open-Source IP PBX Comparison', 'desc' => 'Compare AiPBX with FreePBX, Issabel and 3CX: MIT open-source license, built-in AI voice agents, call center & Auto-QA, WebRTC, CRM connectors and one-command setup.', 'keywords' => 'AiPBX vs FreePBX, AiPBX vs Issabel, AiPBX vs 3CX, FreePBX alternative, 3CX alternative, Issabel alternative, Asterisk GUI, free IP PBX, open source PBX, virtual PBX comparison, self-hosted VoIP, AI PBX'),
+    'de' => array ('title' => 'AiPBX vs. FreePBX, Issabel & 3CX: Open-Source-Telefonanlagen-Vergleich', 'desc' => 'AiPBX im Vergleich zu FreePBX, Issabel und 3CX: MIT Open Source, integrierte KI-Sprachagenten, Callcenter, WebRTC, CRM-Connectoren und Ein-Befehl-Installation.', 'keywords' => 'AiPBX vs FreePBX, AiPBX vs 3CX, FreePBX Alternative, 3CX Alternative, Asterisk GUI, kostenlose IP Telefonanlage, Open Source PBX, virtuelle Telefonanlage Vergleich, Self-Hosted VoIP, KI Telefonanlage'),
+    'az' => array ('title' => 'AiPBX vs FreePBX, Issabel & 3CX: Açıq Mənbəli IP Santral Müqayisəsi', 'desc' => 'AiPBX, FreePBX, Issabel və 3CX müqayisəsi: MIT açıq mənbə lisenziyası, daxili AI səsli agentlər, çağrı mərkəzi, WebRTC, CRM qoşucuları və bir əmrlə quraşdırma.', 'keywords' => 'AiPBX vs FreePBX, AiPBX vs 3CX, FreePBX alternativi, 3CX alternativi, Asterisk GUI, pulsuz IP santral, açıq mənbəli PBX, virtual santral müqayisəsi, self-hosted VoIP, AI PBX'),
+    'slug' => '/compare',
   ),
   'faq' => array (
     'tr' => array ('title' => 'AiPBX SSS & Teknolojiler: QUIC, ALPN, WebRTC, Go, ONNX, HEPv3', 'desc' => 'AiPBX\'te kullanılan ve test edilen teknolojiler: VoIP over QUIC, Port 443 ALPN, Asterisk 22 PJSIP, coturn TURNS, Go Chat, ONNX TTS, Silero VAD, HEPv3, Passkey ve CallKit.', 'keywords' => 'AiPBX SSS, VoIP over QUIC, Port 443 ALPN, ONNX Runtime TTS, Silero VAD, Smart Turn, HEPv3 Asterisk, Go chat, FIDO2 Passkey, PushKit CallKit'),
@@ -199,9 +206,15 @@ $graph = [
         '@type'                  => 'SoftwareApplication',
         '@id'                    => SITE_URL . '/#software',
         'name'                   => 'AiPBX',
-        'alternateName'          => ['AiPBX 100% Free Open Source AI-Powered IP PBX', 'AiPBX VoIP SIP Telephony', 'AiPBX Açık Kaynak Santral'],
+        'alternateName'          => [
+            'AiPBX 100% Free Open Source AI-Powered IP PBX',
+            'AiPBX Virtual & Cloud PBX with Built-in AI',
+            'AiPBX Open Source Call Center & VoIP SIP Telephony',
+            'AiPBX Açık Kaynak Sanal Santral ve Çağrı Merkezi',
+        ],
         'applicationCategory'    => 'BusinessApplication',
-        'applicationSubCategory' => '100% Free Open Source AI-Powered VoIP & SIP Enterprise IP PBX',
+        'applicationSubCategory' => '100% Free Open Source Virtual PBX, Call Center & Built-in AI VoIP/SIP Enterprise IP PBX',
+        'keywords'               => $seoKw,
         'operatingSystem'        => 'Ubuntu Server 26.04 LTS+ (amd64, arm64), Android, iOS, Web',
         'softwareVersion'        => $version,
         'description'            => $company['shortDesc' . strtoupper($LANG)] ?? $seoDesc,

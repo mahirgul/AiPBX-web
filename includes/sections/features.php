@@ -9,7 +9,7 @@
                     <div class="sx-card">
                         <?php if (is_string($visual)): ?>
                             <div class="sx-feature-visual">
-                                <img src="<?= e($visual) ?>" alt=""<?= $idx >= 3 ? ' loading="lazy"' : '' ?> decoding="async">
+                                <img src="<?= e($visual) ?>" alt="<?= e(strip_tags($title)) ?>"<?= $idx >= 3 ? ' loading="lazy"' : '' ?> decoding="async">
                             </div>
                         <?php elseif (is_array($visual)): ?>
                             <div class="sx-feature-visual sx-feature-icons <?= e(siteToneClass($color)) ?>" aria-hidden="true">

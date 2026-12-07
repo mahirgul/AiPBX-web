@@ -16,6 +16,7 @@ $rel = latest_release();
             <a href="/security"><?= t('Güvenlik', 'Security', 'Sicherheit', az: 'Təhlükəsizlik') ?></a>
             <a href="/docs"><?= t('Dokümantasyon', 'Documentation', 'Dokumentation', az: 'Sənədlər') ?></a>
             <a href="/why-php"><?= t('Neden PHP?', 'Why PHP?', 'Warum PHP?', az: 'Niyə PHP?') ?></a>
+            <a href="<?= e(lang_url('/compare', $LANG)) ?>"><?= t('Karşılaştırma', 'Compare', 'Vergleich', az: 'Müqayisə') ?></a>
             <a href="/faq"><?= t('SSS & Teknolojiler', 'FAQ & Tech', 'FAQ & Technik', az: 'Suallar & Texnologiya') ?></a>
             <a href="/docs/roadmap"><?= t('Yol Haritası (Roadmap)', 'Roadmap', 'Roadmap', az: 'Yol xəritəsi') ?></a>
             <a href="/contact"><?= t('İletişim', 'Contact', 'Kontakt', az: 'Əlaqə') ?></a>
