@@ -11,9 +11,9 @@
     "website": "https://aipbx.bid",
     "repo": "https://github.com/mahirgul/AiPBX",
     "license": "MIT License",
-    "version": "1.82.38",
+    "version": "1.82.39",
     "androidVersion": "1.82.0",
-    "build": "60",
+    "build": "61",
     "releaseDate": "2026-12-09",
     "turnkeyCommand": "curl -fsSL https://aipbx.bid/i | sudo bash",
     "gitCloneCommand": "git clone https://github.com/mahirgul/AiPBX.git /opt/aipbx && cd /opt/aipbx && sudo bash install.sh",
@@ -68,10 +68,10 @@
     }
   ],
   "hero": {
-    "badgeTR": "✨ AiPBX 1.82.38 — %100 Ücretsiz & Açık Kaynak Yapay Zekâ Destekli VoIP SIP Santral",
-    "badgeEN": "✨ AiPBX 1.82.38 — 100% Free & Open Source AI-Powered VoIP SIP PBX",
-    "badgeDE": "✨ AiPBX 1.82.38 — Enterprise IP-Telefonanlage",
-    "badgeAZ": "✨ AiPBX 1.82.38 — Korporativ IP Santral Platforması",
+    "badgeTR": "✨ AiPBX 1.82.39 — %100 Ücretsiz & Açık Kaynak Yapay Zekâ Destekli VoIP SIP Santral",
+    "badgeEN": "✨ AiPBX 1.82.39 — 100% Free & Open Source AI-Powered VoIP SIP PBX",
+    "badgeDE": "✨ AiPBX 1.82.39 — Enterprise IP-Telefonanlage",
+    "badgeAZ": "✨ AiPBX 1.82.39 — Korporativ IP Santral Platforması",
     "titleTR": "%100 Açık Kaynak & Yapay Zekâ Destekli Kurumsal VoIP & SIP Santral",
     "titleEN": "100% Free Open Source & AI-Powered Enterprise VoIP & SIP PBX",
     "titleDE": "Enterprise IP-Telefonie, Konsequent Durchdacht.",
@@ -218,10 +218,10 @@
       "titleEN": "100% Complete in 24 Portal Languages",
       "titleDE": "100 % Vollständig in 24 Portalsprachen",
       "titleAZ": "24 Dildə 100% Tam Veb Portalı",
-      "descTR": "Türkçe ve İngilizce'nin yanı sıra Almanca, Azerbaycan dili, Fransızca, İspanyolca, İtalyanca, Çince (Basitleştirilmiş), Rusça, Felemenkçe, Lehçe ve diğer dillerde (7.531 dize) sıfır eksik çeviri. Küresel ekipler ve çok dilli işletmeler için tam yerelleştirilmiş yönetim.",
-      "descEN": "Fully translated in 24 languages (7,531 strings each) including Turkish, English, German, Azerbaijani, French, Spanish, Italian, Simplified Chinese, Russian, Dutch, Polish, Czech, and more. Zero missing translations for global enterprises.",
-      "descDE": "Vollständig in 24 Sprachen übersetzt (je 7.531 Texte), darunter Deutsch, Englisch, Türkisch, Aserbaidschanisch, Französisch, Spanisch, Italienisch, Vereinfachtes Chinesisch, Russisch, Niederländisch, Polnisch und mehr. Keine fehlenden Texte für globale Teams.",
-      "descAZ": "Türk və ingilis dilləri ilə yanaşı alman, azərbaycan, fransız, ispan, italyan, Çin (sadələşdirilmiş), rus, holland, polyak, çex və digər bütün dillərdə (7.531 sətir) 100% tam tərcümə. Qlobal komandalar və çoxdilli müəssisələr üçün tam yerliləşdirilmiş idarəetmə."
+      "descTR": "Türkçe ve İngilizce'nin yanı sıra Almanca, Azerbaycan dili, Fransızca, İspanyolca, İtalyanca, Çince (Basitleştirilmiş), Rusça, Felemenkçe, Lehçe ve diğer dillerde (7.669 dize) sıfır eksik çeviri. Küresel ekipler ve çok dilli işletmeler için tam yerelleştirilmiş yönetim.",
+      "descEN": "Fully translated in 24 languages (7,669 strings each) including Turkish, English, German, Azerbaijani, French, Spanish, Italian, Simplified Chinese, Russian, Dutch, Polish, Czech, and more. Zero missing translations for global enterprises.",
+      "descDE": "Vollständig in 24 Sprachen übersetzt (je 7.669 Texte), darunter Deutsch, Englisch, Türkisch, Aserbaidschanisch, Französisch, Spanisch, Italienisch, Vereinfachtes Chinesisch, Russisch, Niederländisch, Polnisch und mehr. Keine fehlenden Texte für globale Teams.",
+      "descAZ": "Türk və ingilis dilləri ilə yanaşı alman, azərbaycan, fransız, ispan, italyan, Çin (sadələşdirilmiş), rus, holland, polyak, çex və digər bütün dillərdə (7.669 sətir) 100% tam tərcümə. Qlobal komandalar və çoxdilli müəssisələr üçün tam yerliləşdirilmiş idarəetmə."
     }
   ],
   "tables": {
