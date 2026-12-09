@@ -1,13 +1,14 @@
-# AiPBX (v1.82.25) — Open-Source AI-Powered Enterprise IP PBX
-> Free, MIT-licensed enterprise IP telephony platform built on Asterisk 22 LTS, PJSIP, WebRTC, Nginx Port 443 ALPN multiplexing, Go WebSocket chat, 23 interface languages (100% translated, 7,211 strings), and a modular plugin system with an Ed25519-signed community catalog.
+# AiPBX (v1.82.38) — Open-Source AI-Powered Enterprise IP PBX
+> Free, MIT-licensed enterprise IP telephony platform built on Asterisk 22 LTS, PJSIP, WebRTC, Nginx Port 443 ALPN multiplexing, Go WebSocket chat, 24 interface languages (100% translated, 7,531 strings), 14 official plugins, and an Ed25519-signed community catalog.
 
 ## Core Platform
-- **Telephony Engine**: Asterisk 22 LTS, PJSIP dual-endpoint extensions (`{ext}-sip` desk/mobile + `{ext}-webrtc` browser/mobile), IVR, ring groups, call queues, call center wallboard & supervisor monitoring (`*90` spy, `*91` whisper, `*92` barge), T.38 Fax-to-Email, ConfBridge SFU / Follow-Talker video meetings, call parking, blacklist, and 6-tier call barring.
-- **Single-Port 443 Ingress**: Nginx L4 `stream` with `ssl_preread` inspects ALPN/SNI without terminating TLS — HTTP/WSS (`/`, `/ws`, `/chat/ws`) routes to Apache (:8443), WebRTC TURNS relays to `coturn` (:5349), and remote desk phone SIP-TLS by phone region routes to Asterisk (:5061).
-- **One-Command Installer & Rollback Upgrades**: Ubuntu Server 26.04 LTS+ (`x86_64` & `ARM64`); automated database backups (`aipbx-backup`), `aipbx-update` with automatic rollback, `aipbx-selftest`, `firewalld` + `fail2ban` jails, Passkeys (WebAuthn/FIDO2), and TOTP 2FA.
-- **Privacy & Telecom Compliance**: 100% opt-in compliance presets for GDPR, KVKK (Turkey Law 6698), US CCPA/FCC, HIPAA, PCI-DSS v4.0, and LGPD; pre-call DTMF consent/opt-out, periodic recording beep, live Luhn PII redaction, nightly retention purge, SAR JSON export, Right to Erasure, and Cloud AI Lock.
+- **Telephony Engine**: Asterisk 22 LTS, PJSIP dual-endpoint extensions (`{ext}-sip` desk/mobile + `{ext}-webrtc` browser/mobile), WebPhone attended Consult transfer & selectable ringtone output, live `/contacts` presence & favorites, optional per-extension Call Screening, IVR, ring groups, call queues, call center wallboard & supervisor monitoring (`*90` spy, `*91` whisper, `*92` barge), T.38 Fax-to-Email, ConfBridge SFU / Follow-Talker video meetings, call parking, `/blacklist`, and 6-tier call barring.
+- **Single-Port 443 Ingress & Custom HTTPS Port**: Nginx L4 `stream` with `ssl_preread` inspects ALPN/SNI without terminating TLS — HTTP/WSS (`/`, `/ws`, `/chat/ws`) routes to Apache (:8443), WebRTC TURNS relays to `coturn` (:5349), and remote desk phone SIP-TLS routes to Asterisk (:5061); configurable external portal HTTPS port via `/reverse-proxy`.
+- **Hybrid Post-Quantum Security & Off-Site Recovery**: Configurable hybrid PQC (`X25519MLKEM768`) TLS 1.3 for Web/WSS, capability-gated `coturn` TURNS TLS policy, opt-in SIP TLS 1.3 preserving TLS 1.2 desk-phone compatibility, PQ-ready `age` encrypted backups (`.tar.gz.age`), incremental `restic` snapshots, scheduled S3/SFTP/FTP/FTPS/NFS replication with retention policies, WireGuard 256-bit PSK & OpenVPN `tls-crypt` tunnels, Passkeys (WebAuthn/FIDO2), TOTP 2FA, `firewalld` + `fail2ban` jails, and OS package updates (`/system-update`).
+- **One-Command Installer & Rollback Upgrades**: Ubuntu Server 26.04 LTS+ (`x86_64` & `ARM64`); automated database backups (`aipbx-backup`), `aipbx-update` with automatic rollback, `aipbx-selftest`, Browser/PWA Web Push (VAPID), and MariaDB Vector persistent Caller AI Memory.
+- **Privacy & Telecom Compliance**: 100% opt-in compliance presets for GDPR, KVKK (Turkey Law 6698), US CCPA/FCC, HIPAA, PCI-DSS v4.0, and LGPD; pre-call DTMF consent/opt-out, periodic recording beep, live Luhn PII redaction, nightly retention purge, SAR & PII/PCI-masked AI call stats JSON export, Right to Erasure, and Cloud AI Lock.
 
-## AI & Voice Automation (`v1.82.25`)
+## AI & Voice Automation (`v1.82.38`)
 - **Built-in AI Voice Agents (`/ai-agent`)**: Realtime (OpenAI Realtime, Gemini Live, xAI, Qwen, OpenAI-compatible) and Cascade (`STT -> LLM -> TTS`) agents bridged over Asterisk ARI or AudioSocket, Guided Setup Wizard (`/ai-wizard`), per-agent call recording with CDR playback, Knowledge Base RAG (`ai-knowledge`), saved external SQL/HTTP tools, DTMF collection/sending, and autonomous outbound IVR navigation (`dial_and_navigate`).
 - **Local TTS & Detectors (`ailocal` / `aipbx-ai`)**: On-premise CPU/GPU ONNX voices — **EMA Lightning** (Turkish), **Piper**, and **Kokoro** — plus optional **Silero VAD** and **Smart Turn** end-of-turn detectors (`https://aipbx.bid/docs/local-ai`).
 - **Cloud AI (`aicloud`)**: Multi-account provider management with `SecretBox` encryption and monthly quota tracking for OpenAI, Google Gemini, Groq, Deepgram, ElevenLabs, Microsoft Azure AI Speech, Amazon Polly, OpenRouter, NVIDIA NIM, Qwen, and any OpenAI-compatible endpoint including self-hosted Ollama (`https://aipbx.bid/docs/cloud-ai`).
@@ -25,7 +26,7 @@
 - **REST API v1 & OpenAPI 3.1**: 100+ endpoints with scoped Bearer API tokens (`apbx_...`), IP allowlists, click-to-call (`POST /api/v1/calls/originate`), and one-time mobile QR onboarding (`POST /api/v1/extensions/{id}/pairing`) (`https://aipbx.bid/docs/rest-api-v1`).
 - **Microsoft Teams & Cisco CUCM**: Built-in Direct Routing SIP-TLS SBC & Teams channel Adaptive Cards (`ms-teams`), plus bidirectional Cisco CallManager SIP trunking (`https://aipbx.bid/docs/cisco-callmanager`).
 - **Enterprise SSO & Directory**: SAML 2.0 (`saml-auth`), OpenID Connect (`oidc-auth`), Microsoft Entra ID (`microsoft-auth`), Google Workspace OAuth 2.0 (`google-auth`), and LDAP / Active Directory phonebook sync (`https://aipbx.bid/docs/sso`).
-- **Plugin SDK & Signed Community Catalog**: Custom `.zip` plugins (`plugin.json`, `plg_*` tables, Safe Mode circuit breaker) plus Ed25519-signed community catalog (Auto Dialer & AMD, HubSpot Call Log, Zendesk Missed Calls, CNAM & SMS/MMS incl. Openapi.com, LDAP Sync, SIP Provider Templates, VoIP Billing) at https://github.com/mahirgul/AiPBX-plugins.
+- **Plugin SDK, Containerless Isolation & Signed Community Catalog**: Custom `.zip` plugins (`plugin.json`, `plg_*` tables, Safe Mode circuit breaker), containerless `systemd` sandboxing (`DynamicUser=yes`, `ProtectSystem=strict`, `PrivateNetwork`) over Unix-domain sockets (`/run/aipbx-plugins/<slug>/plugin.sock`, edge-only TLS termination), plus 14 official plugins and an Ed25519-signed community catalog (Auto Dialer & AMD, HubSpot Call Log, Zendesk Missed Calls, CNAM & SMS/MMS incl. Openapi.com, LDAP Sync, SIP Provider Templates, VoIP Billing) at https://github.com/mahirgul/AiPBX-plugins.
 
 ## Mobile Apps, Browser Extension & Hardware Provisioning
 - **AiPBX Browser (Chrome / Edge / Firefox)**: Desktop browser extension for click-to-call `tel:` links, right-click dialing, WebRTC call controls, extension directory, DND/queue management, and call/voicemail notifications (`https://chromewebstore.google.com/detail/aipbx-browser/afnmnaclijhijadbdiinmnmekmmnfjkc`, `https://addons.mozilla.org/en-US/firefox/addon/aipbx-browser/`, `https://github.com/mahirgul/AiPBX-browser`, privacy policy: `https://aipbx.bid/browser-privacy/`).
@@ -40,6 +41,8 @@
 - Home (AZ): https://aipbx.bid/az/
 - Features: https://aipbx.bid/features
 - Integrations: https://aipbx.bid/integrations
+- Security Guide: https://aipbx.bid/security
+- Compare: https://aipbx.bid/compare
 - Why PHP? (Architecture & Sizing): https://aipbx.bid/why-php
 - One-Command Install: https://aipbx.bid/install
 - Video Guides: https://aipbx.bid/videos
@@ -61,10 +64,11 @@
 - Asterisk ARI, AudioSocket & ElevenLabs Hold Music: https://aipbx.bid/faq/ari-audiosocket-realtime — 20 ms PCM streaming, Realtime vs Cascade Voice Agents, RAG/DB/DTMF/`dial_and_navigate`, and ElevenLabs MOH generator.
 - HEPv3 SIP/RTCP Capture (`aipbx-signaling`) & Call Quality: https://aipbx.bid/faq/hepv3-signaling — Loopback HEPv3 collector (:9061), SIP ladder diagrams, `.pcap` exports, and bidirectional RTCP health alerts.
 - FIDO2 Passkeys, `SecretBox`, `aipbx-priv` & systemd Sandboxing: https://aipbx.bid/faq/passkeys-secretbox-sandbox — Least-privilege DML DB separation, libsodium secrets outside DB, SSRF pinning, and Ed25519 plugin catalog.
+- Hybrid Post-Quantum Cryptography & Containerless Plugin Isolation: https://aipbx.bid/faq/post-quantum-and-plugin-isolation — Configurable `X25519MLKEM768` hybrid TLS 1.3 (Web/WSS), capability-gated `coturn` TURNS policy, opt-in SIP TLS 1.3 with phone compatibility, PQ-ready `age` backups, WireGuard PSK, and `systemd` `DynamicUser` + `/run/aipbx-plugins/<slug>/plugin.sock` isolation without containers.
 - Zero-Battery Mobile Push Wakeup & CallKit: https://aipbx.bid/faq/fcm-apns-callkit — Under-400 ms FCM / PushKit wakeups, iOS `aipbx-engine://` scheme fixes, and `POST /api/v1/extensions/{id}/pairing`.
 
 ## Author & Repositories
-- Author: Mahir Gül — https://www.mhrgl.com
+- Author: Mahir Gül — https://www.mhrgl.com · ORCID: https://orcid.org/0009-0007-9387-5728
 - Core PBX: https://github.com/mahirgul/AiPBX
 - Browser Extension: https://github.com/mahirgul/AiPBX-browser (Chrome Web Store: https://chromewebstore.google.com/detail/aipbx-browser/afnmnaclijhijadbdiinmnmekmmnfjkc, Firefox Add-ons: https://addons.mozilla.org/en-US/firefox/addon/aipbx-browser/)
 - Documentation Sitemap: https://aipbx.bid/sitemap-docs.xml

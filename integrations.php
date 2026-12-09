@@ -1,6 +1,6 @@
 <?php
 /**
- * aipbx.bid — Complete Integrations Catalog (AiPBX v1.82.25).
+ * aipbx.bid — Complete Integrations Catalog (AiPBX v1.82.38).
  * Covers CRM/ERP (Odoo, ERPNext/Frappe, n8n), VoIP Billing (ClientFence/FOSSBilling),
  * Microsoft Teams, Cisco CallManager, SSO/LDAP, AI Voice & ElevenLabs Hold Music,
  * Web Widgets, SMS/SMTP/CNAM/S3, REST API v1, Webhooks, and Modular Plugins.
@@ -318,10 +318,10 @@ $categories = [
                 'iconColor' => '#6d28d9',
                 'title' => t('Eklenti Kataloğu, VoIP Billing (ClientFence) & Özel .zip SDK', 'Signed Plugin Catalog, VoIP Billing (ClientFence) & .zip SDK', 'Signierter Plugin-Katalog, VoIP Billing & .zip-SDK', az: 'İmzalı Plagin Kataloqu, VoIP Billing & .zip SDK'),
                 'desc' => t(
-                    '13 resmi eklentiye ek olarak imzalı topluluk kataloğu: WhatsApp Business, Telegram Inbox, VoIP Billing (ClientFence / FOSSBilling), HubSpot, Zendesk, Auto-Dialer & AMD, CNAM & SMS/MMS (Openapi.com dahil), LDAP Sync ve Operatör Şablonları; ya da kendi .zip eklentinizi yükleyin.',
-                    'Signed community catalog alongside 13 official plugins: WhatsApp Business, Telegram Inbox, VoIP Billing (ClientFence / FOSSBilling), HubSpot, Zendesk, Auto-Dialer & AMD, CNAM & SMS/MMS (incl. Openapi.com), LDAP Sync, and Provider Templates; or upload your own .zip package.',
-                    'Signierter Community-Katalog neben 13 offiziellen Plugins: WhatsApp Business, Telegram Inbox, VoIP Billing (ClientFence / FOSSBilling), HubSpot, Zendesk, Auto-Dialer & AMD, CNAM & SMS/MMS (inkl. Openapi.com), LDAP Sync und Provider-Vorlagen; oder eigenes .zip-Paket.',
-                    az: '13 rəsmi plaginlə yanaşı imzalı icma kataloqu: WhatsApp Business, Telegram Inbox, VoIP Billing (ClientFence / FOSSBilling), HubSpot, Zendesk, Auto-Dialer & AMD, CNAM & SMS/MMS (Openapi.com daxil), LDAP Sync və ya öz .zip paketiniz.'
+                    '14 resmi eklentiye ek olarak imzalı topluluk kataloğu ve konteynersiz systemd + Unix soket izolasyonu: WhatsApp Business, Telegram Inbox, VoIP Billing (ClientFence / FOSSBilling), HubSpot, Zendesk, Auto-Dialer & AMD, CNAM & SMS/MMS (Openapi.com dahil), LDAP Sync ve Operatör Şablonları; ya da kendi .zip eklentinizi yükleyin.',
+                    'Signed community catalog alongside 14 official plugins with containerless systemd & Unix-socket isolation: WhatsApp Business, Telegram Inbox, VoIP Billing (ClientFence / FOSSBilling), HubSpot, Zendesk, Auto-Dialer & AMD, CNAM & SMS/MMS (incl. Openapi.com), LDAP Sync, and Provider Templates; or upload your own .zip package.',
+                    'Signierter Community-Katalog neben 14 offiziellen Plugins samt containerloser systemd- & Unix-Socket-Isolation: WhatsApp Business, Telegram Inbox, VoIP Billing (ClientFence / FOSSBilling), HubSpot, Zendesk, Auto-Dialer & AMD, CNAM & SMS/MMS (inkl. Openapi.com), LDAP Sync und Provider-Vorlagen; oder eigenes .zip-Paket.',
+                    az: '14 rəsmi plaginlə yanaşı konteynersiz systemd + Unix soket izolyasiyalı imzalı icma kataloqu: WhatsApp Business, Telegram Inbox, VoIP Billing (ClientFence / FOSSBilling), HubSpot, Zendesk, Auto-Dialer & AMD, CNAM & SMS/MMS (Openapi.com daxil), LDAP Sync və ya öz .zip paketiniz.'
                 ),
                 'links' => [
                     ['/docs/plugin-development', 'fa-solid fa-wrench', t('Eklenti Geliştirici Rehberi', 'Plugin Developer Guide', 'Plugin-Entwicklerhandbuch', az: 'Plagin Tərtibatçı Bələdçisi'), false, false],

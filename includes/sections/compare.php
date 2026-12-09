@@ -60,10 +60,17 @@ $rows = [
     ],
     [
         t('Kurulum & Yönetim', 'Deployment & Management', 'Installation & Betrieb', az: 'Quraşdırma və İdarəetmə'),
-        t('Tek komutla kurulum, dahili Yedekleme/Geri Yükleme, Passkey/2FA, 23 dil', 'One-command install, built-in Backup/Restore, Passkeys/2FA, 23 languages', 'Ein-Befehl-Installation, integriertes Backup, Passkeys/2FA, 23 Sprachen', az: 'Bir əmrlə quraşdırma, daxili Backup/Restore, Passkey/2FA, 23 dil'),
+        t('Tek komutla kurulum, age/restic (S3/SFTP/NFS) yedekleme, Passkey/2FA, 24 dil', 'One-command install, age/restic off-site backups, Passkeys/2FA, 24 languages', 'Ein-Befehl-Installation, age/restic-Backups, Passkeys/2FA, 24 Sprachen', az: 'Bir əmrlə quraşdırma, age/restic (S3/SFTP/NFS) nüsxələmə, Passkey/2FA, 24 dil'),
         t('ISO / betik kurulumu, modül bazlı yönetim', 'ISO / script install, module-based admin', 'ISO-/Skript-Installation, modulbasiert', az: 'ISO / skript quraşdırması, modul əsaslı'),
         t('ISO kurulumu', 'ISO install', 'ISO-Installation', az: 'ISO quraşdırması'),
         t('Debian / bulut imajı', 'Debian / cloud image', 'Debian-/Cloud-Image', az: 'Debian / bulud imici'),
+    ],
+    [
+        t('PQC Güvenlik & Eklenti İzolasyonu', 'PQC Security & Plugin Isolation', 'PQC-Sicherheit & Plugin-Isolation', az: 'PQC Təhlükəsizlik & Plagin İzolyasiyası'),
+        t('İsteğe bağlı hibrit PQC (X25519MLKEM768) TLS 1.3 + konteynersiz systemd DynamicUser & Unix soket IPC', 'Configurable hybrid PQC (X25519MLKEM768) TLS 1.3 + containerless systemd DynamicUser & Unix-socket IPC', 'Konfigurierbares Hybrid-PQC (X25519MLKEM768) TLS 1.3 + containerlose systemd-DynamicUser- & Unix-Socket-Isolation', az: 'Tənzimlənən hibrid PQC (X25519MLKEM768) TLS 1.3 + konteynersiz systemd DynamicUser & Unix soket IPC'),
+        t('Klasik TLS; eklentiler aynı Apache/PHP sürecinde', 'Classical TLS only; modules run inside shared web process', 'Nur klassisches TLS; Module im selben Webprozess', az: 'Yalnız klassik TLS; modullar ortaq veb prosesdə işləyir'),
+        t('Klasik TLS; modül izolasyonu yok', 'Classical TLS only; no service isolation', 'Nur klassisches TLS; keine Service-Isolation', az: 'Yalnız klassik TLS; servis izolyasiyası yoxdur'),
+        t('Tescilli TLS yönetimi; kapalı eklenti modeli', 'Proprietary TLS management; closed add-on model', 'Proprietäres TLS; geschlossenes Add-on-Modell', az: 'Qapalı TLS idarəetməsi; qapalı əlavə modeli'),
     ],
 ];
 ?>

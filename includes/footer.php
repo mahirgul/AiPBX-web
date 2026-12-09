@@ -36,7 +36,8 @@ $rel = latest_release();
         <div class="sx-footer-credit-copy">
             <?= t('Açık kaynak IP santral ve Birleşik İletişim Platformu', 'Open-source IP PBX & Unified Communications Platform', 'Open-Source-Telefonanlage & Unified Communications Plattform', az: 'Açıq mənbəli IP santral və Vahid Rabitə Platforması') ?>
         </div>
-        <div>
+        <div class="sx-footer-badges">
+            <a id="cy-effective-orcid-url" class="sx-orcid-link underline" href="https://orcid.org/0009-0007-9387-5728" target="orcid.widget" rel="me noopener noreferrer"><img src="https://orcid.org/sites/default/files/images/orcid_16x16.png" class="sx-orcid-icon" width="16" height="16" alt="ORCID iD icon"><span>https://orcid.org/0009-0007-9387-5728</span></a>
             <a href="https://showbuild.co" target="_blank" rel="noopener" aria-label="Featured on ShowBuild" class="sx-showbuild-badge"><span class="sx-showbuild-mark">SB</span><span class="sx-showbuild-label"><span class="sx-showbuild-kicker">Featured on</span><span class="sx-showbuild-name">ShowBuild</span></span></a>
         </div>
     </div>

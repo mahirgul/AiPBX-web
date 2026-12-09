@@ -29,8 +29,13 @@
                     <a href="https://mhrgl.com" target="_blank" rel="noopener" class="sx-btn sx-btn-ghost"><i class="fa-solid fa-globe"></i> mhrgl.com</a>
                     <a href="https://github.com/mahirgul" target="_blank" rel="noopener" class="sx-btn sx-btn-ghost"><i class="fa-brands fa-github"></i> GitHub (@mahirgul)</a>
                     <a href="https://www.linkedin.com/in/mhrgl/" target="_blank" rel="noopener" class="sx-contact-linkedin sx-btn sx-btn-ghost"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+                    <a href="https://orcid.org/0009-0007-9387-5728" target="orcid.widget" rel="me noopener noreferrer" class="sx-btn sx-btn-ghost"><img src="https://orcid.org/sites/default/files/images/orcid_16x16.png" class="sx-orcid-icon" width="16" height="16" alt="ORCID iD icon"> ORCID</a>
                 </div>
             </div>
+            <a href="https://orcid.org/0009-0007-9387-5728" target="orcid.widget" rel="me noopener noreferrer" class="sx-creator-qr" aria-label="ORCID iD 0009-0007-9387-5728">
+                <img src="/img/orcid-qr.png" alt="ORCID QR — 0009-0007-9387-5728" width="92" height="92" loading="lazy">
+                <span>ORCID iD</span>
+            </a>
         </div>
 
         <!-- Direct Contact Cards Grid -->
