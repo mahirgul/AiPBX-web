@@ -11,9 +11,9 @@
     "website": "https://aipbx.bid",
     "repo": "https://github.com/mahirgul/AiPBX",
     "license": "MIT License",
-    "version": "1.82.39",
-    "androidVersion": "1.82.0",
-    "build": "61",
+    "version": "1.83.0",
+    "androidVersion": "1.82.2",
+    "build": "62",
     "releaseDate": "2026-12-09",
     "turnkeyCommand": "curl -fsSL https://aipbx.bid/i | sudo bash",
     "gitCloneCommand": "git clone https://github.com/mahirgul/AiPBX.git /opt/aipbx && cd /opt/aipbx && sudo bash install.sh",
@@ -68,10 +68,10 @@
     }
   ],
   "hero": {
-    "badgeTR": "✨ AiPBX 1.82.39 — %100 Ücretsiz & Açık Kaynak Yapay Zekâ Destekli VoIP SIP Santral",
-    "badgeEN": "✨ AiPBX 1.82.39 — 100% Free & Open Source AI-Powered VoIP SIP PBX",
-    "badgeDE": "✨ AiPBX 1.82.39 — Enterprise IP-Telefonanlage",
-    "badgeAZ": "✨ AiPBX 1.82.39 — Korporativ IP Santral Platforması",
+    "badgeTR": "✨ AiPBX 1.83.0 — %100 Ücretsiz & Açık Kaynak Yapay Zekâ Destekli VoIP SIP Santral",
+    "badgeEN": "✨ AiPBX 1.83.0 — 100% Free & Open Source AI-Powered VoIP SIP PBX",
+    "badgeDE": "✨ AiPBX 1.83.0 — Enterprise IP-Telefonanlage",
+    "badgeAZ": "✨ AiPBX 1.83.0 — Korporativ IP Santral Platforması",
     "titleTR": "%100 Açık Kaynak & Yapay Zekâ Destekli Kurumsal VoIP & SIP Santral",
     "titleEN": "100% Free Open Source & AI-Powered Enterprise VoIP & SIP PBX",
     "titleDE": "Enterprise IP-Telefonie, Konsequent Durchdacht.",
@@ -200,14 +200,14 @@
       "badge": "Core PBX",
       "icon": "fa-sliders",
       "color": "#ec4899",
-      "titleTR": "Yetki Grupları (Call Barring), Sesli Posta & Konferans",
-      "titleEN": "Call Barring, Native Voicemail & ConfBridge",
-      "titleDE": "Berechtigungsgruppen, Voicemail & Konferenz",
-      "titleAZ": "İcazə Qrupları (Call Barring), Səsli Poçt & Konfrans",
-      "descTR": "6 seviyeli dinamik arama yetkilendirme (Call Barring), dahili ve uzak sesli posta (*97, *98, Voicemail-to-Email, MWI), çalma grupları (Ring Groups) ve PIN korumalı konferans odaları.",
-      "descEN": "Granular 6-tier outbound call barring permissions, direct & remote voicemail (*97, *98, Voicemail-to-Email, MWI), flexible ring groups, and PIN-secured ConfBridge rooms.",
-      "descDE": "6-stufige dynamische Wählberechtigungsgruppen, integrierte Voicemail (*97, *98, Voicemail-to-Email), Anrufgruppen (Ring Groups) und PIN-geschützte Konferenzräume.",
-      "descAZ": "6 səviyyəli dinamik zəng icazəsi (Call Barring), daxili və uzaq səsli poçt (*97, *98, Voicemail-to-Email, MWI), zəng qrupları (Ring Groups) və PIN ilə qorunan konfrans otaqları."
+      "titleTR": "Yetki Grupları, Çağrı & Sesli Posta Grupları ve Active/Standby HA",
+      "titleEN": "Call Barring, Paging/Voicemail Blast & Active/Standby HA",
+      "titleDE": "Berechtigungen, Durchsage/Voicemail-Blast & Active/Standby HA",
+      "titleAZ": "İcazə Qrupları, Paging/Səsli Poçt & Active/Standby HA",
+      "descTR": "6 seviyeli arama yetkilendirme, Paging & İnterkom (*54), Voicemail Blast, Gece/Gündüz BLF, Uyandırma (*88), PIN korumalı giden rotalar, konferans odaları ve webden yönetilen otomatik failover/failback özellikli Active/Standby HA (aipbx-ha).",
+      "descEN": "Granular 6-tier call barring, Paging & Intercom (*54), Voicemail Blast, Day/Night BLF override, Wake-Up (*88), outbound route PINs, ConfBridge rooms, and 100% web-managed Active/Standby HA (aipbx-ha) with configurable auto-failover, auto-failback, and Keepalived VRRP.",
+      "descDE": "6-stufige Wählberechtigungen, Durchsage & Intercom (*54), Voicemail-Blast, Tag/Nacht-BLF, Weckruf (*88), PIN-geschützte Amtsrouten, ConfBridge und weboberflächengesteuertes Active/Standby-HA (aipbx-ha) mit Auto-Failover, Auto-Failback und Keepalived-VRRP.",
+      "descAZ": "6 səviyyəli zəng icazəsi, Paging & İnterkom (*54), Voicemail Blast, Gündüz/Gecə BLF, Oyandırma (*88), PIN qorumalı gedən marşrutlar, konfrans və vebdən idarə olunan avtomatik failover/failback dəstəkli Active/Standby HA (aipbx-ha)."
     },
     {
       "id": "i18n_portal",
@@ -218,10 +218,10 @@
       "titleEN": "100% Complete in 24 Portal Languages",
       "titleDE": "100 % Vollständig in 24 Portalsprachen",
       "titleAZ": "24 Dildə 100% Tam Veb Portalı",
-      "descTR": "Türkçe ve İngilizce'nin yanı sıra Almanca, Azerbaycan dili, Fransızca, İspanyolca, İtalyanca, Çince (Basitleştirilmiş), Rusça, Felemenkçe, Lehçe ve diğer dillerde (7.669 dize) sıfır eksik çeviri. Küresel ekipler ve çok dilli işletmeler için tam yerelleştirilmiş yönetim.",
-      "descEN": "Fully translated in 24 languages (7,669 strings each) including Turkish, English, German, Azerbaijani, French, Spanish, Italian, Simplified Chinese, Russian, Dutch, Polish, Czech, and more. Zero missing translations for global enterprises.",
-      "descDE": "Vollständig in 24 Sprachen übersetzt (je 7.669 Texte), darunter Deutsch, Englisch, Türkisch, Aserbaidschanisch, Französisch, Spanisch, Italienisch, Vereinfachtes Chinesisch, Russisch, Niederländisch, Polnisch und mehr. Keine fehlenden Texte für globale Teams.",
-      "descAZ": "Türk və ingilis dilləri ilə yanaşı alman, azərbaycan, fransız, ispan, italyan, Çin (sadələşdirilmiş), rus, holland, polyak, çex və digər bütün dillərdə (7.669 sətir) 100% tam tərcümə. Qlobal komandalar və çoxdilli müəssisələr üçün tam yerliləşdirilmiş idarəetmə."
+      "descTR": "Türkçe ve İngilizce'nin yanı sıra Almanca, Azerbaycan dili, Fransızca, İspanyolca, İtalyanca, Çince (Basitleştirilmiş), Rusça, Felemenkçe, Lehçe ve diğer dillerde (8.166 dize) sıfır eksik çeviri. Küresel ekipler ve çok dilli işletmeler için tam yerelleştirilmiş yönetim.",
+      "descEN": "Fully translated in 24 languages (8,166 strings each) including Turkish, English, German, Azerbaijani, French, Spanish, Italian, Simplified Chinese, Russian, Dutch, Polish, Czech, and more. Zero missing translations for global enterprises.",
+      "descDE": "Vollständig in 24 Sprachen übersetzt (je 8.166 Texte), darunter Deutsch, Englisch, Türkisch, Aserbaidschanisch, Französisch, Spanisch, Italienisch, Vereinfachtes Chinesisch, Russisch, Niederländisch, Polnisch und mehr. Keine fehlenden Texte für globale Teams.",
+      "descAZ": "Türk və ingilis dilləri ilə yanaşı alman, azərbaycan, fransız, ispan, italyan, Çin (sadələşdirilmiş), rus, holland, polyak, çex və digər bütün dillərdə (8.166 sətir) 100% tam tərcümə. Qlobal komandalar və çoxdilli müəssisələr üçün tam yerliləşdirilmiş idarəetmə."
     }
   ],
   "tables": {

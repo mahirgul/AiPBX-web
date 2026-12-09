@@ -1,6 +1,6 @@
 <?php
 /**
- * aipbx.bid — Complete Integrations Catalog (AiPBX v1.82.39).
+ * aipbx.bid — Complete Integrations Catalog (AiPBX v1.83.0).
  * Covers CRM/ERP (Odoo, ERPNext/Frappe, n8n), VoIP Billing (ClientFence/FOSSBilling),
  * Microsoft Teams, Cisco CallManager, SSO/LDAP, AI Voice & ElevenLabs Hold Music,
  * Web Widgets, SMS/SMTP/CNAM/S3, REST API v1, Webhooks, and Modular Plugins.
@@ -71,10 +71,10 @@ $categories = [
                 'iconColor' => '#0284c7',
                 'title' => t('HubSpot, Zendesk, Zoho, Pipedrive & Salesforce', 'HubSpot, Zendesk, Zoho, Pipedrive & Salesforce', 'HubSpot, Zendesk, Zoho, Pipedrive & Salesforce', az: 'HubSpot, Zendesk, Zoho, Pipedrive & Salesforce'),
                 'desc' => t(
-                    'HubSpot Call Log ve Zendesk Missed Calls için doğrudan topluluk eklentileri ile diğer CRM\'ler için ayrı bağlantı paketleri (API anahtarı + HMAC-SHA256 webhook). Hazır n8n, Make ve Zapier akışlarıyla aramaları ve kayıtları eşitleyin.',
-                    'Native HubSpot Call Log and Zendesk Missed Calls plugins plus dedicated connection packs (API key + HMAC-SHA256 signed webhooks). Sync calls, recordings, AI summaries, and contacts via n8n, Make, or Zapier.',
-                    'Native HubSpot-Call-Log- und Zendesk-Missed-Calls-Plugins sowie Verbindungspakete (API-Key + HMAC-SHA256-Webhooks). Synchronisieren Sie Anrufe, Aufnahmen und KI-Zusammenfassungen über n8n, Make oder Zapier.',
-                    az: 'HubSpot Call Log və Zendesk Missed Calls plaginləri, ayrıca bağlantı paketləri (API açarı + HMAC-SHA256 webhook). n8n, Make və Zapier ilə zəngləri və səs yazılarını sinxronlaşdırın.'
+                    'HubSpot Call Log ve Zendesk Missed Calls için doğrudan topluluk eklentileri ile Zoho CRM, Pipedrive, Bitrix24 ve Salesforce için şeması doğrulanmış hazır n8n iş akışı şablonları (API anahtarı + HMAC-SHA256 webhook). Aramaları, kayıtları ve AI özetlerini eşitleyin.',
+                    'Native HubSpot Call Log and Zendesk Missed Calls plugins plus schema-validated n8n workflow templates for Zoho CRM, Pipedrive, Bitrix24, and Salesforce (API key + HMAC-SHA256 signed webhooks) alongside Make and Zapier.',
+                    'Native HubSpot-Call-Log- und Zendesk-Missed-Calls-Plugins sowie schemageprüfte n8n-Workflow-Vorlagen für Zoho CRM, Pipedrive, Bitrix24 und Salesforce (API-Key + HMAC-SHA256) neben Make und Zapier.',
+                    az: 'HubSpot Call Log və Zendesk Missed Calls plaginləri, ayrıca Zoho CRM, Pipedrive, Bitrix24 və Salesforce üçün hazır n8n şablonları (API açarı + HMAC-SHA256 webhook).'
                 ),
                 'links' => [
                     ['/docs/crm-integrations', 'fa-solid fa-book', t('CRM & n8n Rehberi', 'CRM & n8n Guide', 'CRM- & n8n-Anleitung', az: 'CRM & n8n Bələdçisi'), false, false],
@@ -164,16 +164,16 @@ $categories = [
             ],
             [
                 'wide' => false,
-                'badge' => 'GOOGLE & LDAP / AD',
+                'badge' => 'ENTRA ID · LDAP · GOOGLE · M365',
                 'badgeBg' => '#16a34a',
                 'icon' => 'fa-solid fa-user-shield',
                 'iconColor' => '#16a34a',
-                'title' => t('Google Workspace OAuth 2.0 & LDAP / Active Directory', 'Google Workspace OAuth 2.0 & LDAP / Active Directory', 'Google Workspace OAuth 2.0 & LDAP / Active Directory', az: 'Google Workspace OAuth 2.0 & LDAP / Active Directory'),
+                'title' => t('Directory Sync (Entra ID / LDAP / AD), Google Workspace & Outlook 365', 'Directory Sync (Entra ID / LDAP / AD), Google Workspace & Outlook 365', 'Directory Sync (Entra ID / LDAP / AD), Google Workspace & Outlook 365', az: 'Directory Sync (Entra ID / LDAP / AD), Google Workspace & Outlook 365'),
                 'desc' => t(
-                    'Portal ve mobil uygulamalar için Google Workspace OAuth 2.0 girişi (google-auth); dahili sohbet ve Asterisk rehberi için LDAP / Active Directory kullanıcı senkronizasyonu.',
-                    'Google Workspace OAuth 2.0 sign-in for portal and mobile apps (google-auth), plus LDAP / Active Directory sync for internal chat and Asterisk directory.',
-                    'Google Workspace OAuth 2.0 Anmeldung für Portal und Mobile Apps (google-auth) sowie LDAP / Active Directory Synchronisation.',
-                    az: 'Portal və mobil tətbiqlər üçün Google Workspace OAuth 2.0 girişi (google-auth) və daxili kataloq üçün LDAP / Active Directory sinxronizasiyası.'
+                    'Yerleşik Dizin Senkronizasyonu (/directory-sync) ile Microsoft Entra ID Graph ve LDAP/AD kullanıcı/grup-rol yaşam döngüsü yönetimi; Google Workspace (google-auth) ile Outlook / Microsoft 365 paylaşılan kişi eşitleme (outlook-sync eklentisi).',
+                    'Built-in Directory Lifecycle Sync (/directory-sync) for Microsoft Entra ID Graph and LDAP/AD group-to-role provisioning, Google Workspace OAuth 2.0 sign-in (google-auth), and isolated Outlook / M365 contact sync (outlook-sync plugin).',
+                    'Integrierter Directory Sync (/directory-sync) für Microsoft Entra ID Graph und LDAP/AD mit Gruppen-Rollen-Zuordnung, Google Workspace OAuth 2.0 (google-auth) und isolierter Outlook-/M365-Kontaktsync (outlook-sync).',
+                    az: 'Daxili Directory Sync (/directory-sync) ilə Microsoft Entra ID Graph və LDAP/AD istifadəçi idarəçiliyi, Google Workspace OAuth 2.0 (google-auth) və Outlook / M365 əlaqə sinxronizasiyası (outlook-sync).'
                 ),
                 'links' => [
                     ['/docs/phonebook', 'fa-solid fa-address-book', t('Rehber & LDAP', 'Directory & LDAP', 'Telefonbuch & LDAP', az: 'Kataloq & LDAP'), false, false],
@@ -250,19 +250,20 @@ $categories = [
             ],
             [
                 'wide' => false,
-                'badge' => 'TELEGRAM INBOX',
+                'badge' => 'TELEGRAM · MESSENGER',
                 'badgeBg' => '#0ea5e9',
                 'icon' => 'fa-brands fa-telegram',
                 'iconColor' => '#0ea5e9',
-                'title' => t('Telegram Paylaşımlı Gelen Kutusu', 'Telegram Shared Inbox', 'Telegram Geteilter Posteingang', az: 'Telegram Paylaşılan Gələnlər Qutusu'),
+                'title' => t('Telegram & Facebook Messenger Paylaşımlı Gelen Kutuları', 'Telegram & Facebook Messenger Shared Inboxes', 'Telegram- & Facebook-Messenger-Posteingänge', az: 'Telegram & Facebook Messenger Gələnlər Qutuları'),
                 'desc' => t(
-                    'Telegram Bot API (BotFather token ve imzalı webhook secret) ile paylaşımlı gelen kutusu: ajan kuyrukları, sohbet devirleri, medya/dosya ekleri ve yeni kuyruk/devir e-posta bildirimleri (telegram eklentisi).',
-                    'Shared inbox for Telegram Bot API (BotFather token and webhook secret): agent queues, conversation handoffs, media/file attachments, and e-mail notifications for new queue items and transfers (telegram plugin).',
-                    'Gemeinsamer Posteingang für die Telegram Bot API (BotFather-Token & Webhook-Secret): Agenten-Warteschlangen, Übergaben, Medienanhänge und E-Mail-Benachrichtigungen.',
-                    az: 'Telegram Bot API (BotFather token və webhook secret) üçün paylaşılan gələnlər qutusu: agent növbələri, söhbət ötürmələri, media əlavələri və e-poçt bildirişləri (telegram plagini).'
+                    'Telegram Bot API (telegram) ve Meta Messenger Page Graph API (messenger) için ajan kuyrukları, sohbet devirleri, medya ekleri ve DynamicUser içinde izole parseWebhook imza doğrulaması.',
+                    'Shared team inboxes for Telegram Bot API (telegram) and Meta Messenger Graph API (messenger): agent queues, transfers, media attachments, and DynamicUser-isolated webhook parsing.',
+                    'Geteilte Posteingänge für Telegram Bot API (telegram) und Meta Messenger Graph API (messenger) mit Warteschlangen, Übergaben, Medienanhängen und isoliertem Webhook-Parsing.',
+                    az: 'Telegram Bot API (telegram) və Meta Messenger Graph API (messenger) üçün operator növbələri, söhbət ötürmələri, media əlavələri və izolyasiya edilmiş webhook yoxlaması.'
                 ),
                 'links' => [
-                    ['https://github.com/mahirgul/AiPBX-plugins/tree/main/plugins/community/telegram', 'fa-brands fa-github', 'Telegram Plugin', true, true],
+                    ['https://github.com/mahirgul/AiPBX-plugins/tree/main/plugins/community/telegram', 'fa-brands fa-telegram', 'Telegram', true, true],
+                    ['https://github.com/mahirgul/AiPBX-plugins/tree/main/plugins/community/messenger', 'fa-brands fa-facebook-messenger', 'Messenger', false, true],
                     ['/docs/plugin-development', 'fa-solid fa-book', t('Eklenti Rehberi', 'Plugin Guide', 'Plugin-Anleitung', az: 'Plagin Bələdçisi'), false, false],
                 ],
             ],
@@ -285,16 +286,16 @@ $categories = [
             ],
             [
                 'wide' => false,
-                'badge' => 'SMS · SMTP · CNAM · S3',
+                'badge' => 'SMS · MSSQL · CNAM · S3 · SFTP',
                 'badgeBg' => '#b45309',
                 'icon' => 'fa-solid fa-database',
                 'iconColor' => '#b45309',
-                'title' => t('SMS, E-posta/Faks, Harici DB (CNAM) & S3 Depolama', 'SMS, Email/Fax, External DB (CNAM) & S3 Storage', 'SMS, E-Mail/Fax, Externe DB (CNAM) & S3-Speicher', az: 'SMS, E-poçt/Faks, Xarici DB (CNAM) & S3 Saxlama'),
+                'title' => t('SMS, E-posta/Faks, MSSQL / Harici DB & S3 / SFTP Arşiv', 'SMS, Email/Fax, MSSQL / External DB & S3 / SFTP Archive', 'SMS, E-Mail/Fax, MSSQL / Externe DB & S3 / SFTP', az: 'SMS, E-poçt/Faks, MSSQL / Xarici DB & S3 / SFTP'),
                 'desc' => t(
-                    'SMS sağlayıcı entegrasyonu, SMTP e-posta ve T.38 fax-to-email, harici SQL/HTTP veritabanlarından anlık arayan adı sorgulama (CNAM) ve ses kayıtları için S3 uyumlu bulut depolama.',
-                    'SMS gateway integration, SMTP email and T.38 fax-to-email, real-time Caller ID (CNAM) lookup from external SQL/HTTP databases, and S3-compatible object storage for recordings.',
-                    'SMS-Gateway-Integration, SMTP-E-Mail und T.38 Fax-to-Email, Echtzeit-CNAM-Abfrage aus externen SQL/HTTP-Datenbanken und S3-kompatibler Objektspeicher.',
-                    az: 'SMS keçidi, SMTP e-poçt və T.38 fax-to-email, xarici SQL/HTTP verilənlər bazalarından CNAM sorğusu və S3 uyğun bulud saxlama.'
+                    'SMS geçidi, SMTP e-posta/T.38 faks, MySQL/PostgreSQL/MSSQL (FreeTDS) harici veritabanlarından anlık CNAM & rehber eşitleme ve ses/faks/sesli mesajlar için S3 + Yönetilen SFTP arşivleme.',
+                    'SMS gateway, SMTP email/T.38 fax, real-time CNAM & directory lookup against MySQL/PostgreSQL/MSSQL (FreeTDS), and S3 + Managed SFTP archiving with known_hosts pinning and retry verification.',
+                    'SMS-Gateway, SMTP/T.38-Fax, Echtzeit-CNAM über MySQL/PostgreSQL/MSSQL (FreeTDS) sowie S3- und Managed-SFTP-Archivierung mit known_hosts-Pinning.',
+                    az: 'SMS keçidi, SMTP/T.38 faks, MySQL/PostgreSQL/MSSQL (FreeTDS) üzərindən CNAM sorğusu və S3 + İdarə olunan SFTP arxivləşdirməsi.'
                 ),
                 'links' => [
                     ['/docs/sms', 'fa-solid fa-comment-sms', 'SMS', false, false],
@@ -318,10 +319,10 @@ $categories = [
                 'iconColor' => '#6d28d9',
                 'title' => t('Eklenti Kataloğu, VoIP Billing (ClientFence) & Özel .zip SDK', 'Signed Plugin Catalog, VoIP Billing (ClientFence) & .zip SDK', 'Signierter Plugin-Katalog, VoIP Billing & .zip-SDK', az: 'İmzalı Plagin Kataloqu, VoIP Billing & .zip SDK'),
                 'desc' => t(
-                    '14 resmi eklentiye ek olarak imzalı topluluk kataloğu ve konteynersiz systemd + Unix soket izolasyonu: WhatsApp Business, Telegram Inbox, VoIP Billing (ClientFence / FOSSBilling), HubSpot, Zendesk, Auto-Dialer & AMD, CNAM & SMS/MMS (Openapi.com dahil), LDAP Sync ve Operatör Şablonları; ya da kendi .zip eklentinizi yükleyin.',
-                    'Signed community catalog alongside 14 official plugins with containerless systemd & Unix-socket isolation: WhatsApp Business, Telegram Inbox, VoIP Billing (ClientFence / FOSSBilling), HubSpot, Zendesk, Auto-Dialer & AMD, CNAM & SMS/MMS (incl. Openapi.com), LDAP Sync, and Provider Templates; or upload your own .zip package.',
-                    'Signierter Community-Katalog neben 14 offiziellen Plugins samt containerloser systemd- & Unix-Socket-Isolation: WhatsApp Business, Telegram Inbox, VoIP Billing (ClientFence / FOSSBilling), HubSpot, Zendesk, Auto-Dialer & AMD, CNAM & SMS/MMS (inkl. Openapi.com), LDAP Sync und Provider-Vorlagen; oder eigenes .zip-Paket.',
-                    az: '14 rəsmi plaginlə yanaşı konteynersiz systemd + Unix soket izolyasiyalı imzalı icma kataloqu: WhatsApp Business, Telegram Inbox, VoIP Billing (ClientFence / FOSSBilling), HubSpot, Zendesk, Auto-Dialer & AMD, CNAM & SMS/MMS (Openapi.com daxil), LDAP Sync və ya öz .zip paketiniz.'
+                    '14 resmi eklentiye ek olarak imzalı topluluk kataloğu (tek tıkla toplu güncelleme destekli) ve konteynersiz systemd + Unix soket izolasyonu: WhatsApp Business, Telegram, Facebook Messenger, Outlook 365 Sync, VoIP Billing (ClientFence / FOSSBilling), HubSpot, Zendesk, Auto-Dialer & AMD, CNAM & SMS/MMS, LDAP Sync ve Operatör Şablonları; ya da kendi .zip eklentinizi yükleyin.',
+                    'Signed community catalog (with one-click batch updates) alongside 14 official plugins with containerless systemd & Unix-socket isolation: WhatsApp, Telegram, Messenger, Outlook 365 Sync, VoIP Billing (ClientFence / FOSSBilling), HubSpot, Zendesk, Auto-Dialer & AMD, CNAM & SMS/MMS, LDAP Sync, and Provider Templates; or upload your own .zip package.',
+                    'Signierter Community-Katalog (mit Stapel-Update) neben 14 offiziellen Plugins samt containerloser systemd- & Unix-Socket-Isolation: WhatsApp, Telegram, Messenger, Outlook 365 Sync, VoIP Billing (ClientFence / FOSSBilling), HubSpot, Zendesk, Auto-Dialer & AMD, CNAM & SMS/MMS, LDAP Sync und Provider-Vorlagen; oder eigenes .zip-Paket.',
+                    az: '14 rəsmi plaginlə yanaşı toplu yeniləmə dəstəkli imzalı icma kataloqu və systemd + Unix soket izolyasiyası: WhatsApp, Telegram, Messenger, Outlook 365 Sync, VoIP Billing, HubSpot, Zendesk, Auto-Dialer & AMD, CNAM & SMS/MMS, LDAP Sync; və ya öz .zip paketiniz.'
                 ),
                 'links' => [
                     ['/docs/plugin-development', 'fa-solid fa-wrench', t('Eklenti Geliştirici Rehberi', 'Plugin Developer Guide', 'Plugin-Entwicklerhandbuch', az: 'Plagin Tərtibatçı Bələdçisi'), false, false],
