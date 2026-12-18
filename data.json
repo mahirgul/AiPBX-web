@@ -12,7 +12,7 @@
     "repo": "https://github.com/mahirgul/AiPBX",
     "license": "MIT License",
     "version": "1.85.0",
-    "androidVersion": "1.84.1",
+    "androidVersion": "1.85.0",
     "build": "64",
     "releaseDate": "2026-12-18",
     "turnkeyCommand": "curl -fsSL https://aipbx.bid/i | sudo bash",
