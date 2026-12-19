@@ -118,6 +118,7 @@ $categories = [
                     az: 'AiPBX-i Microsoft Teams Direct Routing üçün SBC kimi qoşun və Teams kanallarına real vaxt zəng, faks və səsli poçt Adaptive Card bildirişləri göndərin.'
                 ),
                 'links' => [
+                    ['/faq/microsoft-teams-sbc', 'fa-solid fa-book-open', t('Teams Direct Routing SBC Rehberi', 'Teams Direct Routing SBC Guide', 'Teams Direct Routing SBC Leitfaden', az: 'Teams Direct Routing SBC Bələdçisi'), false, true],
                     ['/docs/trunks', 'fa-solid fa-network-wired', t('SIP & SBC Dokümanı', 'SIP & SBC Docs', 'SIP & SBC Doku', az: 'SIP & SBC Sənədləri'), false, false],
                 ],
             ],

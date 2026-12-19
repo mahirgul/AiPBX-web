@@ -200,3 +200,50 @@
         });
     });
 })();
+
+// Non-intrusive locale suggestion banner on default English pages when browser prefers TR/DE/AZ.
+// Replaces server-side Accept-Language 302 redirects so crawlers and users always get clean 200 OK.
+(function () {
+    var host = document.getElementById('sxLangHint');
+    if (!host || document.documentElement.lang !== 'en') { return; }
+    try {
+        if (localStorage.getItem('aipbx_lang_hint_dismissed') === '1') { return; }
+    } catch (e) {}
+    var langs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ''];
+    var preferred = '';
+    for (var i = 0; i < langs.length; i++) {
+        var code = String(langs[i] || '').toLowerCase().slice(0, 2);
+        if (code === 'en') { return; }
+        if (code === 'tr' || code === 'de' || code === 'az') { preferred = code; break; }
+    }
+    if (!preferred) { return; }
+    var alt = document.querySelector('link[rel="alternate"][hreflang="' + preferred + '"]');
+    if (!alt || !alt.href || alt.href === window.location.href) { return; }
+    var copy = {
+        tr: { msg: 'Bu sayfa Türkçe olarak da mevcut.', cta: 'Türkçe görüntüle →', close: 'Kapat' },
+        de: { msg: 'Diese Seite ist auch auf Deutsch verfügbar.', cta: 'Auf Deutsch ansehen →', close: 'Schließen' },
+        az: { msg: 'Bu səhifə Azərbaycan dilində də mövcuddur.', cta: 'Azərbaycanca bax →', close: 'Bağla' }
+    }[preferred];
+    var inner = document.createElement('div');
+    inner.className = 'sx-lang-hint-in';
+    var span = document.createElement('span');
+    span.textContent = copy.msg;
+    var link = document.createElement('a');
+    link.href = alt.href + window.location.hash;
+    link.className = 'sx-lang-hint-cta';
+    link.textContent = copy.cta;
+    var closeBtn = document.createElement('button');
+    closeBtn.type = 'button';
+    closeBtn.className = 'sx-lang-hint-close';
+    closeBtn.setAttribute('aria-label', copy.close);
+    closeBtn.textContent = '×';
+    closeBtn.addEventListener('click', function () {
+        host.hidden = true;
+        try { localStorage.setItem('aipbx_lang_hint_dismissed', '1'); } catch (e) {}
+    });
+    inner.appendChild(span);
+    inner.appendChild(link);
+    inner.appendChild(closeBtn);
+    host.appendChild(inner);
+    host.hidden = false;
+})();

@@ -90,6 +90,110 @@ require_once __DIR__ . '/includes/content.php';
         </div>
     </section>
 
+    <section class="sx-section" id="architecture">
+        <div class="sx-wrap">
+            <h2 class="sx-h2"><?= t('Gerçek üretim santralleri için tasarlandı', 'Built for real production telephony', 'Gebaut für produktive Unternehmens-Telefonie', az: 'Real istehsalat santralları üçün hazırlanıb') ?></h2>
+            <p class="sx-lead"><?= t(
+                'AiPBX, Asterisk 22 LTS üzerine kurulu açık kaynak bir kurumsal IP santral ve sanal santral platformudur. Ticari eklenti kilidi, kanal başı lisans veya gizli abonelik olmadan tam özellikli VoIP, çağrı merkezi, Microsoft Teams SBC ve yapay zekâ sunar.',
+                'AiPBX is a free, MIT-licensed enterprise IP PBX and virtual PBX built on Asterisk 22 LTS. Every capability — call center queues, Microsoft Teams Direct Routing SBC, AI voice agents, CRM connectors and native apps — ships without commercial module paywalls or per-channel fees.',
+                'AiPBX ist eine kostenlose Open-Source-Telefonanlage (MIT-Lizenz) auf Basis von Asterisk 22 LTS. Callcenter, Microsoft Teams Direct Routing SBC, KI-Sprachagenten, CRM-Connectoren und native Apps sind ohne kostenpflichtige Zusatzmodule enthalten.',
+                az: 'AiPBX, Asterisk 22 LTS üzərində qurulmuş MIT lisenziyalı açıq mənbəli IP və virtual santral platformasıdır. Çağrı mərkəzi, Microsoft Teams SBC, AI səsli agentlər, CRM qoşucuları və mobil tətbiqlər ödənişli modul kilidi olmadan təqdim olunur.'
+            ) ?></p>
+            <div class="sx-grid">
+                <div class="sx-card">
+                    <h3><?= t('Microsoft Teams Direct Routing SBC & SIP Trunk', 'Microsoft Teams Direct Routing SBC & SIP Trunks', 'Microsoft Teams Direct Routing SBC & SIP-Trunks', az: 'Microsoft Teams Direct Routing SBC & SIP Trunk') ?></h3>
+                    <p><?= t(
+                        'Pahalı ticari SBC donanımı veya kanal lisansı olmadan Asterisk 22 PJSIP, karşılıklı SIP/TLS sertifikaları, OPTIONS sağlık kontrolü ve SRTP medya şifrelemesi ile Microsoft Teams Phone ve operatör SIP trunk\'larını doğrudan bağlayın. Cisco CUCM, çoklu operatör yedekliliği ve gelişmiş numara normalizasyonu yerleşiktir.',
+                        'Connect Microsoft Teams Phone and carrier SIP trunks directly using Asterisk 22 PJSIP, mutually verified SIP/TLS certificates, OPTIONS keepalives and SRTP encryption — no commercial SBC appliance or per-session license required. Cisco CUCM trunking, multi-carrier failover and E.164 normalization are built in.',
+                        'Verbinden Sie Microsoft Teams Phone und SIP-Trunks direkt über Asterisk 22 PJSIP, gegenseitiges SIP/TLS, OPTIONS-Keepalives und SRTP – ohne kommerzielle SBC-Appliance oder Sitzungslizenzen. Cisco CUCM, Carrier-Failover und Rufnummern-Normalisierung sind integriert.',
+                        az: 'Kommersiya SBC cihazı və kanal lisenziyası olmadan Asterisk 22 PJSIP, SIP/TLS sertifikatları, OPTIONS yoxlamaları və SRTP şifrələməsi ilə Microsoft Teams Phone və operator SIP xətlərini birbaşa qoşun.'
+                    ) ?></p>
+                    <p><a href="/faq/microsoft-teams-sbc"><?= t('Teams Direct Routing SBC rehberi →', 'Teams Direct Routing SBC guide →', 'Teams Direct Routing SBC Leitfaden →', az: 'Teams Direct Routing SBC bələdçisi →') ?></a></p>
+                </div>
+                <div class="sx-card">
+                    <h3><?= t('Tek Port 443, PQC TLS 1.3 & Eklenti İzolasyonu', 'Single-Port 443, Hybrid PQC TLS 1.3 & Hardening', 'Einzelport 443, Hybrid-PQC TLS 1.3 & Sicherheit', az: 'Tək Port 443, Hibrid PQC TLS 1.3 & Təhlükəsizlik') ?></h3>
+                    <p><?= t(
+                        'Nginx L4 ALPN çoklama ile web portalı, WebRTC (WSS), coturn TURNS ve Go canlı sohbet tek bir TCP 443 portundan akar; katı kurumsal güvenlik duvarlarında sıfır NAT sorunu yaşarsınız. Yapılandırılabilir hibrit kuanta dayanıklı TLS 1.3 (X25519MLKEM768), age şifreli yedekleme ve konteynersiz systemd eklenti izolasyonu hazır gelir.',
+                        'Nginx L4 ALPN multiplexing serves the admin portal, WebRTC (WSS), coturn TURNS and Go real-time chat over a single TCP 443 port to traverse strict firewalls reliably. Configurable hybrid post-quantum TLS 1.3 (X25519MLKEM768), age-encrypted backups and containerless systemd plugin isolation come preconfigured.',
+                        'Nginx-L4-ALPN-Multiplexing bündelt Portal, WebRTC (WSS), coturn TURNS und Go-Chat auf einem einzigen TCP-Port 443 für reibungslosen Betrieb hinter strengen Firewalls. Hybrid-PQC TLS 1.3 (X25519MLKEM768), age-verschlüsselte Backups und systemd-Plugin-Isolation sind vorkonfiguriert.',
+                        az: 'Nginx L4 ALPN ilə veb portal, WebRTC (WSS), coturn TURNS və Go söhbət tək TCP 443 portundan işləyir. Hibrid PQC TLS 1.3 (X25519MLKEM768), age şifrəli yedəkləmə və systemd plagin izolyasiyası hazırdır.'
+                    ) ?></p>
+                    <p><a href="<?= e(lang_url('/security', $LANG)) ?>"><?= t('Güvenlik mimarisi →', 'Security architecture →', 'Sicherheitsarchitektur →', az: 'Təhlükəsizlik memarlığı →') ?></a></p>
+                </div>
+                <div class="sx-card">
+                    <h3><?= t('Opus & G.729A/B Kodekleri, Mobil & Tarayıcı', 'Opus & G.729A/B Codecs, Mobile & Browser Apps', 'Opus & G.729A/B Codecs, Mobil- & Browser-Apps', az: 'Opus & G.729A/B Kodekləri, Mobil & Brauzer') ?></h3>
+                    <p><?= t(
+                        'Yerli Android (Google Play) ve iOS (CallKit) uygulamaları, Chrome/Edge/Firefox için tek tıkla arama tarayıcı eklentisi ve otomatik provizyonlu SIP masaüstü telefonlar (Yealink, Snom, Grandstream, Fanvil, Cisco). Açık kaynak Opus (8–48 kHz, FEC/PLC) ve güçlendirilmiş G.729A/B transcoding modülleri imzalı olarak tek komutla kurulur.',
+                        'Native Android (Google Play) and iOS (CallKit) softphones, a click-to-call extension for Chrome/Edge/Firefox, and auto-provisioned SIP desk phones (Yealink, Snom, Grandstream, Fanvil, Cisco). Open-source Opus (8–48 kHz, FEC/PLC) and hardened G.729A/B transcoding modules install with one signed command.',
+                        'Native Android- (Google Play) und iOS-Apps (CallKit), Click-to-Call-Erweiterung für Chrome/Edge/Firefox sowie Auto-Provisioning für Yealink, Snom, Grandstream, Fanvil und Cisco. Open-Source-Opus und gehärtetes G.729A/B-Transcoding lassen sich signiert mit einem Befehl installieren.',
+                        az: 'Yerli Android (Google Play) və iOS (CallKit) tətbiqləri, Chrome/Edge/Firefox əlavəsi və Yealink, Snom, Grandstream, Fanvil, Cisco telefon proviziyası. Açıq mənbəli Opus və G.729A/B transcoding tək əmrlə qurulur.'
+                    ) ?></p>
+                    <p><a href="<?= e(lang_url('/mobile', $LANG)) ?>"><?= t('Uygulamalar ve eklentiler →', 'Apps & browser extension →', 'Apps & Erweiterung →', az: 'Tətbiqlər və əlavələr →') ?></a></p>
+                </div>
+                <div class="sx-card">
+                    <h3><?= t('Düşük Kaynak, Yüksek Ölçek (x86_64 & ARM64)', 'Lean Runtime, High Concurrency (x86_64 & ARM64)', 'Schlanke Laufzeit, hohe Kapazität (x86_64 & ARM64)', az: 'Az Resurs, Yüksək Tutum (x86_64 & ARM64)') ?></h3>
+                    <p><?= t(
+                        'PHP yalnızca kontrol düzlemindedir; hiçbir canlı SIP veya RTP ses yoluna girmez. Ses Asterisk 22 (C), anlık sohbet Go, yapay zekâ ses hattı Python ve ONNX/C++ üzerinde çalışır. Tek komutla temiz Ubuntu Server 26.04 LTS (VPS, fiziksel sunucu veya ARM64) üzerinde birkaç dakikada kurulur ve güvenli yedek/geri alma desteği sunar.',
+                        'PHP stays strictly in the control plane and never enters the live SIP or RTP hot path. Audio runs in Asterisk 22 (C), real-time chat in Go, and AI voice pipelines in Python/ONNX. Installs on clean Ubuntu Server 26.04 LTS (VPS, bare metal or ARM64) in minutes with atomic backup and rollback.',
+                        'PHP bleibt strikt in der Steuerungsebene und berührt nie den Echtzeit-SIP/RTP-Pfad. Audio läuft in Asterisk 22 (C), Echtzeit-Chat in Go und KI-Pipelines in Python/ONNX. Läuft auf Ubuntu Server 26.04 LTS (x86_64 & ARM64) inklusive atomarem Backup und Rollback.',
+                        az: 'PHP yalnız idarəetmə müstəvisindədir; canlı səs Asterisk 22 (C), söhbət Go, AI səs axını isə Python/ONNX üzərində işləyir. Ubuntu Server 26.04 LTS (x86_64 & ARM64) sistemində bir neçə dəqiqəyə qurulur.'
+                    ) ?></p>
+                    <p><a href="<?= e(lang_url('/why-php', $LANG)) ?>"><?= t('Mimari ve kapasite analizi →', 'Architecture & sizing →', 'Architektur & Kapazität →', az: 'Memarlıq və tutum →') ?></a></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="sx-section alt" id="home-faq">
+        <div class="sx-wrap">
+            <h2 class="sx-h2"><?= t('Sık Sorulan Sorular', 'Common Questions', 'Häufige Fragen', az: 'Tez-tez verilən suallar') ?></h2>
+            <p class="sx-lead"><?= t(
+                'AiPBX açık kaynak IP santral hakkında en sık sorulan soruların kısa yanıtları.',
+                'Quick answers about licensing, Microsoft Teams Direct Routing, migrations and hardware.',
+                'Kurze Antworten zu Lizenzierung, Microsoft Teams Direct Routing, Migration und Hardware.',
+                az: 'AiPBX açıq mənbəli IP santral haqqında ən çox verilən sualların qısa cavabları.'
+            ) ?></p>
+            <div class="sx-faq">
+                <details open>
+                    <summary><?= t('AiPBX gerçekten %100 ücretsiz ve açık kaynak mı? Ticari eklenti kilidi var mı?', 'Is AiPBX really 100% free and open source, with no paid commercial modules?', 'Ist AiPBX wirklich zu 100 % kostenlos und Open Source ohne kostenpflichtige Module?', az: 'AiPBX həqiqətən 100% pulsuz və açıq mənbəlidir? Ödənişli modul kilidi var?') ?></summary>
+                    <p><?= t(
+                        'Evet. AiPBX MIT lisansı altında %100 açık kaynaktır. Çağrı merkezi kuyrukları, canlı duvar panosu, dinleme/fısıldama, CRM bağlayıcıları (Odoo, ERPNext), yapay zekâ sesli ajanlar, faks, mobil uygulamalar ve tarayıcı eklentisi dahil hiçbir özellik ücretli paket arkasında kilitli değildir.',
+                        'Yes. AiPBX is 100% open source under the MIT license. Call center queues, supervisor wallboard, Spy/Whisper/Barge, Odoo and ERPNext connectors, AI voice agents, T.38 fax, mobile apps and the browser extension are all included without paywalls or per-user licensing.',
+                        'Ja. AiPBX steht zu 100 % unter der MIT-Lizenz. Callcenter, Wallboard, Mithören/Flüstern, Odoo-/ERPNext-Connectoren, KI-Sprachagenten, T.38-Fax, Mobil-Apps und Browser-Erweiterung sind ohne Paywalls oder Nutzerlizenzen enthalten.',
+                        az: 'Bəli. AiPBX MIT lisenziyası ilə 100% açıq mənbəlidir. Çağrı mərkəzi, CRM qoşucuları (Odoo, ERPNext), AI səsli agentlər, faks və mobil tətbiqlər ödənişsiz daxildir.'
+                    ) ?> <a href="<?= e(lang_url('/compare', $LANG)) ?>"><?= t('FreePBX, Issabel ve 3CX ile karşılaştır →', 'Compare with FreePBX, Issabel & 3CX →', 'Mit FreePBX, Issabel & 3CX vergleichen →', az: 'FreePBX, Issabel və 3CX ilə müqayisə et →') ?></a></p>
+                </details>
+                <details>
+                    <summary><?= t('AiPBX, Microsoft Teams Direct Routing SBC olarak kullanılabilir mi?', 'Can AiPBX act as an open-source Microsoft Teams Direct Routing SBC?', 'Kann AiPBX als Open-Source-SBC für Microsoft Teams Direct Routing eingesetzt werden?', az: 'AiPBX Microsoft Teams Direct Routing SBC kimi işlədilə bilərmi?') ?></summary>
+                    <p><?= t(
+                        'Evet. Asterisk 22 PJSIP üzerinde karşılıklı SIP/TLS, FQDN sertifikası, OPTIONS keepalive ve SRTP ile Microsoft Teams Phone ve mevcut SIP trunk\'larınız arasında çift yönlü ses köprüsü kurabilirsiniz.',
+                        'Yes. AiPBX uses Asterisk 22 PJSIP with mutual SIP/TLS, FQDN certificates, OPTIONS keepalives and SRTP to bridge Microsoft Teams Phone with your SIP trunk carriers and local extensions.',
+                        'Ja. Über Asterisk 22 PJSIP mit gegenseitigem SIP/TLS, FQDN-Zertifikaten, OPTIONS-Keepalives und SRTP verbindet AiPBX Microsoft Teams Phone mit Ihren SIP-Trunks und lokalen Nebenstellen.',
+                        az: 'Bəli. Asterisk 22 PJSIP üzərində SIP/TLS, FQDN sertifikatı, OPTIONS və SRTP ilə Microsoft Teams Phone və SIP trunk xətlərinizi birbaşa birləşdirə bilərsiniz.'
+                    ) ?> <a href="/faq/microsoft-teams-sbc"><?= t('Teams Direct Routing SBC rehberini oku →', 'Read the Teams SBC guide →', 'Teams-SBC-Leitfaden lesen →', az: 'Teams SBC bələdçisini oxu →') ?></a></p>
+                </details>
+                <details>
+                    <summary><?= t('Kurulum için hangi sunucu gerekir ve kaç dakikada hazır olur?', 'What server is required and how long does installation take?', 'Welcher Server wird benötigt und wie lange dauert die Installation?', az: 'Quraşdırma üçün hansı server lazımdır və nə qədər vaxt aparır?') ?></summary>
+                    <p><?= t(
+                        'Temiz bir Ubuntu Server 26.04 LTS (x86_64 veya ARM64, minimum 2 vCPU / 2 GB RAM; yapay zekâ ve çağrı merkezi için 4 vCPU / 4 GB RAM önerilir) üzerinde tek komutla (curl -fsSL aipbx.bid/i | sudo bash) yaklaşık 5–10 dakikada Asterisk 22, Nginx, TLS ve güvenlik duvarı hazır hale gelir.',
+                        'A clean Ubuntu Server 26.04 LTS host (x86_64 or ARM64; 2 vCPU / 2 GB RAM minimum, 4 vCPU / 4 GB RAM recommended for AI and call centers) installs Asterisk 22, Nginx, TLS and firewall rules in 5–10 minutes via a single command: curl -fsSL aipbx.bid/i | sudo bash.',
+                        'Auf einem frischen Ubuntu Server 26.04 LTS (x86_64 oder ARM64, mind. 2 vCPU / 2 GB RAM) installiert ein einziger Befehl (curl -fsSL aipbx.bid/i | sudo bash) Asterisk 22, Nginx, TLS und Firewall in ca. 5–10 Minuten.',
+                        az: 'Təmiz Ubuntu Server 26.04 LTS (x86_64 və ya ARM64) üzərində tək əmrlə (curl -fsSL aipbx.bid/i | sudo bash) 5–10 dəqiqəyə Asterisk 22, Nginx, TLS və firewall hazır olur.'
+                    ) ?> <a href="<?= e(lang_url('/install', $LANG)) ?>"><?= t('Kurulum sayfasına git →', 'View install guide →', 'Zur Installationsanleitung →', az: 'Quraşdırma səhifəsinə keç →') ?></a></p>
+                </details>
+                <details>
+                    <summary><?= t('Yerleşik yapay zekâ sesli ajanlar ve CRM entegrasyonları nasıl çalışır?', 'How do built-in AI voice agents and CRM integrations work?', 'Wie funktionieren integrierte KI-Sprachagenten und CRM-Integrationen?', az: 'Daxili AI səsli agentlər və CRM inteqrasiyaları necə işləyir?') ?></summary>
+                    <p><?= t(
+                        'Sesli AI ajanlar Asterisk ARI ve AudioSocket üzerinden düşük gecikmeli Realtime veya Cascade (STT + LLM + yerel/bulut TTS) modlarında çağrıları karşılar, özet çıkarır ve dahiliye aktarabilir. Odoo 17/18/19, ERPNext/Frappe, HubSpot, Zendesk, n8n, REST API v1 ve imzalı webhook\'lar kutudan çıktığı gibi desteklenir.',
+                        'AI voice agents connect directly to Asterisk via ARI and AudioSocket in low-latency Realtime or Cascade (STT + LLM + local/cloud TTS) mode to answer calls, transfer extensions and log summaries. Odoo 17/18/19, ERPNext/Frappe, HubSpot, Zendesk, n8n, REST API v1 and signed webhooks work out of the box.',
+                        'KI-Sprachagenten verbinden sich per ARI und AudioSocket direkt mit Asterisk (Realtime oder Cascade mit STT/LLM/TTS), nehmen Anrufe entgegen, vermitteln weiter und erstellen Zusammenfassungen. Odoo, ERPNext, HubSpot, Zendesk, n8n, REST API v1 und Webhooks sind sofort einsatzbereit.',
+                        az: 'AI səsli agentlər ARI və AudioSocket üzərindən zəngləri cavablandırır, yönləndirir və xülasə yaradır. Odoo 17/18/19, ERPNext/Frappe, HubSpot, Zendesk, n8n və REST API v1 dəstəklənir.'
+                    ) ?> <a href="<?= e(lang_url('/integrations', $LANG)) ?>"><?= t('Tüm entegrasyonları gör →', 'Explore all integrations →', 'Alle Integrationen ansehen →', az: 'Bütün inteqrasiyalara bax →') ?></a></p>
+                </details>
+            </div>
+        </div>
+    </section>
+
 </main>
 
 <?php include __DIR__ . '/includes/footer.php'; ?>

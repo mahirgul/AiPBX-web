@@ -136,38 +136,11 @@ if (is_string($_GET['lang'] ?? null) && in_array(strtolower($_GET['lang']), SITE
     exit;
 }
 
-// First visit to a default-language URL: send humans whose browser prefers
-// another supported language to that version once (302, never cached).
-// Crawlers and anyone who already has a language cookie see the URL as-is.
-// The cookie was renamed (aipbx_lang → aipbx_locale) when the default became
-// English, so a visitor whose old cookie said "tr" for the unprefixed URLs is
-// asked again by the browser language instead of being pinned to English.
-if ($LANG === DEFAULT_LANG && !isset($_COOKIE['aipbx_locale'])
-    && ($_SERVER['REQUEST_METHOD'] ?? 'GET') === 'GET'
-    && !preg_match('/bot|crawl|spider|slurp|lighthouse|preview|facebookexternalhit|embedly|headless/i', $_SERVER['HTTP_USER_AGENT'] ?? 'bot')
-    && !empty($_SERVER['HTTP_ACCEPT_LANGUAGE'])) {
-    $preferred = DEFAULT_LANG;
-    foreach (explode(',', strtolower($_SERVER['HTTP_ACCEPT_LANGUAGE'])) as $l) {
-        $code = substr(trim($l), 0, 2);
-        if (in_array($code, SITE_LANGS, true)) { $preferred = $code; break; }
-        if ($code !== '' && $code !== '*') { break; }   // any other language: English
-    }
-    if ($preferred !== DEFAULT_LANG) {
-        $qs = http_build_query($redirectQuery);
-        header('Cache-Control: private, no-store');
-        header('Vary: Accept-Language, Cookie');
-        // The cookie is set on the redirect too: a browser that still holds the
-        // old permanent "/tr/ → /" redirect (Turkish was unprefixed until
-        // 2026-10-26) comes straight back here, and must then stay put instead
-        // of bouncing between the two addresses.
-        setcookie('aipbx_locale', $preferred, ['expires' => time() + 365 * 24 * 3600, 'path' => '/', 'secure' => true, 'samesite' => 'Lax']);
-        header('Location: ' . lang_url($PAGE_SLUG, $preferred) . ($qs !== '' ? '?' . $qs : ''), true, 302);
-        exit;
-    }
-}
-header('Vary: Accept-Language, Cookie');
+// Never auto-redirect by Accept-Language on the server: Googlebot, Search Console
+// (Google-InspectionTool), and human visitors must all receive a deterministic 200 OK
+// per URL. Visitors whose browser language differs see a dismissible client-side banner
+// handled by js/site.js.
 header('Content-Language: ' . $LANG);
-setcookie('aipbx_locale', $LANG, ['expires' => time() + 365 * 24 * 3600, 'path' => '/', 'secure' => true, 'samesite' => 'Lax']);
 
 /**
  * Pages carry all three translations inline (data-lang="tr|en|de"). Only the
@@ -210,14 +183,15 @@ function strip_foreign_lang(string $html, string $lang): string {
     return $out . substr($html, $pos);
 }
 
-/** Prefix root-relative page links with the language folder (/features → /tr/features). */
+/** Prefix root-relative page links with the language folder (/features → /tr/features).
+ * English-only /docs/* links stay unprefixed so localized pages never link to noindex duplicates. */
 function localize_links(string $html, string $lang): string {
     if ($lang === DEFAULT_LANG) return $html;
     return preg_replace_callback('#\bhref="(/[^"]*)"#', function ($m) use ($lang) {
         $url  = $m[1];
         $path = parse_url($url, PHP_URL_PATH) ?? '/';
         if (str_starts_with($url, '//')
-            || preg_match('#^/(tr|en|de|az|css|js|img|downloads|admin|api|cdn-cgi|\.well-known|browser-privacy|demo)(/|$)#', $path)
+            || preg_match('#^/(tr|en|de|az|docs|css|js|img|downloads|admin|api|cdn-cgi|\.well-known|browser-privacy|demo)(/|$)#', $path)
             || str_contains(basename($path), '.')) {
             return $m[0];
         }

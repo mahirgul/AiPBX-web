@@ -56,15 +56,17 @@ DirectoryIndex index.php index.html
     RewriteCond $1 !^(tr|de|az)$
     RewriteRule ^((?:tr/|de/|az/)?[^/]+)/$ /$1 [R=301,L]
 
-    # Pages of the old site (until 2026-10): their content is now a section of the
-    # home page or a document in /docs. Permanent redirects keep links and search
+    # Pages of the old site (until 2026-10): their content is now a dedicated page,
+    # a section, or a document in /docs. Permanent redirects keep links and search
     # results working.
-    RewriteRule ^((?:tr|de|az)/)?(?:tables|msteams|callcenter)(?:\.php|\.html)?/?$ /$1features [R=301,L]
+    RewriteRule ^((?:tr|de|az)/)?msteams(?:\.php|\.html)?/?$ /$1faq/microsoft-teams-sbc [R=301,L]
+    RewriteRule ^((?:tr|de|az)/)?(?:tables|callcenter)(?:\.php|\.html)?/?$ /$1features [R=301,L]
     RewriteRule ^((?:tr|de|az)/)?(?:mobile-apps|android)(?:\.php|\.html)?/?$ /$1mobile [R=301,L]
     RewriteRule ^((?:tr|de|az)/)?(?:iletisim|kontakt)(?:\.php|\.html)?/?$ /$1contact [R=301,L]
     RewriteRule ^((?:tr|de|az)/)?installation(?:\.php|\.html)?/?$ /$1install [R=301,L]
     RewriteRule ^((?:tr|de|az)/)?architecture(?:\.php|\.html)?/?$ /$1docs/system-map [R=301,L]
     RewriteRule ^((?:tr|de|az)/)?api-docs(?:\.php|\.html)?/?$ /$1docs [R=301,L]
+    RewriteRule ^docs/README/?$ /docs [R=301,L]
 
     # Documentation from the AiPBX repository: /docs/<name> → docs.php?doc=<name>
     RewriteRule ^(tr|de|az)/docs(?:/([A-Za-z0-9_-]+))?$ docs.php?doc=$2 [E=SITE_LANG:$1,QSA,L]

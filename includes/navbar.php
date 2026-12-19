@@ -76,8 +76,9 @@ $groupActive = static function (array $g) use ($page, $PAGE_SLUG): bool {
                     <?= $langFlags[$LANG] ?><span><?= strtoupper($LANG) ?></span>
                 </button>
                 <div class="sx-lang-menu" id="sxLanguageLinks" hidden>
+                    <?php $switchSlug = (($page ?? '') === 'docs') ? '/' : $PAGE_SLUG; ?>
                     <?php foreach (SITE_LANGS as $l): ?>
-                        <a href="<?= e(lang_url($PAGE_SLUG, $l)) ?>" hreflang="<?= $l ?>" lang="<?= $l ?>"<?= $l === $LANG ? ' class="active" aria-current="true"' : '' ?>><?= $langFlags[$l] ?><?= e($langNames[$l]) ?></a>
+                        <a href="<?= e(lang_url($switchSlug, $l)) ?>" hreflang="<?= $l ?>" lang="<?= $l ?>"<?= $l === $LANG ? ' class="active" aria-current="true"' : '' ?>><?= $langFlags[$l] ?><?= e($langNames[$l]) ?></a>
                     <?php endforeach; ?>
                 </div>
             </div>
@@ -107,3 +108,4 @@ $groupActive = static function (array $g) use ($page, $PAGE_SLUG): bool {
         <a href="https://github.com/mahirgul/AiPBX" class="sx-gh" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> GitHub</a>
     </div>
 </header>
+<div class="sx-lang-hint" id="sxLangHint" hidden></div>
