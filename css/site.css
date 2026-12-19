@@ -471,3 +471,10 @@
 .sx-creator-qr { display:flex; flex-direction:column; align-items:center; gap:6px; padding:10px; border:1px solid var(--sx-line); border-radius:12px; background:#fff; text-decoration:none; color:var(--sx-muted); font-size:.76rem; font-weight:700; flex-shrink:0; margin-left:auto; transition:border-color .15s; }
 .sx-creator-qr:hover { border-color:#a6ce39; color:var(--sx-ink); }
 .sx-creator-qr img { width:92px; height:92px; display:block; image-rendering:pixelated; }
+.sx-lang-hint { background:var(--sx-soft); border-bottom:1px solid var(--sx-line); font-size:.88rem; color:var(--sx-ink); }
+.sx-lang-hint[hidden] { display:none; }
+.sx-lang-hint-in { max-width:var(--sx-max); margin:0 auto; padding:9px 20px; display:flex; align-items:center; justify-content:center; gap:14px; flex-wrap:wrap; }
+.sx-lang-hint-cta { color:var(--sx-primary); font-weight:600; text-decoration:none; }
+.sx-lang-hint-cta:hover { text-decoration:underline; }
+.sx-lang-hint-close { background:none; border:0; color:var(--sx-muted); font-size:1.15rem; line-height:1; cursor:pointer; padding:2px 6px; }
+.sx-lang-hint-close:hover { color:var(--sx-ink); }

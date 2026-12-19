@@ -24,10 +24,26 @@ if (!is_file(DOCS_SRC . '/web/src/services/DocsService.php')) {
     exit;
 }
 require_once DOCS_SRC . '/web/src/services/DocsService.php';
-// Links, search and the language switcher stay in the page's language (/tr/docs/...).
-$docsBase = lang_url('/docs', $LANG, false);
+// Technical docs are English-only; always link to canonical /docs/* URLs so
+// crawlers never follow internal links into localized noindex /tr/docs/* copies.
+$docsBase = '/docs';
 DocsService::$docUrl  = $docsBase . '/';
 DocsService::$repoUrl = 'https://github.com/mahirgul/AiPBX/blob/main';
+
+// Internal repository/process docs remain readable for visitors & contributors,
+// but are kept out of search indexes so crawl budget focuses on product/admin docs.
+$internalOnlyDocs = [
+    'RELEASE_CHECKLIST',
+    'UI_STANDARD',
+    'roadmap-archive',
+    'code-simplification',
+    'root-log-paths',
+    'root-state-paths',
+    'security-regression-tests',
+    'translating',
+    'CONTRIBUTING',
+    'CHANGELOG',
+];
 
 $docs    = DocsService::list();
 $current = (string) ($_GET['doc'] ?? '');
@@ -66,9 +82,9 @@ $seoOverride = [
         ? 'AiPBX Documentation: Open-Source IP PBX, SIP and VoIP Admin Guide'
         : $title . ' — AiPBX Documentation',
     'desc'  => mb_strimwidth($firstPara !== '' ? $firstPara : 'AiPBX documentation: ' . $title, 0, 160, '…'),
-    'slug'  => '/docs/' . $current,
+    'slug'  => ($current === 'README') ? '/docs' : '/docs/' . $current,
     'english_only' => true,
-    'noindex' => ($query !== '' || !empty($notFound) || $LANG !== 'en'),
+    'noindex' => ($query !== '' || !empty($notFound) || $LANG !== 'en' || in_array($current, $internalOnlyDocs, true)),
 ];
 $h = fn($s) => htmlspecialchars((string) $s, ENT_QUOTES | ENT_SUBSTITUTE | ENT_HTML5, 'UTF-8');
 ?>
@@ -94,7 +110,8 @@ $h = fn($s) => htmlspecialchars((string) $s, ENT_QUOTES | ENT_SUBSTITUTE | ENT_H
                 <div class="sidebar-title"><span>Documentation</span></div>
                 <ul class="sidebar-menu">
                     <?php foreach ($docs as $d): ?>
-                        <li><a href="<?= $h($docsBase) ?>/<?= $h($d['name']) ?>" class="<?= ($query === '' && $d['name'] === $current) ? 'active' : '' ?>"><?= $h($d['title']) ?></a></li>
+                        <?php $docHref = ($d['name'] === 'README') ? $docsBase : $docsBase . '/' . $d['name']; ?>
+                        <li><a href="<?= $h($docHref) ?>" class="<?= ($query === '' && $d['name'] === $current) ? 'active' : '' ?>"><?= $h($d['title']) ?></a></li>
                     <?php endforeach; ?>
                 </ul>
             </div>

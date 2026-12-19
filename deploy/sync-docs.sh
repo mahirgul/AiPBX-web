@@ -23,13 +23,27 @@ git -C "$SRC" fetch -q --depth 1 origin "$BRANCH"
 git -C "$SRC" reset -q --hard FETCH_HEAD
 
 # Sitemap of the documents (robots.txt points to it).
+# Exclude internal developer/process docs (kept noindex in docs.php) and map
+# README to the canonical /docs index URL so sitemap, navbar and canonical match.
 php -r '
     putenv("AIPBX_DOCS_DIR=" . $argv[1] . "/docs");
     require $argv[1] . "/web/src/services/DocsService.php";
+    $exclude = [
+        "RELEASE_CHECKLIST", "UI_STANDARD", "roadmap-archive", "code-simplification",
+        "root-log-paths", "root-state-paths", "security-regression-tests",
+        "translating", "CONTRIBUTING", "CHANGELOG",
+    ];
     $day = trim((string) shell_exec("git -C " . escapeshellarg($argv[1]) . " log -1 --format=%cs"));
     $x = "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n";
     foreach (DocsService::list() as $d) {
-        $x .= "  <url><loc>https://aipbx.bid/docs/" . htmlspecialchars($d["name"]) . "</loc><lastmod>$day</lastmod></url>\n";
+        $name = $d["name"];
+        if (in_array($name, $exclude, true)) {
+            continue;
+        }
+        $loc = ($name === "README")
+            ? "https://aipbx.bid/docs"
+            : "https://aipbx.bid/docs/" . htmlspecialchars($name, ENT_XML1, "UTF-8");
+        $x .= "  <url><loc>$loc</loc><lastmod>$day</lastmod></url>\n";
     }
     file_put_contents($argv[2] . ".tmp", $x . "</urlset>\n");
     rename($argv[2] . ".tmp", $argv[2]);
