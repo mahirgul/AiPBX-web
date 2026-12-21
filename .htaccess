@@ -60,6 +60,8 @@ DirectoryIndex index.php index.html
     # a section, or a document in /docs. Permanent redirects keep links and search
     # results working.
     RewriteRule ^((?:tr|de|az)/)?msteams(?:\.php|\.html)?/?$ /$1faq/microsoft-teams-sbc [R=301,L]
+    RewriteRule ^((?:tr|de|az)/)?opus(?:\.php|\.html)?/?$ /$1faq/open-source-opus [R=301,L]
+    RewriteRule ^((?:tr|de|az)/)?g729(?:\.php|\.html)?/?$ /$1faq/hardened-g729 [R=301,L]
     RewriteRule ^((?:tr|de|az)/)?(?:tables|callcenter)(?:\.php|\.html)?/?$ /$1features [R=301,L]
     RewriteRule ^((?:tr|de|az)/)?(?:mobile-apps|android)(?:\.php|\.html)?/?$ /$1mobile [R=301,L]
     RewriteRule ^((?:tr|de|az)/)?(?:iletisim|kontakt)(?:\.php|\.html)?/?$ /$1contact [R=301,L]

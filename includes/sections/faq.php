@@ -27,7 +27,9 @@
                 <a href="/faq/silero-smart-turn" class="sx-faq-link sx-btn sx-btn-ghost">Silero VAD & Smart Turn</a>
                 <a href="/faq/go-chat" class="sx-faq-link sx-btn sx-btn-ghost">Go WebSocket Chat</a>
                 <a href="/faq/post-quantum-and-plugin-isolation" class="sx-faq-link sx-btn sx-btn-ghost"><?= t('PQC & Eklenti İzolasyonu', 'PQC & Plugin Isolation', 'PQC & Plugin-Isolation', az: 'PQC & Plagin İzolyasiyası') ?></a>
-                <a href="/faq" class="sx-faq-link sx-btn sx-btn-primary"><?= t('Tüm 13 teknoloji makalesi →', 'All 13 technology articles →', 'Alle 13 Technologie-Artikel →', az: 'Bütün 13 texnologiya məqaləsi →') ?></a>
+                <a href="/faq/open-source-opus" class="sx-faq-link sx-btn sx-btn-ghost"><?= t('Açık Kaynak Opus', 'Open-Source Opus', 'Open-Source Opus', az: 'Açıq Mənbə Opus') ?></a>
+                <a href="/faq/hardened-g729" class="sx-faq-link sx-btn sx-btn-ghost"><?= t('Güçlendirilmiş G.729A/B', 'Hardened G.729A/B', 'Gehärtetes G.729A/B', az: 'Gücləndirilmiş G.729A/B') ?></a>
+                <a href="/faq" class="sx-faq-link sx-btn sx-btn-primary"><?= t('Tüm 16 teknoloji makalesi →', 'All 16 technology articles →', 'Alle 16 Technologie-Artikel →', az: 'Bütün 16 texnologiya məqaləsi →') ?></a>
             </div>
         </div>
     </section>
