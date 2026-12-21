@@ -51,11 +51,22 @@
                 </a>
             </div>
 
+            <!-- Email (Project Lead) -->
+            <div class="sx-contact-card">
+                <div class="sx-contact-icon email"><i class="fa-solid fa-user-tie"></i></div>
+                <h4><?= t('E-posta (Mahir Gül)', 'Email (Mahir Gül)', 'E-Mail (Mahir Gül)', az: 'E-poçt (Mahir Gül)') ?></h4>
+                <p><?= t('Proje kurucusu ve lideri ile doğrudan kurumsal e-posta iletişimi için.', 'Direct project email with the founder and lead architect.', 'Direkter Projekt-E-Mail-Kontakt mit dem Gründer und Projektleiter.', az: 'Layihə qurucusu və rəhbəri ilə birbaşa e-poçt əlaqəsi üçün.') ?></p>
+                <div class="sx-contact-val">mahir@aipbx.bid</div>
+                <a href="mailto:mahir@aipbx.bid" class="sx-contact-btn email">
+                    <i class="fa-solid fa-envelope"></i> <?= t('E-posta Gönder', 'Send Email', 'E-Mail senden', az: 'E-poçt Göndər') ?>
+                </a>
+            </div>
+
             <!-- Email (Direct) -->
             <div class="sx-contact-card">
                 <div class="sx-contact-icon email"><i class="fa-solid fa-at"></i></div>
-                <h4><?= t('E-posta (Doğrudan)', 'Email (Direct)', 'E-Mail (Direkt)', az: 'E-poçt (Birbaşa)') ?></h4>
-                <p><?= t('Proje lideri ile doğrudan e-posta iletişimi ve iş birliği için.', 'Direct email communication and collaboration with the project lead.', 'Direkter E-Mail-Kontakt und Zusammenarbeit mit der Projektleitung.', az: 'Layihə rəhbəri ilə birbaşa e-poçt əlaqəsi və əməkdaşlıq üçün.') ?></p>
+                <h4><?= t('E-posta (Gmail)', 'Email (Gmail)', 'E-Mail (Gmail)', az: 'E-poçt (Gmail)') ?></h4>
+                <p><?= t('Alternatif doğrudan e-posta iletişimi ve iş birliği için.', 'Alternative direct email communication and collaboration.', 'Alternativer direkter E-Mail-Kontakt und Zusammenarbeit.', az: 'Alternativ birbaşa e-poçt əlaqəsi və əməkdaşlıq üçün.') ?></p>
                 <div class="sx-contact-val">mahirgul@gmail.com</div>
                 <a href="mailto:mahirgul@gmail.com" class="sx-contact-btn email">
                     <i class="fa-solid fa-envelope"></i> <?= t('E-posta Gönder', 'Send Email', 'E-Mail senden', az: 'E-poçt Göndər') ?>
