@@ -323,7 +323,7 @@
   </url>
   <url>
     <loc>https://aipbx.bid/tr/faq</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://aipbx.bid/tr/faq"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://aipbx.bid/faq"/>
@@ -333,7 +333,7 @@
   </url>
   <url>
     <loc>https://aipbx.bid/faq</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://aipbx.bid/tr/faq"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://aipbx.bid/faq"/>
@@ -343,7 +343,7 @@
   </url>
   <url>
     <loc>https://aipbx.bid/de/faq</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://aipbx.bid/tr/faq"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://aipbx.bid/faq"/>
@@ -353,7 +353,7 @@
   </url>
   <url>
     <loc>https://aipbx.bid/az/faq</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://aipbx.bid/tr/faq"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://aipbx.bid/faq"/>
@@ -880,6 +880,86 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://aipbx.bid/de/faq/microsoft-teams-sbc"/>
     <xhtml:link rel="alternate" hreflang="az" href="https://aipbx.bid/az/faq/microsoft-teams-sbc"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aipbx.bid/faq/microsoft-teams-sbc"/>
+  </url>
+  <url>
+    <loc>https://aipbx.bid/tr/faq/open-source-opus</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://aipbx.bid/tr/faq/open-source-opus"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aipbx.bid/faq/open-source-opus"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aipbx.bid/de/faq/open-source-opus"/>
+    <xhtml:link rel="alternate" hreflang="az" href="https://aipbx.bid/az/faq/open-source-opus"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aipbx.bid/faq/open-source-opus"/>
+  </url>
+  <url>
+    <loc>https://aipbx.bid/faq/open-source-opus</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://aipbx.bid/tr/faq/open-source-opus"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aipbx.bid/faq/open-source-opus"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aipbx.bid/de/faq/open-source-opus"/>
+    <xhtml:link rel="alternate" hreflang="az" href="https://aipbx.bid/az/faq/open-source-opus"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aipbx.bid/faq/open-source-opus"/>
+  </url>
+  <url>
+    <loc>https://aipbx.bid/de/faq/open-source-opus</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://aipbx.bid/tr/faq/open-source-opus"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aipbx.bid/faq/open-source-opus"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aipbx.bid/de/faq/open-source-opus"/>
+    <xhtml:link rel="alternate" hreflang="az" href="https://aipbx.bid/az/faq/open-source-opus"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aipbx.bid/faq/open-source-opus"/>
+  </url>
+  <url>
+    <loc>https://aipbx.bid/az/faq/open-source-opus</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://aipbx.bid/tr/faq/open-source-opus"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aipbx.bid/faq/open-source-opus"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aipbx.bid/de/faq/open-source-opus"/>
+    <xhtml:link rel="alternate" hreflang="az" href="https://aipbx.bid/az/faq/open-source-opus"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aipbx.bid/faq/open-source-opus"/>
+  </url>
+  <url>
+    <loc>https://aipbx.bid/tr/faq/hardened-g729</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://aipbx.bid/tr/faq/hardened-g729"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aipbx.bid/faq/hardened-g729"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aipbx.bid/de/faq/hardened-g729"/>
+    <xhtml:link rel="alternate" hreflang="az" href="https://aipbx.bid/az/faq/hardened-g729"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aipbx.bid/faq/hardened-g729"/>
+  </url>
+  <url>
+    <loc>https://aipbx.bid/faq/hardened-g729</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://aipbx.bid/tr/faq/hardened-g729"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aipbx.bid/faq/hardened-g729"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aipbx.bid/de/faq/hardened-g729"/>
+    <xhtml:link rel="alternate" hreflang="az" href="https://aipbx.bid/az/faq/hardened-g729"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aipbx.bid/faq/hardened-g729"/>
+  </url>
+  <url>
+    <loc>https://aipbx.bid/de/faq/hardened-g729</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://aipbx.bid/tr/faq/hardened-g729"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aipbx.bid/faq/hardened-g729"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aipbx.bid/de/faq/hardened-g729"/>
+    <xhtml:link rel="alternate" hreflang="az" href="https://aipbx.bid/az/faq/hardened-g729"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aipbx.bid/faq/hardened-g729"/>
+  </url>
+  <url>
+    <loc>https://aipbx.bid/az/faq/hardened-g729</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://aipbx.bid/tr/faq/hardened-g729"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aipbx.bid/faq/hardened-g729"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aipbx.bid/de/faq/hardened-g729"/>
+    <xhtml:link rel="alternate" hreflang="az" href="https://aipbx.bid/az/faq/hardened-g729"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aipbx.bid/faq/hardened-g729"/>
   </url>
   <url>
     <loc>https://aipbx.bid/tr/faq/why-not-node-react</loc>

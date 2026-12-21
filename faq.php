@@ -59,10 +59,10 @@ if ($topic !== '') {
     $head = [
         t('Sık sorulanlar & mimari teknolojiler', 'FAQ & architecture technologies', 'FAQ & Architektur-Technologien', az: 'Tez-tez verilən suallar & texnologiyalar'),
         t(
-            'Kullandığımız ve test ettiğimiz tüm temel teknolojiler (Asterisk 22, PJSIP, Port 443 ALPN, WebRTC, Go Chat, ONNX TTS, Silero VAD, HEPv3, Passkey ve deneysel QUIC) tek tek makalelerle.',
-            'Every core technology AiPBX runs in production or actively tests — Asterisk 22, PJSIP, Port 443 ALPN, WebRTC, Go chat, ONNX TTS, Silero VAD & Smart Turn, HEPv3, Passkeys, PushKit/CallKit, and experimental QUIC — documented one by one.',
-            'Alle Kerntechnologien, die AiPBX produktiv einsetzt oder testet – Asterisk 22, PJSIP, Port 443 ALPN, WebRTC, Go-Chat, ONNX-TTS, Silero VAD & Smart Turn, HEPv3, Passkeys und experimentelles QUIC.',
-            az: 'AiPBX-də işlətdiyimiz və sınaqdan keçirdiyimiz bütün əsas texnologiyalar (Asterisk 22, PJSIP, Port 443 ALPN, WebRTC, Go söhbət, ONNX TTS, Silero VAD, HEPv3, Passkey və təcrübi QUIC) ayrı-ayrı məqalələrlə.'
+            'Kullandığımız ve test ettiğimiz tüm temel teknolojiler (Asterisk 22, PJSIP, açık kaynak Opus & G.729A/B, Port 443 ALPN, WebRTC, Go Chat, ONNX TTS, Silero VAD, HEPv3, Passkey ve deneysel QUIC) tek tek makalelerle.',
+            'Every core technology AiPBX runs in production or actively tests — Asterisk 22, PJSIP, open-source Opus & hardened G.729A/B, Port 443 ALPN, WebRTC, Go chat, ONNX TTS, Silero VAD & Smart Turn, HEPv3, Passkeys, PushKit/CallKit, and experimental QUIC — documented one by one.',
+            'Alle Kerntechnologien, die AiPBX produktiv einsetzt oder testet – Asterisk 22, PJSIP, Open-Source-Opus & G.729A/B, Port 443 ALPN, WebRTC, Go-Chat, ONNX-TTS, Silero VAD & Smart Turn, HEPv3, Passkeys und experimentelles QUIC.',
+            az: 'AiPBX-də işlətdiyimiz və sınaqdan keçirdiyimiz bütün əsas texnologiyalar (Asterisk 22, PJSIP, açıq mənbəli Opus & G.729A/B, Port 443 ALPN, WebRTC, Go söhbət, ONNX TTS, Silero VAD, HEPv3, Passkey və təcrübi QUIC) ayrı-ayrı məqalələrlə.'
         ),
     ];
 }

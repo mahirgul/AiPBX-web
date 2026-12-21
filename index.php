@@ -128,7 +128,7 @@ require_once __DIR__ . '/includes/content.php';
                         'Native Android- (Google Play) und iOS-Apps (CallKit), Click-to-Call-Erweiterung für Chrome/Edge/Firefox sowie Auto-Provisioning für Yealink, Snom, Grandstream, Fanvil und Cisco. Open-Source-Opus und gehärtetes G.729A/B-Transcoding lassen sich signiert mit einem Befehl installieren.',
                         az: 'Yerli Android (Google Play) və iOS (CallKit) tətbiqləri, Chrome/Edge/Firefox əlavəsi və Yealink, Snom, Grandstream, Fanvil, Cisco telefon proviziyası. Açıq mənbəli Opus və G.729A/B transcoding tək əmrlə qurulur.'
                     ) ?></p>
-                    <p><a href="<?= e(lang_url('/mobile', $LANG)) ?>"><?= t('Uygulamalar ve eklentiler →', 'Apps & browser extension →', 'Apps & Erweiterung →', az: 'Tətbiqlər və əlavələr →') ?></a></p>
+                    <p><a href="<?= e(lang_url('/mobile', $LANG)) ?>"><?= t('Uygulamalar ve eklentiler →', 'Apps & browser extension →', 'Apps & Erweiterung →', az: 'Tətbiqlər və əlavələr →') ?></a> · <a href="/faq/open-source-opus"><?= t('Opus →', 'Opus →', 'Opus →', az: 'Opus →') ?></a> · <a href="/faq/hardened-g729"><?= t('G.729A/B →', 'G.729A/B →', 'G.729A/B →', az: 'G.729A/B →') ?></a></p>
                 </div>
                 <div class="sx-card">
                     <h3><?= t('Düşük Kaynak, Yüksek Ölçek (x86_64 & ARM64)', 'Lean Runtime, High Concurrency (x86_64 & ARM64)', 'Schlanke Laufzeit, hohe Kapazität (x86_64 & ARM64)', az: 'Az Resurs, Yüksək Tutum (x86_64 & ARM64)') ?></h3>
