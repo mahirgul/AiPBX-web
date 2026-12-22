@@ -40,6 +40,28 @@
 
         <!-- Direct Contact Cards Grid -->
         <div class="sx-contact-grid">
+            <!-- Email (Official) -->
+            <div class="sx-contact-card">
+                <div class="sx-contact-icon email"><i class="fa-solid fa-envelope"></i></div>
+                <h4><?= t('E-posta (AiPBX)', 'Email (AiPBX)', 'E-Mail (AiPBX)', az: 'E-poçt (AiPBX)') ?></h4>
+                <p><?= t('Resmi talepler, teknik destek, lisanslama ve kurumsal sorularınız için.', 'Official inquiries, technical support, licensing, and business proposals.', 'Für offizielle Anfragen, Support, Lizenzierung und Unternehmensfragen.', az: 'Rəsmi müraciətlər, texniki dəstək və korporativ suallar üçün.') ?></p>
+                <div class="sx-contact-val">info@aipbx.bid</div>
+                <a href="mailto:info@aipbx.bid" class="sx-contact-btn email">
+                    <i class="fa-solid fa-envelope"></i> <?= t('E-posta Gönder', 'Send Email', 'E-Mail senden', az: 'E-poçt Göndər') ?>
+                </a>
+            </div>
+
+            <!-- Email (Direct) -->
+            <div class="sx-contact-card">
+                <div class="sx-contact-icon email"><i class="fa-solid fa-at"></i></div>
+                <h4><?= t('E-posta (Doğrudan)', 'Email (Direct)', 'E-Mail (Direkt)', az: 'E-poçt (Birbaşa)') ?></h4>
+                <p><?= t('Proje lideri ile doğrudan e-posta iletişimi ve iş birliği için.', 'Direct email communication and collaboration with the project lead.', 'Direkter E-Mail-Kontakt und Zusammenarbeit mit der Projektleitung.', az: 'Layihə rəhbəri ilə birbaşa e-poçt əlaqəsi və əməkdaşlıq üçün.') ?></p>
+                <div class="sx-contact-val">mahirgul@gmail.com</div>
+                <a href="mailto:mahirgul@gmail.com" class="sx-contact-btn email">
+                    <i class="fa-solid fa-envelope"></i> <?= t('E-posta Gönder', 'Send Email', 'E-Mail senden', az: 'E-poçt Göndər') ?>
+                </a>
+            </div>
+
             <!-- LinkedIn -->
             <div class="sx-contact-card">
                 <div class="sx-contact-icon linkedin"><i class="fa-brands fa-linkedin"></i></div>
@@ -49,50 +71,6 @@
                 <a href="https://www.linkedin.com/in/mhrgl/" target="_blank" rel="noopener" class="sx-contact-btn linkedin">
                     <i class="fa-brands fa-linkedin"></i> <?= t('Profili Aç', 'Open Profile', 'Profil öffnen', az: 'Profili Aç') ?>
                 </a>
-            </div>
-
-            <!-- Email -->
-            <div class="sx-contact-card">
-                <div class="sx-contact-icon email"><i class="fa-solid fa-envelope"></i></div>
-                <h4>Email</h4>
-                <p><?= t('Resmi talepler, teknik destek ve kurumsal sorularınız için.', 'Official inquiries, technical support, and business proposals.', 'Für offizielle Anfragen, Support und Unternehmensfragen.', az: 'Rəsmi müraciətlər və texniki dəstək üçün.') ?></p>
-                <div class="sx-contact-val">mahirgul@gmail.com</div>
-                <a href="mailto:mahirgul@gmail.com" class="sx-contact-btn email">
-                    <i class="fa-solid fa-envelope"></i> <?= t('E-posta Gönder', 'Send Email', 'E-Mail senden', az: 'E-poçt Göndər') ?>
-                </a>
-            </div>
-
-            <!-- WhatsApp -->
-            <div class="sx-contact-card">
-                <div class="sx-contact-icon whatsapp"><i class="fa-brands fa-whatsapp"></i></div>
-                <h4>WhatsApp</h4>
-                <p><?= t('Anlık mesajlaşma ve hızlı teknik danışma.', 'Instant messaging and fast technical consultation.', 'Direktnachrichten und schnelle Beratung.', az: 'Sürətli texniki məsləhət və mesajlaşma.') ?></p>
-                <div class="sx-contact-val">+90 537 990 23 52</div>
-                <a href="https://wa.me/905379902352" target="_blank" rel="noopener" class="sx-contact-btn whatsapp">
-                    <i class="fa-brands fa-whatsapp"></i> WhatsApp Chat
-                </a>
-            </div>
-
-            <!-- Telegram -->
-            <div class="sx-contact-card">
-                <div class="sx-contact-icon telegram"><i class="fa-brands fa-telegram"></i></div>
-                <h4>Telegram</h4>
-                <p><?= t('Doğrudan Telegram mesajlaşması ve dosya paylaşımı.', 'Direct Telegram messaging and communication.', 'Direkte Telegram-Nachrichten.', az: 'Birbaşa Telegram mesajlaşması.') ?></p>
-                <div class="sx-contact-val">+90 537 990 23 52</div>
-                <a href="https://t.me/+905379902352" target="_blank" rel="noopener" class="sx-contact-btn telegram">
-                    <i class="fa-brands fa-telegram"></i> Telegram Chat
-                </a>
-            </div>
-
-            <!-- Signal -->
-            <div class="sx-contact-card">
-                <div class="sx-contact-icon signal"><i class="fa-solid fa-lock"></i></div>
-                <h4>Signal</h4>
-                <p><?= t('Uçtan uca şifreli ve güvenli mesajlaşma.', 'End-to-end encrypted secure messaging.', 'Ende-zu-Ende verschlüsselte Kommunikation.', az: 'Ucdan-uca şifrələnmiş təhlükəsiz rabitə.') ?></p>
-                <div class="sx-contact-val">+90 537 990 23 52</div>
-                <span class="sx-contact-btn signal-label">
-                    <i class="fa-solid fa-shield-halved"></i> +90 537 990 23 52
-                </span>
             </div>
 
             <div class="sx-contact-card">
