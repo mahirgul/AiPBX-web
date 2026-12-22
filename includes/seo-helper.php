@@ -122,22 +122,22 @@ $pageSeoMap = array (
   'contact' => array (
     'tr' => array (
       'title' => 'AiPBX İletişim & Destek: Proje Lideri & Danışmanlık',
-      'desc' => 'AiPBX kurumsal telefon santrali, teknik destek, VoIP danışmanlığı ve iş birliği için doğrudan iletişim kanalları. E-posta (info@aipbx.bid), LinkedIn, Reddit ve GitHub.',
+      'desc' => 'AiPBX kurumsal telefon santrali, teknik destek, VoIP danışmanlığı ve iş birliği için doğrudan iletişim kanalları. E-posta (info@aipbx.bid, mahir@aipbx.bid), LinkedIn, Reddit ve GitHub.',
       'keywords' => 'AiPBX iletişim, Mahir Gül iletişim, VoIP danışmanlığı, Asterisk destek, IP santral teknik destek, VoIP uzmanı, kurumsal santral danışmanlık',
     ),
     'en' => array (
       'title' => 'AiPBX Contact & Support: Direct Channels with Creator',
-      'desc' => 'Direct contact channels for AiPBX IP PBX inquiries, enterprise VoIP consultancy, technical support, and partnerships. Email (info@aipbx.bid), LinkedIn, Reddit, and GitHub.',
+      'desc' => 'Direct contact channels for AiPBX IP PBX inquiries, enterprise VoIP consultancy, technical support, and partnerships. Email (info@aipbx.bid, mahir@aipbx.bid), LinkedIn, Reddit, and GitHub.',
       'keywords' => 'AiPBX contact, Mahir Gül contact, VoIP consultancy, Asterisk support, IP PBX technical support, enterprise VoIP consultant',
     ),
     'de' => array (
       'title' => 'AiPBX Kontakt & Support: Direkte Kanäle',
-      'desc' => 'Direkte Kontaktkanäle für Fragen zu AiPBX, VoIP-Beratung, technischen Support und Partnerschaften. E-Mail (info@aipbx.bid), LinkedIn, Reddit und GitHub.',
+      'desc' => 'Direkte Kontaktkanäle für Fragen zu AiPBX, VoIP-Beratung, technischen Support und Partnerschaften. E-Mail (info@aipbx.bid, mahir@aipbx.bid), LinkedIn, Reddit und GitHub.',
       'keywords' => 'AiPBX Kontakt, Mahir Gül Kontakt, VoIP Beratung, Asterisk Support, Telefonanlage Support, Enterprise VoIP',
     ),
     'az' => array (
       'title' => 'AiPBX Əlaqə & Dəstək: Birbaşa Əlaqə',
-      'desc' => 'AiPBX layihəsi, korporativ VoIP məsləhəti, texniki dəstək və əməkdaşlıq üçün birbaşa əlaqə vasitələri. E-poçt (info@aipbx.bid), LinkedIn, Reddit və GitHub.',
+      'desc' => 'AiPBX layihəsi, korporativ VoIP məsləhəti, texniki dəstək və əməkdaşlıq üçün birbaşa əlaqə vasitələri. E-poçt (info@aipbx.bid, mahir@aipbx.bid), LinkedIn, Reddit və GitHub.',
       'keywords' => 'AiPBX əlaqə, Mahir Gül əlaqə, VoIP məsləhət, Asterisk dəstək, IP santral texniki dəstək',
     ),
     'slug' => '/contact',
