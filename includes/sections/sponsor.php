@@ -13,10 +13,10 @@
                     az: 'AiPBX, lisenziya və istifadəçi məhdudiyyəti olmadan hər kəsin öz müstəqil santralına sahib ola bilməsi üçün tamamilə açıq mənbəli və pulsuz inkişaf etdirilir. Server infrastrukturu və mobil inkişaf proseslərimizə GitHub Sponsors vasitəsilə dəstək ola bilərsiniz.'
                 ) ?></p>
                 <div class="sx-sponsor-cta">
-                    <a href="https://github.com/sponsors/mahirgul" class="sx-btn sx-btn-sponsor" target="_blank" rel="noopener">
+                    <a href="https://github.com/sponsors/mahirgul" class="sx-btn sx-btn-sponsor" target="_blank" rel="noopener noreferrer">
                         <i class="fa-solid fa-heart"></i> <?= t('GitHub\'da Sponsor Olun', 'Sponsor on GitHub', 'Auf GitHub sponsern', az: 'GitHub-da sponsor olun') ?>
                     </a>
-                    <a href="https://github.com/mahirgul/AiPBX" class="sx-btn sx-btn-ghost" target="_blank" rel="noopener">
+                    <a href="https://github.com/mahirgul/AiPBX" class="sx-btn sx-btn-ghost" target="_blank" rel="noopener noreferrer">
                         <i class="fa-brands fa-github"></i> <?= t('Projeyi Yıldızlayın', 'Star on GitHub', 'Auf GitHub mit Stern markieren', az: 'GitHub-da ulduzlayın') ?>
                     </a>
                 </div>
@@ -30,7 +30,7 @@
                               'Hosten Sie Ihre AiPBX-Instanzen auf den hochperformanten Cloud-Servern von <strong>UpCloud</strong>. Starten Sie jetzt mit $250 Gratisguthaben.',
                               az: 'AiPBX santralınızı yerləşdirmək üçün <strong>UpCloud</strong> yüksək performanslı bulud serverlərini seçə bilərsiniz. $250 pulsuz kreditlə başlayın.') ?>
                     </p>
-                    <a href="https://signup.upcloud.com/?promo=affiliate-aipbx250&amp;utm_source=aipbx&amp;utm_medium=affiliate&amp;utm_campaign=affiliate-aipbx250" class="sx-sponsor-hosting-link sx-btn" target="_blank" rel="noopener sponsored">
+                    <a href="https://signup.upcloud.com/?promo=affiliate-aipbx250&amp;utm_source=aipbx&amp;utm_medium=affiliate&amp;utm_campaign=affiliate-aipbx250" class="sx-sponsor-hosting-link sx-btn" target="_blank" rel="noopener noreferrer sponsored">
                         <i class="sx-sponsor-hosting-icon fa-solid fa-server"></i> UpCloud ($250 Credit · Promo: affiliate-aipbx250)
                     </a>
                 </div>

@@ -1,6 +1,6 @@
 <?php
 /**
- * aipbx.bid — Complete Integrations Catalog (AiPBX v1.83.0).
+ * aipbx.bid — Complete Integrations Catalog (AiPBX v1.85.0).
  * Covers CRM/ERP (Odoo, ERPNext/Frappe, n8n), VoIP Billing (ClientFence/FOSSBilling),
  * Microsoft Teams, Cisco CallManager, SSO/LDAP, AI Voice & ElevenLabs Hold Music,
  * Web Widgets, SMS/SMTP/CNAM/S3, REST API v1, Webhooks, and Modular Plugins.
@@ -42,7 +42,7 @@ $categories = [
                     [ODOO_CONNECTOR_URL, 'fa-solid fa-store', 'AiPBX Connector', true, true],
                     [ODOO_CONNECTOR_CRM_URL, 'fa-solid fa-store', 'AiPBX Connector - CRM', false, true],
                     ['https://github.com/' . GITHUB_ODOO_REPO, 'fa-brands fa-github', 'GitHub', false, true],
-                    ['https://www.odoo.com/r/aff-aipbx', 'fa-solid fa-rocket', t('Odoo\'yu Ücretsiz Dene', 'Try Odoo Free', 'Odoo kostenlos testen', az: 'Odoo-nu Pulsuz Sına'), false, true],
+                    ['https://www.odoo.com/r/aff-aipbx', 'fa-solid fa-rocket', t('Odoo\'yu Ücretsiz Dene', 'Try Odoo Free', 'Odoo kostenlos testen', az: 'Odoo-nu Pulsuz Sına'), false, true, true],
                 ],
             ],
             [
@@ -118,7 +118,7 @@ $categories = [
                     az: 'AiPBX-i Microsoft Teams Direct Routing üçün SBC kimi qoşun və Teams kanallarına real vaxt zəng, faks və səsli poçt Adaptive Card bildirişləri göndərin.'
                 ),
                 'links' => [
-                    ['/faq/microsoft-teams-sbc', 'fa-solid fa-book-open', t('Teams Direct Routing SBC Rehberi', 'Teams Direct Routing SBC Guide', 'Teams Direct Routing SBC Leitfaden', az: 'Teams Direct Routing SBC Bələdçisi'), false, true],
+                    ['/faq/microsoft-teams-sbc', 'fa-solid fa-book-open', t('Teams Direct Routing SBC Rehberi', 'Teams Direct Routing SBC Guide', 'Teams Direct Routing SBC Leitfaden', az: 'Teams Direct Routing SBC Bələdçisi'), false, false],
                     ['/docs/trunks', 'fa-solid fa-network-wired', t('SIP & SBC Dokümanı', 'SIP & SBC Docs', 'SIP & SBC Doku', az: 'SIP & SBC Sənədləri'), false, false],
                 ],
             ],
@@ -208,20 +208,21 @@ $categories = [
             ],
             [
                 'wide' => false,
-                'badge' => 'AUTO-QA & VOICEMAIL',
+                'badge' => 'AUTO-QA & MCP',
                 'badgeBg' => '#0d9488',
                 'icon' => 'fa-solid fa-wand-magic-sparkles',
                 'iconColor' => '#0d9488',
-                'title' => t('Çağrı Analizi (Auto-QA), AI Sesli Mesaj & PBX Asistanı', 'Call Analysis (Auto-QA), AI Voicemail & PBX Assistant', 'Anrufanalyse (Auto-QA), KI-Voicemail & PBX-Assistent', az: 'Zəng Analizi (Auto-QA), AI Səsli Poçt & PBX Assistenti'),
+                'title' => t('Çağrı Analizi (Auto-QA), AI Sesli Mesaj & PBX MCP Sunucusu', 'Call Analysis (Auto-QA), AI Voicemail & PBX MCP Server', 'Anrufanalyse (Auto-QA), KI-Voicemail & PBX-MCP-Server', az: 'Zəng Analizi (Auto-QA), AI Səsli Poçt & PBX MCP Serveri'),
                 'desc' => t(
-                    'Görüşme kayıtlarını otomatik yazıya dökün, özetleyin ve kalite puanı (Auto-QA) üretin (ai-call-analysis); ajan bazlı AI çağrı kaydı ve CDR oynatma; sesli mesaj özetleri (ai-voicemail) ve doğal dille santral yönetimi (pbx-assistant).',
-                    'Automatic call transcription, summaries, and Auto-QA scoring (ai-call-analysis), per-agent call recording with CDR playback, executive voicemail summaries (ai-voicemail), and natural-language PBX Assistant (pbx-assistant).',
-                    'Automatische Transkription, Zusammenfassung und Auto-QA-Bewertung (ai-call-analysis), agentenbasierte KI-Aufnahme, Voicemail-Zusammenfassung (ai-voicemail) und KI-Assistent (pbx-assistant).',
-                    az: 'Zəng yazılarını avtomatik mətnə çevirin, xülasə və keyfiyyət balı yaradın (ai-call-analysis), agent zəng yazısı, səsli mesaj xülasələri (ai-voicemail) və PBX Assistenti (pbx-assistant).'
+                    'Görüşme kayıtlarını otomatik yazıya dökün, özetleyin ve kalite puanı (Auto-QA) üretin (ai-call-analysis); ajan bazlı AI çağrı kaydı ve CDR oynatma; sesli mesaj özetleri (ai-voicemail) ve harici AI istemcileri için salt okunur Model Context Protocol sunucusu (pbx-mcp).',
+                    'Automatic call transcription, summaries, and Auto-QA scoring (ai-call-analysis), per-agent call recording with CDR playback, executive voicemail summaries (ai-voicemail), and a read-only Model Context Protocol server for external AI clients (pbx-mcp).',
+                    'Automatische Transkription, Zusammenfassung und Auto-QA-Bewertung (ai-call-analysis), agentenbasierte KI-Aufnahme, Voicemail-Zusammenfassung (ai-voicemail) und schreibgeschützter Model-Context-Protocol-Server (pbx-mcp).',
+                    az: 'Zəng yazılarını avtomatik mətnə çevirin, xülasə və keyfiyyət balı yaradın (ai-call-analysis), agent zəng yazısı, səsli mesaj xülasələri (ai-voicemail) və xarici AI müştəriləri üçün salt-oxunan Model Context Protocol serveri (pbx-mcp).'
                 ),
                 'links' => [
                     ['/features', 'fa-solid fa-sparkles', t('Tüm AI Özellikleri', 'All AI Features', 'Alle KI-Funktionen', az: 'Bütün AI Xüsusiyyətləri'), false, false],
                     ['/docs/ai-settings', 'fa-solid fa-robot', t('AI Mimarisi', 'AI Settings', 'KI-Einstellungen', az: 'AI Tənzimləmələri'), false, false],
+                    ['/docs/pbx-mcp', 'fa-solid fa-plug-circle-bolt', 'PBX MCP', false, false],
                 ],
             ],
         ],
@@ -320,10 +321,10 @@ $categories = [
                 'iconColor' => '#6d28d9',
                 'title' => t('Eklenti Kataloğu, VoIP Billing (ClientFence) & Özel .zip SDK', 'Signed Plugin Catalog, VoIP Billing (ClientFence) & .zip SDK', 'Signierter Plugin-Katalog, VoIP Billing & .zip-SDK', az: 'İmzalı Plagin Kataloqu, VoIP Billing & .zip SDK'),
                 'desc' => t(
-                    '14 resmi eklentiye ek olarak imzalı topluluk kataloğu (tek tıkla toplu güncelleme destekli) ve konteynersiz systemd + Unix soket izolasyonu: WhatsApp Business, Telegram, Facebook Messenger, Outlook 365 Sync, VoIP Billing (ClientFence / FOSSBilling), HubSpot, Zendesk, Auto-Dialer & AMD, CNAM & SMS/MMS, LDAP Sync ve Operatör Şablonları; ya da kendi .zip eklentinizi yükleyin.',
-                    'Signed community catalog (with one-click batch updates) alongside 14 official plugins with containerless systemd & Unix-socket isolation: WhatsApp, Telegram, Messenger, Outlook 365 Sync, VoIP Billing (ClientFence / FOSSBilling), HubSpot, Zendesk, Auto-Dialer & AMD, CNAM & SMS/MMS, LDAP Sync, and Provider Templates; or upload your own .zip package.',
-                    'Signierter Community-Katalog (mit Stapel-Update) neben 14 offiziellen Plugins samt containerloser systemd- & Unix-Socket-Isolation: WhatsApp, Telegram, Messenger, Outlook 365 Sync, VoIP Billing (ClientFence / FOSSBilling), HubSpot, Zendesk, Auto-Dialer & AMD, CNAM & SMS/MMS, LDAP Sync und Provider-Vorlagen; oder eigenes .zip-Paket.',
-                    az: '14 rəsmi plaginlə yanaşı toplu yeniləmə dəstəkli imzalı icma kataloqu və systemd + Unix soket izolyasiyası: WhatsApp, Telegram, Messenger, Outlook 365 Sync, VoIP Billing, HubSpot, Zendesk, Auto-Dialer & AMD, CNAM & SMS/MMS, LDAP Sync; və ya öz .zip paketiniz.'
+                    '13 resmi eklentiye ek olarak imzalı topluluk kataloğu (tek tıkla toplu güncelleme destekli) ve konteynersiz systemd + Unix soket izolasyonu: WhatsApp Business, Telegram, Facebook Messenger, Outlook 365 Sync, VoIP Billing (ClientFence / FOSSBilling), HubSpot, Zendesk, Auto-Dialer & AMD, CNAM & SMS/MMS, LDAP Sync ve Operatör Şablonları; ya da kendi .zip eklentinizi yükleyin.',
+                    'Signed community catalog (with one-click batch updates) alongside 13 official plugins with containerless systemd & Unix-socket isolation: WhatsApp, Telegram, Messenger, Outlook 365 Sync, VoIP Billing (ClientFence / FOSSBilling), HubSpot, Zendesk, Auto-Dialer & AMD, CNAM & SMS/MMS, LDAP Sync, and Provider Templates; or upload your own .zip package.',
+                    'Signierter Community-Katalog (mit Stapel-Update) neben 13 offiziellen Plugins samt containerloser systemd- & Unix-Socket-Isolation: WhatsApp, Telegram, Messenger, Outlook 365 Sync, VoIP Billing (ClientFence / FOSSBilling), HubSpot, Zendesk, Auto-Dialer & AMD, CNAM & SMS/MMS, LDAP Sync und Provider-Vorlagen; oder eigenes .zip-Paket.',
+                    az: '13 rəsmi plaginlə yanaşı toplu yeniləmə dəstəkli imzalı icma kataloqu və systemd + Unix soket izolyasiyası: WhatsApp, Telegram, Messenger, Outlook 365 Sync, VoIP Billing, HubSpot, Zendesk, Auto-Dialer & AMD, CNAM & SMS/MMS, LDAP Sync; və ya öz .zip paketiniz.'
                 ),
                 'links' => [
                     ['/docs/plugin-development', 'fa-solid fa-wrench', t('Eklenti Geliştirici Rehberi', 'Plugin Developer Guide', 'Plugin-Entwicklerhandbuch', az: 'Plagin Tərtibatçı Bələdçisi'), false, false],
@@ -347,7 +348,7 @@ $categories = [
                     ['/mobile', 'fa-solid fa-mobile-retro', t('Mobil Uygulamalar', 'Mobile Apps', 'Mobile Apps', az: 'Mobil Tətbiqlər'), false, false],
                     ['https://github.com/' . GITHUB_IOS_REPO . '/releases/latest', 'fa-brands fa-apple', t('iOS (IPA)', 'iOS (IPA)', 'iOS (IPA)', az: 'iOS (IPA)'), false, true],
                     ['/docs/phones', 'fa-solid fa-phone', t('IP Telefonlar', 'Desk Phones', 'Tischtelefone', az: 'IP Telefonlar'), false, false],
-                    ['https://signup.upcloud.com/?promo=affiliate-aipbx250&amp;utm_source=aipbx&amp;utm_medium=affiliate&amp;utm_campaign=affiliate-aipbx250', 'fa-solid fa-cloud', 'UpCloud ($250)', false, true],
+                    ['https://signup.upcloud.com/?promo=affiliate-aipbx250&amp;utm_source=aipbx&amp;utm_medium=affiliate&amp;utm_campaign=affiliate-aipbx250', 'fa-solid fa-cloud', 'UpCloud ($250)', false, true, true],
                 ],
             ],
         ],
@@ -380,8 +381,13 @@ $categories = [
                         <h3><i class="sx-integration-icon sx-tone-text <?= e(siteToneClass($item['iconColor'])) ?> <?= $item['icon'] ?>"></i><?= $item['title'] ?></h3>
                         <p><?= $item['desc'] ?></p>
                         <div class="row">
-                            <?php foreach ($item['links'] as [$href, $icon, $label, $primary, $ext]): ?>
-                                <a href="<?= $href ?>"<?= $ext ? ' target="_blank" rel="noopener"' : '' ?> class="sx-btn <?= $primary ? 'sx-btn-primary' : 'sx-btn-ghost' ?>">
+                            <?php foreach ($item['links'] as $linkDef): ?>
+                                <?php
+                                [$href, $icon, $label, $primary, $ext] = $linkDef;
+                                $sponsored = !empty($linkDef[5]);
+                                $relAttr = $sponsored ? 'noopener noreferrer sponsored' : 'noopener noreferrer';
+                                ?>
+                                <a href="<?= $href ?>"<?= $ext ? ' target="_blank" rel="' . $relAttr . '"' : '' ?> class="sx-btn <?= $primary ? 'sx-btn-primary' : 'sx-btn-ghost' ?>">
                                     <i class="<?= $icon ?>"></i> <?= $label ?>
                                 </a>
                             <?php endforeach; ?>

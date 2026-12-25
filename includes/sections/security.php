@@ -65,8 +65,9 @@ sudo fail2ban-client status"; ?>
                                     $internal = str_starts_with($reference, '/');
                                     $slug = basename(parse_url($reference, PHP_URL_PATH));
                                     $label = $internal ? ucwords(str_replace('-', ' ', $slug)) : $slug;
+                                    $refHref = ($internal && !str_starts_with($reference, '/docs')) ? lang_url($reference, $LANG, false) : $reference;
                                     ?>
-                                    <?= $index === 0 ? '' : ' · ' ?><a href="<?= e($internal ? lang_url($reference, $LANG, false) : $reference) ?>"><?= e($label) ?></a>
+                                    <?= $index === 0 ? '' : ' · ' ?><a href="<?= e($refHref) ?>"<?= $internal ? '' : ' target="_blank" rel="noopener noreferrer"' ?>><?= e($label) ?></a>
                                 <?php endforeach; ?>
                             </p>
                         </div>

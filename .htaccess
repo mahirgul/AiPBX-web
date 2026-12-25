@@ -1,21 +1,23 @@
 # AiPBX — Modern Enterprise IP Telephony
+Options -Indexes
 DirectoryIndex index.php index.html
 
 # Security Headers
 <IfModule mod_headers.c>
     <If "%{REQUEST_URI} =~ m#^/(?:(?:tr|de|az)/)?docs(?:\.php|/|$)#">
-        Header always set Content-Security-Policy "default-src 'self'; script-src 'self'; script-src-attr 'none'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' data: https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data: blob: https:; frame-src https://www.youtube-nocookie.com; frame-ancestors 'self'; form-action 'self' https://groups.google.com; base-uri 'self'; object-src 'none'; connect-src 'self';"
+        Header always set Content-Security-Policy "default-src 'self'; script-src 'self'; script-src-attr 'none'; style-src-attr 'none'; style-src 'self' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' data: https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data: blob: https:; frame-src https://www.youtube-nocookie.com; frame-ancestors 'self'; form-action 'self' https://groups.google.com; base-uri 'self'; object-src 'none'; connect-src 'self';"
     </If>
     <ElseIf "%{REQUEST_URI} =~ m#^/demo(?:/|$)#">
-        Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' data: https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data: blob: https:; frame-src https://www.youtube-nocookie.com; frame-ancestors 'self'; form-action 'self' https://groups.google.com; base-uri 'self'; object-src 'none'; connect-src 'self';"
+        Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline'; script-src-attr 'none'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' data: https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data: blob: https:; frame-src https://www.youtube-nocookie.com; frame-ancestors 'self'; form-action 'self' https://groups.google.com; base-uri 'self'; object-src 'none'; connect-src 'self';"
     </ElseIf>
     <Else>
         Header always set Content-Security-Policy "default-src 'self'; script-src 'self'; script-src-attr 'none'; style-src-attr 'none'; style-src 'self' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' data: https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data: blob: https:; frame-src https://www.youtube-nocookie.com; frame-ancestors 'self'; form-action 'self' https://groups.google.com; base-uri 'self'; object-src 'none'; connect-src 'self';"
     </Else>
 </IfModule>
 
-# Security: Deny direct web access to sensitive config, dotfiles, sql & backups
-<FilesMatch "^(?:IDEAS|ROADMAP|AGENTS)\.md$|^\.env(\..*)?$|config\.php$|data\.json$|\.(bak.*|backup.*|old.*|pre-.*|sql|log|ini|sh|credentials\.php|tgz|tar|gz)$|^(?!AiPBX-Simulator\.zip$).+\.zip$">
+# Security: Deny direct web access to sensitive config, markdown, dotfiles, sql, scripts & backups
+# (Keep /install.sh redirect and /downloads/AiPBX-Simulator.zip redirect accessible.)
+<FilesMatch "\.md$|^\.env(\..*)?$|config\.php$|data\.json$|^(?!install\.sh$).+\.(bak.*|backup.*|old.*|pre-.*|sql|log|ini|sh|credentials\.php|tgz|tar|gz)$|^(?!AiPBX-Simulator\.zip$).+\.zip$">
     Require all denied
 </FilesMatch>
 
@@ -23,8 +25,8 @@ DirectoryIndex index.php index.html
     RewriteEngine On
     RewriteBase /
 
-    # Block access to dotfiles except .well-known
-    RewriteRule ^\.(?!well-known) - [F,L]
+    # Block access to dotfiles (root and subdirectories) except .well-known
+    RewriteRule (^|/)\.(?!well-known(/|$)) - [F,L]
 
     # 1. Canonical host & HTTPS (single 301 hop to https://aipbx.bid)
     RewriteCond %{HTTP_HOST} ^www\.aipbx\.bid$ [NC]
@@ -51,10 +53,10 @@ DirectoryIndex index.php index.html
     RewriteRule ^((?:tr|de|az)/)?([^/]+)\.(?:html|php)$ /$1$2 [R=301,L]
     #    /tr → /tr/
     RewriteRule ^(tr|de|az)$ /$1/ [R=301,L]
-    #    /features/ → /features
+    #    /features/ → /features, /faq/quic/ → /faq/quic (strip trailing slash on non-directories)
     RewriteCond %{REQUEST_FILENAME} !-d
     RewriteCond $1 !^(tr|de|az)$
-    RewriteRule ^((?:tr/|de/|az/)?[^/]+)/$ /$1 [R=301,L]
+    RewriteRule ^(.+?)/$ /$1 [R=301,L]
 
     # Pages of the old site (until 2026-10): their content is now a dedicated page,
     # a section, or a document in /docs. Permanent redirects keep links and search
@@ -101,7 +103,7 @@ DirectoryIndex index.php index.html
 <IfModule mod_headers.c>
     Header always set X-Content-Type-Options "nosniff"
     Header always set X-Frame-Options "SAMEORIGIN"
-    Header always set X-XSS-Protection "1; mode=block"
+    Header always set X-XSS-Protection "0"
     Header always set Referrer-Policy "strict-origin-when-cross-origin"
     Header always set Permissions-Policy "geolocation=(), microphone=(), camera=()"
     Header always set Strict-Transport-Security "max-age=63072000; includeSubDomains; preload"
