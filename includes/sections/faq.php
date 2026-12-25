@@ -27,7 +27,7 @@
                 <a href="/faq/silero-smart-turn" class="sx-faq-link sx-btn sx-btn-ghost">Silero VAD & Smart Turn</a>
                 <a href="/faq/go-chat" class="sx-faq-link sx-btn sx-btn-ghost">Go WebSocket Chat</a>
                 <a href="/faq/post-quantum-and-plugin-isolation" class="sx-faq-link sx-btn sx-btn-ghost"><?= t('PQC & Eklenti İzolasyonu', 'PQC & Plugin Isolation', 'PQC & Plugin-Isolation', az: 'PQC & Plagin İzolyasiyası') ?></a>
-                <a href="/faq" class="sx-faq-link sx-btn sx-btn-primary"><?= t('Tüm 13 teknoloji makalesi →', 'All 13 technology articles →', 'Alle 13 Technologie-Artikel →', az: 'Bütün 13 texnologiya məqaləsi →') ?></a>
+                <a href="/faq" class="sx-faq-link sx-btn sx-btn-primary"><?= t('Tüm 14 teknoloji makalesi →', 'All 14 technology articles →', 'Alle 14 Technologie-Artikel →', az: 'Bütün 14 texnologiya məqaləsi →') ?></a>
             </div>
         </div>
     </section>

@@ -26,9 +26,9 @@
                     az: '20+ illik korporativ PBX dəstəyi və VoIP infrastruktur mühəndisliyi təcrübəsi (NEC, Asterisk, Linux, Rust, Go, PHP).'
                 ) ?></p>
                 <div class="sx-creator-links">
-                    <a href="https://mhrgl.com" target="_blank" rel="noopener" class="sx-btn sx-btn-ghost"><i class="fa-solid fa-globe"></i> mhrgl.com</a>
-                    <a href="https://github.com/mahirgul" target="_blank" rel="noopener" class="sx-btn sx-btn-ghost"><i class="fa-brands fa-github"></i> GitHub (@mahirgul)</a>
-                    <a href="https://www.linkedin.com/in/mhrgl/" target="_blank" rel="noopener" class="sx-contact-linkedin sx-btn sx-btn-ghost"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+                    <a href="https://mhrgl.com" target="_blank" rel="noopener noreferrer" class="sx-btn sx-btn-ghost"><i class="fa-solid fa-globe"></i> mhrgl.com</a>
+                    <a href="https://github.com/mahirgul" target="_blank" rel="noopener noreferrer" class="sx-btn sx-btn-ghost"><i class="fa-brands fa-github"></i> GitHub (@mahirgul)</a>
+                    <a href="https://www.linkedin.com/in/mhrgl/" target="_blank" rel="noopener noreferrer" class="sx-contact-linkedin sx-btn sx-btn-ghost"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
                     <a href="https://orcid.org/0009-0007-9387-5728" target="orcid.widget" rel="me noopener noreferrer" class="sx-btn sx-btn-ghost"><img src="https://orcid.org/sites/default/files/images/orcid_16x16.png" class="sx-orcid-icon" width="16" height="16" alt="ORCID iD icon"> ORCID</a>
                 </div>
             </div>
@@ -46,7 +46,7 @@
                 <h4>LinkedIn</h4>
                 <p><?= t('Doğrudan profesyonel mesajlaşma ve ağ bağlantısı.', 'Direct professional messaging and networking.', 'Direkte professionelle Nachrichten und Vernetzung.', az: 'Birbaşa peşəkar mesajlaşma və şəbəkə.') ?></p>
                 <div class="sx-contact-val">linkedin.com/in/mhrgl</div>
-                <a href="https://www.linkedin.com/in/mhrgl/" target="_blank" rel="noopener" class="sx-contact-btn linkedin">
+                <a href="https://www.linkedin.com/in/mhrgl/" target="_blank" rel="noopener noreferrer" class="sx-contact-btn linkedin">
                     <i class="fa-brands fa-linkedin"></i> <?= t('Profili Aç', 'Open Profile', 'Profil öffnen', az: 'Profili Aç') ?>
                 </a>
             </div>
@@ -68,7 +68,7 @@
                 <h4>WhatsApp</h4>
                 <p><?= t('Anlık mesajlaşma ve hızlı teknik danışma.', 'Instant messaging and fast technical consultation.', 'Direktnachrichten und schnelle Beratung.', az: 'Sürətli texniki məsləhət və mesajlaşma.') ?></p>
                 <div class="sx-contact-val">+90 537 990 23 52</div>
-                <a href="https://wa.me/905379902352" target="_blank" rel="noopener" class="sx-contact-btn whatsapp">
+                <a href="https://wa.me/905379902352" target="_blank" rel="noopener noreferrer" class="sx-contact-btn whatsapp">
                     <i class="fa-brands fa-whatsapp"></i> WhatsApp Chat
                 </a>
             </div>
@@ -79,7 +79,7 @@
                 <h4>Telegram</h4>
                 <p><?= t('Doğrudan Telegram mesajlaşması ve dosya paylaşımı.', 'Direct Telegram messaging and communication.', 'Direkte Telegram-Nachrichten.', az: 'Birbaşa Telegram mesajlaşması.') ?></p>
                 <div class="sx-contact-val">+90 537 990 23 52</div>
-                <a href="https://t.me/+905379902352" target="_blank" rel="noopener" class="sx-contact-btn telegram">
+                <a href="https://t.me/+905379902352" target="_blank" rel="noopener noreferrer" class="sx-contact-btn telegram">
                     <i class="fa-brands fa-telegram"></i> Telegram Chat
                 </a>
             </div>
@@ -103,7 +103,7 @@
                           'Stellen Sie Fragen zu AiPBX, teilen Sie Ihre Einrichtung und diskutieren Sie Ideen mit der Community.',
                           az: 'AiPBX haqqında sual verin, quraşdırmanızı paylaşın və icma ilə fikir mübadiləsi aparın.') ?></p>
                 <div class="sx-contact-val">r/AiPBX</div>
-                <a href="<?= REDDIT_COMMUNITY_URL ?>" target="_blank" rel="noopener" class="sx-contact-btn github">
+                <a href="<?= REDDIT_COMMUNITY_URL ?>" target="_blank" rel="noopener noreferrer" class="sx-contact-btn github">
                     <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> <?= t('Reddit topluluğuna git', 'Visit Reddit community', 'Reddit-Community öffnen', az: 'Reddit icmasına keç') ?>
                 </a>
             </div>
@@ -114,7 +114,7 @@
                 <h4><?= t('Hata Bildirimi & Topluluk', 'Bug Reports & Community', 'Fehlerberichte & Community', az: 'Xəta Bildirişi & İcma') ?></h4>
                 <p><?= t('AiPBX kod tabanındaki hata bildirimleri veya yeni özellik önerileri.', 'Submit bug reports or feature proposals directly on GitHub Issues.', 'Bugs oder Funktionsvorschläge direkt auf GitHub melden.', az: 'AiPBX xəta bildirişləri və ya yeni təkliflər.') ?></p>
                 <div class="sx-contact-val">mahirgul/AiPBX/issues</div>
-                <a href="https://github.com/mahirgul/AiPBX/issues" target="_blank" rel="noopener" class="sx-contact-btn github">
+                <a href="https://github.com/mahirgul/AiPBX/issues" target="_blank" rel="noopener noreferrer" class="sx-contact-btn github">
                     <i class="fa-solid fa-bug"></i> <?= t('GitHub Issues Aç', 'Open GitHub Issues', 'GitHub Issues öffnen', az: 'GitHub Issues Aç') ?>
                 </a>
             </div>
@@ -132,7 +132,7 @@
                       'Unterstützen Sie die unabhängige und kostenlose Weiterentwicklung von AiPBX über GitHub Sponsors.',
                       az: 'AiPBX-in müstəqil və pulsuz qalması üçün infrastruktur və inkişaf proseslərimizə GitHub Sponsors vasitəsilə dəstək ola bilərsiniz.') ?>
             </p>
-            <a href="https://github.com/sponsors/mahirgul" target="_blank" rel="noopener" class="sx-donation-link sx-btn sx-btn-sponsor">
+            <a href="https://github.com/sponsors/mahirgul" target="_blank" rel="noopener noreferrer" class="sx-donation-link sx-btn sx-btn-sponsor">
                 <i class="fa-solid fa-heart"></i> <?= t('GitHub\'da Sponsor Olun', 'Sponsor on GitHub', 'Auf GitHub sponsern', az: 'GitHub-da sponsor olun') ?>
             </a>
         </div>

@@ -14,7 +14,7 @@ require_once __DIR__ . '/includes/data.php';
 
 const DOCS_SRC = __DIR__ . '/../aipbx-docs';
 putenv('AIPBX_DOCS_DIR=' . DOCS_SRC . '/docs');
-if (!is_file(DOCS_SRC . '/web/src/services/DocsService.php')) {
+if (!is_dir(DOCS_SRC . '/docs')) {
     // sync-docs.sh has not run yet: point to GitHub instead of failing.
     http_response_code(503);
     header('Retry-After: 3600');
@@ -23,7 +23,7 @@ if (!is_file(DOCS_SRC . '/web/src/services/DocsService.php')) {
         . '<a href="https://github.com/mahirgul/AiPBX/tree/main/docs">GitHub</a>.</p>';
     exit;
 }
-require_once DOCS_SRC . '/web/src/services/DocsService.php';
+require_once __DIR__ . '/includes/DocsService.php';
 // Technical docs are English-only; always link to canonical /docs/* URLs so
 // crawlers never follow internal links into localized noindex /tr/docs/* copies.
 $docsBase = '/docs';
@@ -46,25 +46,33 @@ $internalOnlyDocs = [
 ];
 
 $docs    = DocsService::list();
-$current = (string) ($_GET['doc'] ?? '');
+$rawDoc  = $_GET['doc'] ?? '';
+$current = is_string($rawDoc) ? trim($rawDoc) : '';
 if ($current === '') {
     $current = 'README';
 }
-$query   = trim(mb_substr((string) ($_GET['q'] ?? ''), 0, 100));
-$PAGE_SLUG = ($query === '' && $current !== 'README') ? '/docs/' . $current : '/docs';
-$source  = DocsService::source($current);
+$rawQuery = $_GET['q'] ?? '';
+$query    = is_string($rawQuery) ? trim(mb_substr($rawQuery, 0, 100)) : '';
+if ($query !== '') {
+    $current = 'README';
+}
+$source = DocsService::source($current);
 if ($source === null && $query === '') {
     http_response_code(404);
-    $current = 'README';
-    $source  = DocsService::source($current) ?? '';
+    $current  = 'README';
+    $source   = DocsService::source($current) ?? '';
     $notFound = true;
 }
-$title = $current;
+$PAGE_SLUG = ($query === '' && empty($notFound) && $current !== 'README') ? '/docs/' . $current : '/docs';
+$title = DocsService::titleOf($current) ?? $current;
 foreach ($docs as $d) {
     if ($d['name'] === $current) {
         $title = $d['title'];
+        break;
     }
 }
+$docFile  = DocsService::resolveFile($current);
+$docMtime = ($docFile !== null && is_file($docFile)) ? (int) @filemtime($docFile) : 0;
 $html = $query === '' ? DocsService::render((string) $source) : '';
 $results = $query !== '' ? DocsService::search($query) : [];
 
@@ -84,6 +92,10 @@ $seoOverride = [
     'desc'  => mb_strimwidth($firstPara !== '' ? $firstPara : 'AiPBX documentation: ' . $title, 0, 160, '…'),
     'slug'  => ($current === 'README') ? '/docs' : '/docs/' . $current,
     'english_only' => true,
+    'doc_mtime' => $docMtime,
+    'parent_crumb' => ($current !== 'README' && $query === '' && empty($notFound))
+        ? ['name' => 'Documentation', 'url' => SITE_URL . '/docs']
+        : null,
     'noindex' => ($query !== '' || !empty($notFound) || $LANG !== 'en' || in_array($current, $internalOnlyDocs, true)),
 ];
 $h = fn($s) => htmlspecialchars((string) $s, ENT_QUOTES | ENT_SUBSTITUTE | ENT_HTML5, 'UTF-8');
@@ -151,7 +163,7 @@ $h = fn($s) => htmlspecialchars((string) $s, ENT_QUOTES | ENT_SUBSTITUTE | ENT_H
                 <article class="docs-section docs-md"><?= $html ?></article>
                 <p class="docs-md-edit">
                     <?php $editPath = in_array($current, ['INSTALL', 'ARCHITECTURE', 'CHANGELOG', 'CONTRIBUTING', 'SECURITY'], true) ? $current . '.md' : 'docs/' . $current . '.md'; ?>
-                    <a href="https://github.com/mahirgul/AiPBX/blob/main/<?= $h($editPath) ?>" target="_blank" rel="noopener">
+                    <a href="https://github.com/mahirgul/AiPBX/blob/main/<?= $h($editPath) ?>" target="_blank" rel="noopener noreferrer">
                         <i class="fa-brands fa-github"></i> View or edit this page on GitHub
                     </a>
                 </p>

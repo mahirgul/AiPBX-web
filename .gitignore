@@ -12,3 +12,7 @@ Thumbs.db
 # Logs & SQLite Databases
 *.log
 data/testers.db
+
+# Local AI agent notes & deployment credentials (never commit)
+AGENTS.md
+CLAUDE.md

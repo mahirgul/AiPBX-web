@@ -190,6 +190,34 @@ $homeName      = ['tr' => 'Ana Sayfa', 'en' => 'Home', 'de' => 'Startseite', 'az
 $crumbName     = trim(preg_split('/ — | \| /u', $seoTitle)[0]);
 $version       = ltrim(latest_release()['tag'] ?? ($company['version'] ?? ''), 'v');
 
+$dateModifiedTs = !empty($seoOverride['doc_mtime'])
+    ? (int) $seoOverride['doc_mtime']
+    : max((int) @filemtime($_SERVER['SCRIPT_FILENAME'] ?? __FILE__), (int) @filemtime(__DIR__ . '/../data.json'));
+$breadcrumbItems = [
+    ['@type' => 'ListItem', 'position' => 1, 'name' => $homeName, 'item' => lang_url('/', $LANG)],
+];
+if (!empty($seoOverride['parent_crumb']['name']) && !empty($seoOverride['parent_crumb']['url'])) {
+    $breadcrumbItems[] = [
+        '@type' => 'ListItem',
+        'position' => 2,
+        'name' => (string) $seoOverride['parent_crumb']['name'],
+        'item' => (string) $seoOverride['parent_crumb']['url'],
+    ];
+    $breadcrumbItems[] = [
+        '@type' => 'ListItem',
+        'position' => 3,
+        'name' => $crumbName,
+        'item' => $canonical,
+    ];
+} elseif ($pageKey !== 'index') {
+    $breadcrumbItems[] = [
+        '@type' => 'ListItem',
+        'position' => 2,
+        'name' => $crumbName,
+        'item' => $canonical,
+    ];
+}
+
 $graph = [
     [
         '@type'       => 'WebSite',
@@ -272,16 +300,13 @@ $graph = [
         'about'              => ['@id' => SITE_URL . '/#software'],
         'author'             => ['@id' => SITE_URL . '/#author'],
         'primaryImageOfPage' => ['@type' => 'ImageObject', 'url' => $ogImage, 'width' => 1200, 'height' => 630],
-        'dateModified'       => date('Y-m-d', max((int)@filemtime($_SERVER['SCRIPT_FILENAME'] ?? __FILE__), (int)@filemtime(__DIR__ . '/../data.json'))),
+        'dateModified'       => date('Y-m-d', $dateModifiedTs > 0 ? $dateModifiedTs : time()),
         'breadcrumb'         => ['@id' => $canonical . '#breadcrumb'],
     ],
     [
         '@type'           => 'BreadcrumbList',
         '@id'             => $canonical . '#breadcrumb',
-        'itemListElement' => array_values(array_filter([
-            ['@type' => 'ListItem', 'position' => 1, 'name' => $homeName, 'item' => lang_url('/', $LANG)],
-            $pageKey !== 'index' ? ['@type' => 'ListItem', 'position' => 2, 'name' => $crumbName, 'item' => $canonical] : null,
-        ])),
+        'itemListElement' => $breadcrumbItems,
     ],
 ];
 

@@ -1,42 +1,52 @@
 #!/bin/sh
 # aipbx.bid/docs — keeps the documentation in step with the AiPBX repository.
 #
-# The site shows docs/*.md of github.com/mahirgul/AiPBX with the repository's
-# own renderer (web/src/services/DocsService.php), the same text the AiPBX portal
-# shows under Admin → Help. This pulls only those paths and the root documents (sparse checkout)
-# into ../aipbx-docs and writes sitemap-docs.xml. Run hourly by
-# /etc/cron.d/aipbx-docs; nothing on the site is edited by hand for the docs.
+# The site shows docs/*.md of github.com/mahirgul/AiPBX using the locally vendored
+# renderer (public_html/includes/DocsService.php) so untrusted remote code is never
+# executed during sync or web requests. This pulls ONLY documentation data files
+# (sparse checkout) into ../aipbx-docs and writes sitemap-docs.xml. Run hourly as
+# unprivileged user aipbx-docs via /etc/cron.d/aipbx-docs.
 set -eu
 SRC=/var/www/aipbx.bid/aipbx-docs
 WEB=/var/www/aipbx.bid/public_html
 REPO=https://github.com/mahirgul/AiPBX.git
 BRANCH=${BRANCH:-main}
+GIT_SAFE="-c core.hooksPath=/dev/null -c protocol.file.allow=never"
 
 if [ ! -d "$SRC/.git" ]; then
-    git clone -q --depth 1 --filter=blob:none --no-checkout -b "$BRANCH" "$REPO" "$SRC"
+    # shellcheck disable=SC2086
+    git $GIT_SAFE clone -q --depth 1 --filter=blob:none --no-checkout -b "$BRANCH" "$REPO" "$SRC"
 fi
-# Set on every run, so an existing copy gets paths added later. The root documents
-# (INSTALL.md, ARCHITECTURE.md, ...) are linked from docs/ and shown by DocsService too.
-git -C "$SRC" sparse-checkout set --no-cone /docs/ /web/src/services/DocsService.php \
+# Data-only sparse checkout: never pull executable PHP code from the remote repo.
+# shellcheck disable=SC2086
+git $GIT_SAFE -C "$SRC" sparse-checkout set --no-cone /docs/ \
     /INSTALL.md /ARCHITECTURE.md /CHANGELOG.md /CONTRIBUTING.md /SECURITY.md
-git -C "$SRC" fetch -q --depth 1 origin "$BRANCH"
-git -C "$SRC" reset -q --hard FETCH_HEAD
+# shellcheck disable=SC2086
+git $GIT_SAFE -C "$SRC" fetch -q --depth 1 origin "$BRANCH"
+# shellcheck disable=SC2086
+git $GIT_SAFE -C "$SRC" reset -q --hard FETCH_HEAD
 
 # Sitemap of the documents (robots.txt points to it).
-# Exclude internal developer/process docs (kept noindex in docs.php) and map
-# README to the canonical /docs index URL so sitemap, navbar and canonical match.
+# Exclude internal developer/process docs (kept noindex in docs.php), map README
+# to the canonical /docs index URL, and include public root docs.
 php -r '
     putenv("AIPBX_DOCS_DIR=" . $argv[1] . "/docs");
-    require $argv[1] . "/web/src/services/DocsService.php";
+    require $argv[2] . "/includes/DocsService.php";
     $exclude = [
         "RELEASE_CHECKLIST", "UI_STANDARD", "roadmap-archive", "code-simplification",
         "root-log-paths", "root-state-paths", "security-regression-tests",
         "translating", "CONTRIBUTING", "CHANGELOG",
     ];
-    $day = trim((string) shell_exec("git -C " . escapeshellarg($argv[1]) . " log -1 --format=%cs"));
+    $publicRoots = ["INSTALL", "ARCHITECTURE", "SECURITY"];
+    $day = trim((string) shell_exec("git -c core.hooksPath=/dev/null -C " . escapeshellarg($argv[1]) . " log -1 --format=%cs"));
     $x = "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n";
-    foreach (DocsService::list() as $d) {
-        $name = $d["name"];
+    $names = array_column(DocsService::list(), "name");
+    foreach ($publicRoots as $rootDoc) {
+        if (DocsService::resolveFile($rootDoc) !== null && !in_array($rootDoc, $names, true)) {
+            $names[] = $rootDoc;
+        }
+    }
+    foreach ($names as $name) {
         if (in_array($name, $exclude, true)) {
             continue;
         }
@@ -45,6 +55,6 @@ php -r '
             : "https://aipbx.bid/docs/" . htmlspecialchars($name, ENT_XML1, "UTF-8");
         $x .= "  <url><loc>$loc</loc><lastmod>$day</lastmod></url>\n";
     }
-    file_put_contents($argv[2] . ".tmp", $x . "</urlset>\n");
-    rename($argv[2] . ".tmp", $argv[2]);
-' "$SRC" "$WEB/sitemap-docs.xml"
+    file_put_contents($argv[3] . ".tmp", $x . "</urlset>\n");
+    rename($argv[3] . ".tmp", $argv[3]);
+' "$SRC" "$WEB" "$WEB/sitemap-docs.xml"
