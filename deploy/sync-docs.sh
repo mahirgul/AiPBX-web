@@ -55,6 +55,25 @@ php -r '
             : "https://aipbx.bid/docs/" . htmlspecialchars($name, ENT_XML1, "UTF-8");
         $x .= "  <url><loc>$loc</loc><lastmod>$day</lastmod></url>\n";
     }
-    file_put_contents($argv[3] . ".tmp", $x . "</urlset>\n");
-    rename($argv[3] . ".tmp", $argv[3]);
+    $outPath = $argv[3];
+    // If sitemap-docs.xml is a symlink into an aipbx-docs-owned state directory
+    // (e.g. ../aipbx-docs-state/sitemap-docs.xml), write atomically there so
+    // unprivileged aipbx-docs never needs write permission on public_html/.
+    $target = is_link($outPath) ? (realpath($outPath) ?: readlink($outPath)) : $outPath;
+    if (is_string($target) && !str_starts_with($target, "/")) {
+        $target = dirname($outPath) . "/" . $target;
+    }
+    $xml = $x . "</urlset>\n";
+    $tmp = $target . ".tmp." . getmypid();
+    if (@file_put_contents($tmp, $xml) !== false) {
+        @chmod($tmp, 0644);
+        if (!@rename($tmp, $target)) {
+            @unlink($tmp);
+            fwrite(STDERR, "Failed to replace sitemap: $target\n");
+            exit(1);
+        }
+    } elseif (@file_put_contents($target, $xml, LOCK_EX) === false) {
+        fwrite(STDERR, "Failed to write sitemap: $target\n");
+        exit(1);
+    }
 ' "$SRC" "$WEB" "$WEB/sitemap-docs.xml"
