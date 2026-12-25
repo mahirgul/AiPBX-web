@@ -3,7 +3,8 @@
  * aipbx.bid — FAQ Hub (/faq) and Individual Technology Articles (/faq/<slug>).
  */
 $techArticles = require __DIR__ . '/includes/tech-articles.php';
-$topic = trim((string) ($_GET['topic'] ?? ''));
+$rawTopic = $_GET['topic'] ?? '';
+$topic = is_string($rawTopic) ? trim($rawTopic) : '';
 
 if ($topic !== '' && !isset($techArticles[$topic])) {
     include __DIR__ . '/404.php';
@@ -21,12 +22,14 @@ if ($topic !== '') {
     $artKw    = getLocal($art, 'keywords');
     $PAGE_SLUG = '/faq/' . $topic;
 
+    $faqHubName = ['tr' => 'SSS & Teknolojiler', 'en' => 'FAQ & Tech', 'de' => 'FAQ & Technik', 'az' => 'Suallar & Texnologiya'][$LANG] ?? 'FAQ & Tech';
     $seoOverride = [
         'title'    => $artTitle . ' — AiPBX FAQ & Tech',
         'desc'     => mb_strimwidth($artDesc, 0, 160, '…'),
         'keywords' => $artKw,
         'slug'     => '/faq/' . $topic,
         'type'     => ['WebPage', 'TechArticle'],
+        'parent_crumb' => ['name' => $faqHubName, 'url' => lang_url('/faq', $LANG)],
     ];
     $head = [
         t_field($art, 'title', ''),
@@ -106,7 +109,7 @@ if ($topic !== '') {
                 <div class="sx-article-actions row">
                     <?php if (!empty($art['docsLink'])): ?>
                         <?php $isExt = str_starts_with($art['docsLink'], 'https://'); ?>
-                        <a href="<?= e($art['docsLink']) ?>"<?= $isExt ? ' target="_blank" rel="noopener"' : '' ?> class="sx-btn sx-btn-primary">
+                        <a href="<?= e($art['docsLink']) ?>"<?= $isExt ? ' target="_blank" rel="noopener noreferrer"' : '' ?> class="sx-btn sx-btn-primary">
                             <i class="fa-solid <?= $isExt ? 'fa-up-right-from-square' : 'fa-book' ?>"></i> <?= t_field($art, 'docsLabel', '') ?>
                         </a>
                     <?php endif; ?>

@@ -10,8 +10,8 @@
             <div class="sx-videos">
                 <?php foreach ($vids as $kind => $vid): ?>
                 <?php $vTitle = $kind === 'install'
-                    ? t('AiPBX adım adım kurulum videosu', 'AiPBX step-by-step installation video', 'AiPBX Schritt-für-Schritt-Installationsvideo', az: 'AiPBX addım-addım quraşdırma videosu')
-                    : t('AiPBX yönetim paneli menü turu videosu', 'AiPBX admin portal menu tour video', 'AiPBX Verwaltungsportal-Menütour-Video', az: 'AiPBX idarəetmə paneli menyu turu videosu'); ?>
+                    ? $L(['tr' => 'AiPBX adım adım kurulum videosu', 'en' => 'AiPBX step-by-step installation video', 'de' => 'AiPBX Schritt-für-Schritt-Installationsvideo', 'az' => 'AiPBX addım-addım quraşdırma videosu'])
+                    : $L(['tr' => 'AiPBX yönetim paneli menü turu videosu', 'en' => 'AiPBX admin portal menu tour video', 'de' => 'AiPBX Verwaltungsportal-Menütour-Video', 'az' => 'AiPBX idarəetmə paneli menyu turu videosu']); ?>
                 <figure class="sx-video-card">
                     <button type="button" class="sx-video" data-yt="<?= e($vid) ?>" data-lang="<?= e($LANG) ?>" aria-label="<?= e(['tr' => 'Videoyu oynat', 'en' => 'Play video', 'de' => 'Video abspielen', 'az' => 'Videonu oynat'][$LANG]) ?>">
                         <img src="https://i.ytimg.com/vi/<?= e($vid) ?>/hqdefault.jpg" alt="<?= e($vTitle) ?>" loading="lazy" decoding="async" width="480" height="360">
@@ -24,7 +24,7 @@
                 <?php endforeach; ?>
             </div>
             <p class="sx-video-note"><?= t('Video, oynat düğmesine basınca YouTube\'dan yüklenir.', 'The video loads from YouTube when you press play.', 'Das Video wird erst beim Abspielen von YouTube geladen.', az: 'Video oynat düyməsini basanda YouTube-dan yüklənir.') ?>
-                <a href="<?= YOUTUBE_CHANNEL ?>" target="_blank" rel="noopener"><i class="fa-brands fa-youtube"></i> <?= t('YouTube kanalımız', 'Our YouTube channel', 'Unser YouTube-Kanal', az: 'YouTube kanalımız') ?></a></p>
+                <a href="<?= YOUTUBE_CHANNEL ?>" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-youtube"></i> <?= t('YouTube kanalımız', 'Our YouTube channel', 'Unser YouTube-Kanal', az: 'YouTube kanalımız') ?></a></p>
         </div>
     </section>
     <?php endif; ?>

@@ -26,7 +26,7 @@
                         <li><?= t('Önerilen: 4 vCPU, 4 GB RAM, 40 GB SSD', 'Recommended: 4 vCPU, 4 GB RAM, 40 GB SSD', 'Empfohlen: 4 vCPU, 4 GB RAM, 40 GB SSD', az: 'Tövsiyə: 4 vCPU, 4 GB RAM, 40 GB SSD') ?></li>
                         <li><?= t('Dışarıdan erişim için bir alan adı (isteğe bağlı)', 'A domain name for access from outside (optional)', 'Ein Domainname für den Zugriff von außen (optional)', az: 'Xaricdən giriş üçün domen adı (isteğe bağlı)') ?></li>
                     </ul>
-                    <a href="https://github.com/mahirgul/AiPBX/blob/main/INSTALL.md" class="sx-btn sx-btn-ghost" target="_blank" rel="noopener"><i class="fa-solid fa-book"></i> <?= t('Kurulum kılavuzu', 'Installation guide', 'Installationsanleitung', az: 'Quraşdırma bələdçisi') ?></a>
+                    <a href="https://github.com/mahirgul/AiPBX/blob/main/INSTALL.md" class="sx-btn sx-btn-ghost" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-book"></i> <?= t('Kurulum kılavuzu', 'Installation guide', 'Installationsanleitung', az: 'Quraşdırma bələdçisi') ?></a>
                     <a href="/docs" class="sx-btn sx-btn-ghost"><i class="fa-solid fa-life-ring"></i> <?= t('Dokümantasyon', 'Documentation', 'Dokumentation', az: 'Sənədlər') ?></a>
                     <a href="/security" class="sx-btn sx-btn-ghost"><i class="fa-solid fa-shield-halved"></i> <?= t('Güvenlik rehberi', 'Security guide', 'Sicherheitsleitfaden', az: 'Təhlükəsizlik bələdçisi') ?></a>
                     <div class="sx-install-hosting">
@@ -40,7 +40,7 @@
                                   'AiPBX auf UpCloud mit schnellem MaxIOPS betreiben. <strong>$250 Startguthaben</strong> sichern (Code: <code>affiliate-aipbx250</code>).',
                                   az: 'AiPBX-i UpCloud-da yüksək sürətli MaxIOPS yaddaşla qurun. <strong>$250 pulsuz kredit</strong> qazanın (Kod: <code>affiliate-aipbx250</code>).') ?>
                         </p>
-                        <a href="https://signup.upcloud.com/?promo=affiliate-aipbx250&amp;utm_source=aipbx&amp;utm_medium=affiliate&amp;utm_campaign=affiliate-aipbx250" target="_blank" rel="noopener sponsored" class="sx-install-hosting-link">
+                        <a href="https://signup.upcloud.com/?promo=affiliate-aipbx250&amp;utm_source=aipbx&amp;utm_medium=affiliate&amp;utm_campaign=affiliate-aipbx250" target="_blank" rel="noopener noreferrer sponsored" class="sx-install-hosting-link">
                             <i class="fa-solid fa-bolt"></i> <?= t('UpCloud\'da $250 Kredi ile Başla', 'Deploy on UpCloud ($250 Credit)', 'Auf UpCloud starten ($250)', az: 'UpCloud-da $250 Kreditlə Başla') ?>
                         </a>
                     </div>
