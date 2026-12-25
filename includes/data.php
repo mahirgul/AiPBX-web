@@ -270,12 +270,13 @@ function t_field(array $item, string $fieldPrefix, string $tag = 'span', string 
 function getLocal(array $item, string $fieldPrefix, ?string $lang = null): string {
     global $LANG;
     $l = $lang ?: $LANG;
-    $suffix = strtoupper($l); // TR, EN, DE
+    $suffix = strtoupper($l); // TR, EN, DE, AZ
     if (isset($item[$fieldPrefix . $suffix])) {
         return (string)$item[$fieldPrefix . $suffix];
     }
-    if (isset($item[$fieldPrefix . 'TR'])) return (string)$item[$fieldPrefix . 'TR'];
+    if ($l === 'az' && isset($item[$fieldPrefix . 'TR'])) return (string)$item[$fieldPrefix . 'TR'];
     if (isset($item[$fieldPrefix . 'EN'])) return (string)$item[$fieldPrefix . 'EN'];
+    if (isset($item[$fieldPrefix . 'TR'])) return (string)$item[$fieldPrefix . 'TR'];
     return (string)($item[$fieldPrefix] ?? '');
 }
 
@@ -300,9 +301,14 @@ const FIREFOX_ADDON_URL = 'https://addons.mozilla.org/en-US/firefox/addon/aipbx-
 function latest_release(string $repo = GITHUB_REPO): array {
     static $rels = [];
     if (isset($rels[$repo])) return $rels[$repo];
-    $cache = sys_get_temp_dir() . '/aipbx_latest_release_' . md5($repo) . '.json';
-    if (is_file($cache) && time() - filemtime($cache) < 3600) {
-        return $rels[$repo] = json_decode((string)file_get_contents($cache), true) ?: [];
+    $uid = function_exists('posix_geteuid') ? (string) posix_geteuid() : md5(__DIR__);
+    $cacheDir = rtrim(sys_get_temp_dir(), '/\\') . '/aipbx_web_cache_' . $uid;
+    if (!is_dir($cacheDir)) {
+        @mkdir($cacheDir, 0700, true);
+    }
+    $cache = $cacheDir . '/latest_release_' . hash('sha256', $repo) . '.json';
+    if (is_file($cache) && !is_link($cache) && time() - (int) @filemtime($cache) < 3600) {
+        return $rels[$repo] = json_decode((string) @file_get_contents($cache), true) ?: [];
     }
     $ctx = stream_context_create(['http' => [
         'timeout' => 3,
@@ -312,11 +318,26 @@ function latest_release(string $repo = GITHUB_REPO): array {
     $data = $json ? json_decode($json, true) : null;
     if (!is_array($data) || empty($data['tag_name'])) {
         // Keep serving the last good answer; retry in an hour.
-        if (is_file($cache)) { touch($cache); return $rels[$repo] = json_decode((string)file_get_contents($cache), true) ?: []; }
+        if (is_file($cache) && !is_link($cache)) {
+            @touch($cache);
+            return $rels[$repo] = json_decode((string) @file_get_contents($cache), true) ?: [];
+        }
         return $rels[$repo] = [];
     }
     $rels[$repo] = ['tag' => $data['tag_name'], 'assets' => array_column($data['assets'] ?? [], 'size', 'name')];
-    @file_put_contents($cache, json_encode($rels[$repo]));
+    if (is_dir($cacheDir) && !is_link($cacheDir)) {
+        $tmp = @tempnam($cacheDir, 'rel_');
+        if (is_string($tmp)) {
+            @chmod($tmp, 0600);
+            if (@file_put_contents($tmp, json_encode($rels[$repo])) !== false) {
+                if (!@rename($tmp, $cache)) {
+                    @unlink($tmp);
+                }
+            } else {
+                @unlink($tmp);
+            }
+        }
+    }
     return $rels[$repo];
 }
 
