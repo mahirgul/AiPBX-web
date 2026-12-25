@@ -1,4 +1,4 @@
-# AiPBX (v1.85.0) — Open-Source AI-Powered Enterprise IP PBX
+# AiPBX (v1.86.0) — Open-Source AI-Powered Enterprise IP PBX
 > Free, MIT-licensed enterprise IP telephony platform built on Asterisk 22 LTS, PJSIP, WebRTC, Nginx Port 443 ALPN multiplexing, Go WebSocket chat, 24 interface languages (100% translated, 8,218 strings), 13 official plugins, an Ed25519-signed community catalog, and an automated GitHub Wiki (https://github.com/mahirgul/AiPBX/wiki).
 
 ## Core Platform
@@ -8,7 +8,7 @@
 - **One-Command Installer & Rollback Upgrades**: Ubuntu Server 26.04 LTS+ (`x86_64` & `ARM64`); optional hardened `install.sh --secure` mode (keeps SIP 5060/5061 closed and hides credentials from stdout), dedicated least-privilege `aipbx_chat` MariaDB user, DNS-pinned outbound HTTP (`CURLOPT_RESOLVE`), coturn peer restrictions/quotas with DDNS NAT sync, automated database backups (`aipbx-backup`), `aipbx-update` with automatic rollback, `aipbx-selftest`, Browser/PWA Web Push (VAPID), and MariaDB Vector persistent Caller AI Memory.
 - **Privacy & Telecom Compliance**: 100% opt-in compliance presets for GDPR, KVKK (Turkey Law 6698), US CCPA/FCC, HIPAA, PCI-DSS v4.0, and LGPD; pre-call DTMF consent/opt-out, periodic recording beep, live Luhn PII redaction, nightly retention purge, SAR & PII/PCI-masked AI call stats JSON export, Right to Erasure, and Cloud AI Lock.
 
-## AI & Voice Automation (`v1.85.0`)
+## AI & Voice Automation (`v1.86.0`)
 - **Built-in AI Voice Agents (`/ai-agent`)**: Realtime (OpenAI Realtime, Gemini Live, xAI, Qwen, OpenAI-compatible) and Cascade (`STT -> LLM -> TTS`, including European Portuguese `pt-PT`) agents bridged over Asterisk ARI or AudioSocket, Guided Setup Wizard (`/ai-wizard`), per-agent call recording with CDR playback, Knowledge Base RAG (`ai-knowledge`), saved external SQL/HTTP tools, DTMF collection/sending, and autonomous outbound IVR navigation (`dial_and_navigate`).
 - **Local TTS & Detectors (`ailocal` / `aipbx-ai`)**: On-premise CPU/GPU ONNX voices — **EMA Lightning** (Turkish), **Piper**, and **Kokoro** — plus optional **Silero VAD** and **Smart Turn** end-of-turn detectors (`https://aipbx.bid/docs/local-ai`).
 - **Cloud AI (`aicloud`)**: Multi-account provider management with `SecretBox` encryption and monthly quota tracking for OpenAI, Google Gemini, Groq, Deepgram, ElevenLabs, Microsoft Azure AI Speech, Amazon Polly, OpenRouter, NVIDIA NIM, Qwen, and any OpenAI-compatible endpoint including self-hosted Ollama (`https://aipbx.bid/docs/cloud-ai`).
@@ -31,7 +31,7 @@
 ## Mobile Apps, Browser Extension & Hardware Provisioning
 - **AiPBX Browser (Chrome / Edge / Firefox)**: Desktop browser extension (`v0.7.2`) for click-to-call highlighted `tel:` call badges, opt-in DeepL-style floating selection call pill (Shadow DOM), right-click dialing, WebRTC call controls, extension directory, DND/queue management, and call/voicemail notifications (`https://chromewebstore.google.com/detail/aipbx-browser/afnmnaclijhijadbdiinmnmekmmnfjkc`, `https://addons.mozilla.org/en-US/firefox/addon/aipbx-browser/`, `https://github.com/mahirgul/AiPBX-browser`, privacy policy: `https://aipbx.bid/browser-privacy/`).
 - **Android App (Kotlin)**: WebRTC + Push wake-up (FCM), video calls, Go WebSocket chat, directory — Google Play (https://play.google.com/store/apps/details?id=com.mhrgl.AiPBX) and GitHub Releases APK (https://github.com/mahirgul/AiPBX-Android).
-- **iOS App (SwiftUI / CallKit)**: WebRTC + CallKit, chat, directory, DND/forwarding — GitHub Releases (`AiPBX-unsigned.ipa`, `AiPBX-Simulator.zip`, v1.50.39+) at https://github.com/mahirgul/AiPBX-ios.
+- **iOS App (SwiftUI / CallKit)**: WebRTC + CallKit, chat, directory, DND/forwarding — GitHub Releases (`AiPBX-unsigned.ipa`, `AiPBX-Simulator.zip`, v1.50.40+) at https://github.com/mahirgul/AiPBX-ios.
 - **Desk Phones & Network Services**: Zero-touch HTTPS/TFTP/FTP/DHCP/NTP provisioning for Yealink (including OpenVPN `.tar` builder), Grandstream, Fanvil, Snom, Poly, and Cisco (`https://aipbx.bid/docs/phones`).
 
 ## Key Pages
