@@ -32,6 +32,6 @@
 <!-- Stylesheets: site.css is the navbar, footer and home page; the old style.css
      is only needed by the pages that still use its layout (docs, android). -->
 <?php if (($page ?? '') !== 'index'): ?>
-<link rel="stylesheet" href="/css/style.css?v=1.0.0">
+<link rel="stylesheet" href="<?= asset('/css/style.css') ?>">
 <?php endif; ?>
 <link rel="stylesheet" href="<?= asset('/css/site.css') ?>">
