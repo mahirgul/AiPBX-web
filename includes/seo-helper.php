@@ -85,10 +85,10 @@ $pageSeoMap = array (
     'slug' => '/videos',
   ),
   'mobile' => array (
-    'tr' => array ('title' => 'AiPBX Mobil, Tarayıcı Eklentisi & Bağlayıcılar: Android, iOS, Browser, Odoo', 'desc' => 'Android ve iOS SIP/WebRTC uygulamaları (CallKit, QR eşleştirme), Chrome/Edge/Firefox için AiPBX Browser eklentisi ile Odoo 17/18/19 ve ERPNext / Frappe bağlayıcıları.', 'keywords' => 'AiPBX mobil, AiPBX Browser, Chrome Firefox Edge eklenti, SIP softphone, Android softphone, iOS softphone, CallKit, IPA, QR eşleştirme, Odoo, ERPNext, Frappe, WebRTC'),
-    'en' => array ('title' => 'AiPBX Mobile, Browser Extension & Connectors: Android, iOS, Odoo, ERPNext', 'desc' => 'Native Android and iOS SIP/WebRTC softphones (CallKit, QR pairing), AiPBX Browser extension for Chrome/Edge/Firefox, plus official Odoo 17/18/19 and ERPNext / Frappe connectors.', 'keywords' => 'AiPBX mobile, AiPBX Browser, Chrome Edge Firefox extension, SIP softphone, Android softphone, iOS softphone, CallKit, IPA, QR pairing, Odoo connector, ERPNext Frappe connector, WebRTC'),
-    'de' => array ('title' => 'AiPBX Mobil, Browser-Erweiterung & Connectoren: Android, iOS, Odoo', 'desc' => 'Native Android- und iOS-SIP/WebRTC-Apps (CallKit, QR-Pairing), AiPBX Browser für Chrome/Edge/Firefox sowie Connectoren für Odoo 17/18/19 und ERPNext / Frappe.', 'keywords' => 'AiPBX mobil, AiPBX Browser, Chrome Edge Firefox Erweiterung, SIP Softphone, Android Softphone, iOS Softphone, CallKit, IPA, QR-Pairing, Odoo Connector, ERPNext Frappe Connector, WebRTC'),
-    'az' => array ('title' => 'AiPBX Mobil, Brauzer Əlavəsi & Qoşucular: Android, iOS, Odoo, ERPNext', 'desc' => 'Yerli Android və iOS SIP/WebRTC tətbiqləri (CallKit, QR qoşulma), Chrome/Edge/Firefox üçün AiPBX Browser əlavəsi ilə Odoo 17/18/19 və ERPNext / Frappe qoşucuları.', 'keywords' => 'AiPBX mobil, AiPBX Browser, Chrome Edge Firefox əlavə, SIP softphone, Android softphone, iOS softphone, CallKit, IPA, QR qoşulma, Odoo, ERPNext, Frappe, WebRTC'),
+    'tr' => array ('title' => 'AiPBX Mobil, Tarayıcı Eklentisi & Bağlayıcılar: Android, iOS, Browser, Odoo', 'desc' => 'Google Play ve App Store\'da Android/iOS SIP/WebRTC uygulamaları (CallKit, QR), Chrome/Edge/Firefox eklentisi, Odoo 17/18/19 ve ERPNext / Frappe bağlayıcıları.', 'keywords' => 'AiPBX mobil, AiPBX Browser, Chrome Firefox Edge eklenti, SIP softphone, Android softphone, iOS softphone, App Store, Google Play, CallKit, PushKit, QR eşleştirme, Odoo, ERPNext, Frappe, WebRTC'),
+    'en' => array ('title' => 'AiPBX Mobile, Browser Extension & Connectors: Android, iOS, Odoo, ERPNext', 'desc' => 'Android (Google Play) and iOS (App Store) SIP/WebRTC softphones (CallKit, QR pairing), AiPBX Browser extension, plus Odoo 17/18/19 and ERPNext connectors.', 'keywords' => 'AiPBX mobile, AiPBX Browser, Chrome Edge Firefox extension, SIP softphone, Android softphone, iOS softphone, App Store, Google Play, CallKit, PushKit, QR pairing, Odoo connector, ERPNext Frappe connector, WebRTC'),
+    'de' => array ('title' => 'AiPBX Mobil, Browser-Erweiterung & Connectoren: Android, iOS, Odoo', 'desc' => 'Android- (Google Play) und iOS-SIP/WebRTC-Apps (App Store, CallKit, QR), AiPBX Browser für Chrome/Edge/Firefox sowie Odoo-17/18/19- & ERPNext-Connectoren.', 'keywords' => 'AiPBX mobil, AiPBX Browser, Chrome Edge Firefox Erweiterung, SIP Softphone, Android Softphone, iOS Softphone, App Store, Google Play, CallKit, PushKit, QR-Pairing, Odoo Connector, ERPNext Frappe Connector, WebRTC'),
+    'az' => array ('title' => 'AiPBX Mobil, Brauzer Əlavəsi & Qoşucular: Android, iOS, Odoo, ERPNext', 'desc' => 'Google Play və App Store-da Android/iOS SIP/WebRTC tətbiqləri (CallKit, QR), Chrome/Edge/Firefox əlavəsi, Odoo 17/18/19 və ERPNext / Frappe qoşucuları.', 'keywords' => 'AiPBX mobil, AiPBX Browser, Chrome Edge Firefox əlavə, SIP softphone, Android softphone, iOS softphone, App Store, Google Play, CallKit, PushKit, QR qoşulma, Odoo, ERPNext, Frappe, WebRTC'),
     'slug' => '/mobile',
   ),
   'why-php' => array (
@@ -285,6 +285,7 @@ $graph = [
             'https://github.com/mahirgul/AiPBX-Frappe',
             'https://github.com/mahirgul/AiPBX-plugins',
             PLAY_STORE_URL,
+            APP_STORE_URL,
             YOUTUBE_CHANNEL,
         ],
     ],
@@ -309,6 +310,42 @@ $graph = [
         'itemListElement' => $breadcrumbItems,
     ],
 ];
+
+// MobileApplication rich results on /mobile for both live stores.
+if ($pageKey === 'mobile') {
+    $androidVer = ltrim((string) ($company['androidVersion'] ?? '1.86.3'), 'v');
+    $iosVer     = ltrim((string) ($company['iosVersion'] ?? '1.86.3'), 'v');
+    $graph[] = [
+        '@type'               => 'MobileApplication',
+        '@id'                 => SITE_URL . '/mobile#android-app',
+        'name'                => 'AiPBX for Android',
+        'applicationCategory' => 'CommunicationApplication',
+        'operatingSystem'     => 'Android',
+        'softwareVersion'     => $androidVer,
+        'url'                 => PLAY_STORE_URL,
+        'downloadUrl'         => PLAY_STORE_URL,
+        'installUrl'          => PLAY_STORE_URL,
+        'codeRepository'      => 'https://github.com/' . GITHUB_ANDROID_REPO,
+        'isAccessibleForFree' => true,
+        'offers'              => ['@type' => 'Offer', 'price' => '0', 'priceCurrency' => 'USD'],
+        'author'              => ['@id' => SITE_URL . '/#author'],
+    ];
+    $graph[] = [
+        '@type'               => 'MobileApplication',
+        '@id'                 => SITE_URL . '/mobile#ios-app',
+        'name'                => 'AiPBX for iOS',
+        'applicationCategory' => 'CommunicationApplication',
+        'operatingSystem'     => 'iOS 16.0+',
+        'softwareVersion'     => $iosVer,
+        'url'                 => APP_STORE_URL,
+        'downloadUrl'         => APP_STORE_URL,
+        'installUrl'          => APP_STORE_URL,
+        'codeRepository'      => 'https://github.com/' . GITHUB_IOS_REPO,
+        'isAccessibleForFree' => true,
+        'offers'              => ['@type' => 'Offer', 'price' => '0', 'priceCurrency' => 'USD'],
+        'author'              => ['@id' => SITE_URL . '/#author'],
+    ];
+}
 
 // FAQ rich result data (the same Q&A is visible in the FAQ section of /features and /faq)
 if ((($pageKey === 'features') || ($pageKey === 'faq' && empty($seoOverride))) && !empty($faq)) {

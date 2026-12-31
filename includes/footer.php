@@ -23,6 +23,7 @@ $rel = latest_release();
             <a href="<?= e(lang_url('/brand', $LANG, false)) ?>"><?= t('AiPBX Logoları', 'AiPBX Logos', 'AiPBX-Logos', az: 'AiPBX loqoları') ?></a>
             <a href="https://github.com/mahirgul/AiPBX/releases" target="_blank" rel="noopener noreferrer"><?= t('Sürüm notları', 'Release notes', 'Versionshinweise', az: 'Buraxılış qeydləri') ?></a>
             <a href="<?= PLAY_STORE_URL ?>" target="_blank" rel="noopener noreferrer"><i class="sx-footer-icon fa-brands fa-google-play"></i>Google Play</a>
+            <a href="<?= APP_STORE_URL ?>" target="_blank" rel="noopener noreferrer"><i class="sx-footer-icon fa-brands fa-app-store-ios"></i>App Store</a>
             <a href="https://github.com/mahirgul/AiPBX/issues" target="_blank" rel="noopener noreferrer"><?= t('Hata bildir', 'Report an issue', 'Fehler melden', az: 'Xəta bildir') ?></a>
             <a href="https://github.com/sponsors/mahirgul" target="_blank" rel="noopener noreferrer" class="sx-footer-sponsor"><i class="fa-solid fa-heart"></i> <?= t('Sponsor Ol', 'Sponsor', 'Sponsorn', az: 'Sponsor ol') ?></a>
             <a href="https://signup.upcloud.com/?promo=affiliate-aipbx250&amp;utm_source=aipbx&amp;utm_medium=affiliate&amp;utm_campaign=affiliate-aipbx250" target="_blank" rel="noopener noreferrer sponsored" class="sx-footer-hosting"><i class="sx-footer-icon fa-solid fa-cloud"></i>UpCloud ($250 <?= t('Kredi', 'Credit', 'Guthaben', az: 'Kredit') ?>)</a>

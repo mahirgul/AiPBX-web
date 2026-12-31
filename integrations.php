@@ -339,14 +339,15 @@ $categories = [
                 'iconColor' => '#0284c7',
                 'title' => t('Android, iOS, IP Telefonlar & UpCloud ($250 Kredi)', 'Android, iOS, IP Phones & UpCloud ($250 Credit)', 'Android, iOS, IP-Telefone & UpCloud (250 $ Guthaben)', az: 'Android, iOS, IP Telefonlar & UpCloud ($250 Kredit)'),
                 'desc' => t(
-                    'Google Play Android, iOS SwiftUI/CallKit (IPA & Simulator), WebRTC ve Yealink (OpenVPN .tar dahil) / Fanvil / Grandstream / Cisco otomatik provizyon. Ubuntu Server ve Ubuntu tabanlı Incus/LXD üzerinde tek komutla kurulum; UpCloud\'da $250 kredi.',
-                    'Google Play Android, iOS SwiftUI/CallKit (IPA & Simulator builds), WebRTC, and Yealink (incl. OpenVPN .tar) / Fanvil / Grandstream / Cisco auto-provisioning. One-command install on Ubuntu Server and Ubuntu-based Incus/LXD, plus $250 free UpCloud credit.',
-                    'Google Play Android, iOS SwiftUI/CallKit (IPA & Simulator), WebRTC und Yealink (inkl. OpenVPN-.tar) / Fanvil / Grandstream / Cisco Auto-Provisioning. Ein-Befehl-Installation sowie 250 $ UpCloud-Startguthaben.',
-                    az: 'Google Play Android, iOS SwiftUI/CallKit (IPA & Simulator), WebRTC və Yealink/Fanvil/Grandstream/Cisco avtomatik sazlama. Ubuntu Server quraşdırması və UpCloud $250 kredit.'
+                    'Google Play Android, Apple App Store iOS (SwiftUI/CallKit), WebRTC ve Yealink (OpenVPN .tar dahil) / Fanvil / Grandstream / Cisco otomatik provizyon. Ubuntu Server ve Ubuntu tabanlı Incus/LXD üzerinde tek komutla kurulum; UpCloud\'da $250 kredi.',
+                    'Google Play Android, Apple App Store iOS (SwiftUI/CallKit), WebRTC, and Yealink (incl. OpenVPN .tar) / Fanvil / Grandstream / Cisco auto-provisioning. One-command install on Ubuntu Server and Ubuntu-based Incus/LXD, plus $250 free UpCloud credit.',
+                    'Google Play Android, Apple App Store iOS (SwiftUI/CallKit), WebRTC und Yealink (inkl. OpenVPN-.tar) / Fanvil / Grandstream / Cisco Auto-Provisioning. Ein-Befehl-Installation sowie 250 $ UpCloud-Startguthaben.',
+                    az: 'Google Play Android, Apple App Store iOS (SwiftUI/CallKit), WebRTC və Yealink/Fanvil/Grandstream/Cisco avtomatik sazlama. Ubuntu Server quraşdırması və UpCloud $250 kredit.'
                 ),
                 'links' => [
                     ['/mobile', 'fa-solid fa-mobile-retro', t('Mobil Uygulamalar', 'Mobile Apps', 'Mobile Apps', az: 'Mobil Tətbiqlər'), false, false],
-                    ['https://github.com/' . GITHUB_IOS_REPO . '/releases/latest', 'fa-brands fa-apple', t('iOS (IPA)', 'iOS (IPA)', 'iOS (IPA)', az: 'iOS (IPA)'), false, true],
+                    [APP_STORE_URL, 'fa-brands fa-app-store-ios', 'App Store', false, true],
+                    [PLAY_STORE_URL, 'fa-brands fa-google-play', 'Google Play', false, true],
                     ['/docs/phones', 'fa-solid fa-phone', t('IP Telefonlar', 'Desk Phones', 'Tischtelefone', az: 'IP Telefonlar'), false, false],
                     ['https://signup.upcloud.com/?promo=affiliate-aipbx250&amp;utm_source=aipbx&amp;utm_medium=affiliate&amp;utm_campaign=affiliate-aipbx250', 'fa-solid fa-cloud', 'UpCloud ($250)', false, true, true],
                 ],

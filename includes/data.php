@@ -29,6 +29,7 @@ const DEFAULT_LANG = 'en';
 const YOUTUBE_CHANNEL = 'https://www.youtube.com/@aipbx';
 const REDDIT_COMMUNITY_URL = 'https://www.reddit.com/r/AiPBX/';
 const PLAY_STORE_URL = 'https://play.google.com/store/apps/details?id=com.mhrgl.AiPBX';
+const APP_STORE_URL = 'https://apps.apple.com/app/aipbx/id6852439546';
 // Odoo App Store (the page has a version switch: 17.0, 18.0, 19.0).
 const ODOO_CONNECTOR_URL = 'https://apps.odoo.com/apps/modules/19.0/aipbx_connector';
 const ODOO_CONNECTOR_CRM_URL = 'https://apps.odoo.com/apps/modules/19.0/aipbx_connector_crm';
@@ -357,6 +358,6 @@ function download_size(string $file, string $repo = GITHUB_ANDROID_REPO): string
 function android_build_label(): string {
     global $company;
     $rel = latest_release(GITHUB_ANDROID_REPO);
-    return $rel['tag'] ?? ('v' . ($company['version'] ?? ''));
+    return $rel['tag'] ?? ('v' . ($company['androidVersion'] ?? $company['version'] ?? ''));
 }
 
