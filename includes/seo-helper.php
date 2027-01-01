@@ -313,8 +313,8 @@ $graph = [
 
 // MobileApplication rich results on /mobile for both live stores.
 if ($pageKey === 'mobile') {
-    $androidVer = ltrim((string) ($company['androidVersion'] ?? '1.86.3'), 'v');
-    $iosVer     = ltrim((string) ($company['iosVersion'] ?? '1.86.3'), 'v');
+    $androidVer = ltrim((string) ($company['androidVersion'] ?? '1.87.0'), 'v');
+    $iosVer     = ltrim((string) ($company['iosVersion'] ?? '1.87.0'), 'v');
     $graph[] = [
         '@type'               => 'MobileApplication',
         '@id'                 => SITE_URL . '/mobile#android-app',
