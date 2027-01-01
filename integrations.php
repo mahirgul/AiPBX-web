@@ -185,23 +185,23 @@ $categories = [
     [
         'id' => 'ai-voice',
         'heading' => t('Yapay Zekâ & Ses Otomasyonu Modülleri', 'AI & Voice Automation Plugins', 'KI- & Sprachautomatisierungs-Module', az: 'Süni İntellekt & Səs Avtomatlaşdırma Modulları'),
-        'lead' => t('Sunucuda çalışan yerel TTS ve Silero VAD/Smart Turn modelleri ile Realtime ve Cascade bulut AI sağlayıcıları.', 'On-premise Local TTS (EMA, Piper, Kokoro) with Silero VAD/Smart Turn, plus Realtime and Cascade cloud AI providers.', 'Lokale Sprachausgabe (EMA, Piper, Kokoro) mit Silero VAD/Smart Turn sowie Realtime- und Cascade-Cloud-KI.', az: 'Serverdə işləyən yerli TTS və Silero VAD/Smart Turn modelləri ilə Realtime və Cascade bulud AI təminatçıları.'),
+        'lead' => t('Sunucuda çalışan yerel AI (TTS + TinyASR STT + Silero VAD/Smart Turn) ile Realtime ve Cascade bulut AI sağlayıcıları.', 'On-premise Local AI (EMA, TinyVoca, Piper, Kokoro TTS; TinyASR 75-language STT; Silero VAD/Smart Turn), plus Realtime and Cascade cloud AI providers.', 'Lokale KI (EMA, TinyVoca, Piper, Kokoro TTS; TinyASR-STT für 75 Sprachen; Silero VAD/Smart Turn) sowie Realtime- und Cascade-Cloud-KI.', az: 'Serverdə işləyən yerli AI (TTS + TinyASR STT + Silero VAD/Smart Turn) ilə Realtime və Cascade bulud AI təminatçıları.'),
         'items' => [
             [
                 'wide' => false,
-                'badge' => 'LOCAL TTS & CLOUD AI · MOH',
+                'badge' => 'LOCAL AI & CLOUD AI · MOH',
                 'badgeBg' => '#059669',
                 'icon' => 'fa-solid fa-brain',
                 'iconColor' => '#059669',
-                'title' => t('Yerel TTS (ailocal), Bulut AI (aicloud) & ElevenLabs Bekleme Müziği', 'Local TTS (ailocal), Cloud AI (aicloud) & ElevenLabs Hold Music', 'Lokale TTS (ailocal), Cloud-KI (aicloud) & ElevenLabs Wartemusik', az: 'Yerli TTS (ailocal), Bulud AI (aicloud) & ElevenLabs Gözləmə Musiqisi'),
+                'title' => t('Yerel AI (ailocal), Bulut AI (aicloud) & ElevenLabs Bekleme Müziği', 'Local AI (ailocal), Cloud AI (aicloud) & ElevenLabs Hold Music', 'Lokale KI (ailocal), Cloud-KI (aicloud) & ElevenLabs Wartemusik', az: 'Yerli AI (ailocal), Bulud AI (aicloud) & ElevenLabs Gözləmə Musiqisi'),
                 'desc' => t(
-                    'ARI / AudioSocket üzerinden Realtime (OpenAI, Gemini Live, xAI) veya Cascade sesli ajanlar; sunucuda EMA/Piper/Kokoro + Silero VAD; ai-tts stüdyosunda 8 anons şablonu, ElevenLabs bekleme müziği (MOH) üretimi ve Bilgi Bankası RAG (ai-knowledge).',
-                    'Realtime (OpenAI, Gemini Live, xAI) and Cascade voice agents over ARI / AudioSocket; on-premise EMA, Piper, Kokoro & Silero VAD; ai-tts studio with 8 prompt templates and ElevenLabs Hold Music (MOH) generator; plus Knowledge Base RAG (ai-knowledge).',
-                    'Realtime- (OpenAI, Gemini Live, xAI) und Cascade-Sprachagenten über ARI/AudioSocket; lokales EMA/Piper/Kokoro + Silero VAD; ai-tts mit 8 Ansagevorlagen und ElevenLabs-Wartemusik (MOH) sowie RAG-Wissensdatenbank.',
-                    az: 'ARI / AudioSocket üzərindən Realtime və Cascade səsli agentlər; serverdə EMA/Piper/Kokoro + Silero VAD; ai-tts studiyasında 8 şablon və ElevenLabs gözləmə musiqisi (MOH).'
+                    'ARI / AudioSocket üzerinden Realtime (OpenAI, Gemini Live, xAI, Qwen) veya Cascade sesli ajanlar; sunucuda EMA/TinyVoca/Piper/Kokoro TTS, izole 75 dilli TinyASR yerel konuşma tanıma ve Silero VAD; ai-tts stüdyosunda 8 anons şablonu, ElevenLabs bekleme müziği (MOH) ve Bilgi Bankası RAG (ai-knowledge).',
+                    'Realtime (OpenAI, Gemini Live, xAI, Qwen) and Cascade voice agents over ARI / AudioSocket; on-premise EMA, TinyVoca, Piper & Kokoro TTS, isolated 75-language TinyASR local STT & Silero VAD; ai-tts studio with 8 prompt templates and ElevenLabs Hold Music (MOH) generator; plus Knowledge Base RAG (ai-knowledge).',
+                    'Realtime- (OpenAI, Gemini Live, xAI, Qwen) und Cascade-Sprachagenten über ARI/AudioSocket; lokales EMA/TinyVoca/Piper/Kokoro TTS, isoliertes 75-Sprachen-TinyASR-STT & Silero VAD; ai-tts mit 8 Ansagevorlagen und ElevenLabs-Wartemusik (MOH) sowie RAG-Wissensdatenbank.',
+                    az: 'ARI / AudioSocket üzərindən Realtime və Cascade səsli agentlər; serverdə EMA/TinyVoca/Piper/Kokoro TTS, izolyasiya olunmuş 75 dilli TinyASR yerli nitq tanıma və Silero VAD; ai-tts studiyasında 8 şablon və ElevenLabs gözləmə musiqisi (MOH).'
                 ),
                 'links' => [
-                    ['/docs/local-ai', 'fa-solid fa-microchip', t('Yerel TTS', 'Local TTS', 'Lokale TTS', az: 'Yerli TTS'), false, false],
+                    ['/docs/local-ai', 'fa-solid fa-microchip', t('Yerel AI', 'Local AI', 'Lokale KI', az: 'Yerli AI'), false, false],
                     ['/docs/cloud-ai', 'fa-solid fa-cloud', t('Bulut AI', 'Cloud AI', 'Cloud-KI', az: 'Bulud AI'), false, false],
                     ['/docs/cloud-tts', 'fa-solid fa-music', t('TTS & MOH Stüdyo', 'TTS & MOH Studio', 'TTS- & MOH-Studio', az: 'TTS & MOH Studiya'), false, false],
                 ],
@@ -321,10 +321,10 @@ $categories = [
                 'iconColor' => '#6d28d9',
                 'title' => t('Eklenti Kataloğu, VoIP Billing (ClientFence) & Özel .zip SDK', 'Signed Plugin Catalog, VoIP Billing (ClientFence) & .zip SDK', 'Signierter Plugin-Katalog, VoIP Billing & .zip-SDK', az: 'İmzalı Plagin Kataloqu, VoIP Billing & .zip SDK'),
                 'desc' => t(
-                    '13 resmi eklentiye ek olarak imzalı topluluk kataloğu (tek tıkla toplu güncelleme destekli) ve konteynersiz systemd + Unix soket izolasyonu: WhatsApp Business, Telegram, Facebook Messenger, Outlook 365 Sync, VoIP Billing (ClientFence / FOSSBilling), HubSpot, Zendesk, Auto-Dialer & AMD, CNAM & SMS/MMS, LDAP Sync ve Operatör Şablonları; ya da kendi .zip eklentinizi yükleyin.',
-                    'Signed community catalog (with one-click batch updates) alongside 13 official plugins with containerless systemd & Unix-socket isolation: WhatsApp, Telegram, Messenger, Outlook 365 Sync, VoIP Billing (ClientFence / FOSSBilling), HubSpot, Zendesk, Auto-Dialer & AMD, CNAM & SMS/MMS, LDAP Sync, and Provider Templates; or upload your own .zip package.',
-                    'Signierter Community-Katalog (mit Stapel-Update) neben 13 offiziellen Plugins samt containerloser systemd- & Unix-Socket-Isolation: WhatsApp, Telegram, Messenger, Outlook 365 Sync, VoIP Billing (ClientFence / FOSSBilling), HubSpot, Zendesk, Auto-Dialer & AMD, CNAM & SMS/MMS, LDAP Sync und Provider-Vorlagen; oder eigenes .zip-Paket.',
-                    az: '13 rəsmi plaginlə yanaşı toplu yeniləmə dəstəkli imzalı icma kataloqu və systemd + Unix soket izolyasiyası: WhatsApp, Telegram, Messenger, Outlook 365 Sync, VoIP Billing, HubSpot, Zendesk, Auto-Dialer & AMD, CNAM & SMS/MMS, LDAP Sync; və ya öz .zip paketiniz.'
+                    '13 resmi eklentiye ek olarak 31 eklentilik Ed25519 imzalı topluluk kataloğu (tek tıkla toplu güncelleme destekli) ve konteynersiz systemd + Unix soket izolasyonu: Visual IVR Designer, Google Workspace, Helpdesk Bridge, Operator Panel, WhatsApp Business, Telegram, Messenger, CardDAV / Exchange EWS / Outlook Sync, WSS Voice Bridge, VoIP Billing, HubSpot, Zendesk, Zammad, Auto-Dialer & AMD, CNAM, SMS/MMS ve 7 kodsuz Bulut AI sağlayıcı eklentisi; ya da kendi .zip eklentinizi yükleyin.',
+                    'Ed25519-signed community catalog of 31 plugins (with one-click batch updates) alongside 13 official plugins with containerless systemd & Unix-socket isolation: Visual IVR Designer, Google Workspace, Helpdesk Bridge, Operator Panel, WhatsApp, Telegram, Messenger, CardDAV / Exchange EWS / Outlook Sync, WSS Voice Bridge, VoIP Billing, HubSpot, Zendesk, Zammad, Auto-Dialer & AMD, CNAM, SMS/MMS, and 7 zero-code Cloud AI provider plugins; or upload your own .zip package.',
+                    'Ed25519-signierter Community-Katalog mit 31 Plugins (mit Stapel-Update) neben 13 offiziellen Plugins samt containerloser systemd- & Unix-Socket-Isolation: Visual IVR Designer, Google Workspace, Helpdesk Bridge, Operator Panel, WhatsApp, Telegram, Messenger, CardDAV-/Exchange-EWS-/Outlook-Sync, WSS Voice Bridge, VoIP Billing, HubSpot, Zendesk, Zammad, Auto-Dialer & AMD, CNAM, SMS/MMS und 7 Cloud-KI-Provider-Plugins; oder eigenes .zip-Paket.',
+                    az: '13 rəsmi plaginlə yanaşı 31 plaginlik Ed25519 imzalı icma kataloqu və systemd + Unix soket izolyasiyası: Visual IVR Designer, Google Workspace, Helpdesk Bridge, Operator Panel, WhatsApp, Telegram, Messenger, CardDAV/EWS/Outlook Sync, WSS Voice Bridge, VoIP Billing, HubSpot, Zendesk, Zammad, Auto-Dialer & AMD, CNAM, SMS/MMS və 7 Bulud AI plagini; və ya öz .zip paketiniz.'
                 ),
                 'links' => [
                     ['/docs/plugin-development', 'fa-solid fa-wrench', t('Eklenti Geliştirici Rehberi', 'Plugin Developer Guide', 'Plugin-Entwicklerhandbuch', az: 'Plagin Tərtibatçı Bələdçisi'), false, false],
@@ -339,10 +339,10 @@ $categories = [
                 'iconColor' => '#0284c7',
                 'title' => t('Android, iOS, IP Telefonlar & UpCloud ($250 Kredi)', 'Android, iOS, IP Phones & UpCloud ($250 Credit)', 'Android, iOS, IP-Telefone & UpCloud (250 $ Guthaben)', az: 'Android, iOS, IP Telefonlar & UpCloud ($250 Kredit)'),
                 'desc' => t(
-                    'Google Play Android, Apple App Store iOS (SwiftUI/CallKit), WebRTC ve Yealink (OpenVPN .tar dahil) / Fanvil / Grandstream / Cisco otomatik provizyon. Ubuntu Server ve Ubuntu tabanlı Incus/LXD üzerinde tek komutla kurulum; UpCloud\'da $250 kredi.',
-                    'Google Play Android, Apple App Store iOS (SwiftUI/CallKit), WebRTC, and Yealink (incl. OpenVPN .tar) / Fanvil / Grandstream / Cisco auto-provisioning. One-command install on Ubuntu Server and Ubuntu-based Incus/LXD, plus $250 free UpCloud credit.',
-                    'Google Play Android, Apple App Store iOS (SwiftUI/CallKit), WebRTC und Yealink (inkl. OpenVPN-.tar) / Fanvil / Grandstream / Cisco Auto-Provisioning. Ein-Befehl-Installation sowie 250 $ UpCloud-Startguthaben.',
-                    az: 'Google Play Android, Apple App Store iOS (SwiftUI/CallKit), WebRTC və Yealink/Fanvil/Grandstream/Cisco avtomatik sazlama. Ubuntu Server quraşdırması və UpCloud $250 kredit.'
+                    'Google Play Android, Apple App Store iOS (SwiftUI/CallKit), WebRTC ve 206 model IP telefon (Yealink + OpenVPN .tar & çoklu hesaplı DECT, Grandstream, Fanvil, Snom, Gigaset, Cisco SPA/MPP/CallManager, NEC, Poly) otomatik provizyon. Ubuntu Server ve Incus/LXD üzerinde tek komutla kurulum; UpCloud\'da $250 kredi.',
+                    'Google Play Android, Apple App Store iOS (SwiftUI/CallKit), WebRTC, and auto-provisioning for 206 desk phone models (Yealink incl. OpenVPN .tar & multi-account DECT, Grandstream, Fanvil, Snom, Gigaset, Cisco SPA/MPP/CallManager, NEC, Poly). One-command install on Ubuntu Server and Incus/LXD, plus $250 free UpCloud credit.',
+                    'Google Play Android, Apple App Store iOS (SwiftUI/CallKit), WebRTC und Auto-Provisioning für 206 Tischtelefon-Modelle (Yealink inkl. OpenVPN-.tar & DECT, Grandstream, Fanvil, Snom, Gigaset, Cisco SPA/MPP/CallManager, NEC, Poly). Ein-Befehl-Installation sowie 250 $ UpCloud-Startguthaben.',
+                    az: 'Google Play Android, Apple App Store iOS (SwiftUI/CallKit), WebRTC və 206 model IP telefon (Yealink, Grandstream, Fanvil, Snom, Gigaset, Cisco SPA/MPP, NEC, Poly) avtomatik sazlama. Ubuntu Server quraşdırması və UpCloud $250 kredit.'
                 ),
                 'links' => [
                     ['/mobile', 'fa-solid fa-mobile-retro', t('Mobil Uygulamalar', 'Mobile Apps', 'Mobile Apps', az: 'Mobil Tətbiqlər'), false, false],
